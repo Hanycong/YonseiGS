@@ -335,11 +335,20 @@ bool DrawRomaLgpmReport(ReportCtx & c)
         auto &pl = view.u.lgpm_mcualivecheck;
         rpt5::RowText("Type", "LGPM MCU ALIVE CHECK (CC 2)");
 
+        HeaderRow("[PWR Header]");
+        RowFmt("CMD Code", "%" PRIu8, pl.header.cmd_code);
+        RowFmt("Sync", "%" PRIu8, pl.header.sync);
+        RowFmt("Length", "%" PRIu8, pl.header.length);
         HeaderRow("[Payload Info]");
         RowFmt("MCU_ALIVE_CHECK", "%" PRIu8, pl.MCU_ALIVE_CHECK);
         RowFmt("Execution Timestamp", "%" PRIu32, pl.Execution_Timestamp);
-        RowFmt("Reply Message", "%.*s", (int)sizeof(pl.Reply_Message), pl.Reply_Message);
-        RowFmt("CRC16", "0x%04X", pl.CRC16);
+        // GS_nuri5 1204: Reply Message 는 가변 길이 (header.length - 5), CRC16 은 메시지 바로 뒤
+        // (길이를 확인하지 않고 읽는다: GS_nuri5 그대로, CLAUDE.md Known defects)
+        uint8_t len = pl.header.length - 5;
+        RowFmt("Reply Message", "%.*s", (int)len, pl.Reply_Message);
+        uint16_t crc;
+        memcpy(&crc, pl.Reply_Message + len, sizeof(crc));
+        RowFmt("CRC16", "0x%04X", crc);
         break;
     }
 
@@ -348,11 +357,20 @@ bool DrawRomaLgpmReport(ReportCtx & c)
         auto &pl = view.u.lgpm_3v3pwron;
         rpt5::RowText("Type", "LGPM 3V3 PWR ON (CC 3)");
 
+        HeaderRow("[PWR Header]");
+        RowFmt("CMD Code", "%" PRIu8, pl.header.cmd_code);
+        RowFmt("Sync", "%" PRIu8, pl.header.sync);
+        RowFmt("Length", "%" PRIu8, pl.header.length);
         HeaderRow("[Payload Info]");
         RowFmt("PWR_ON_3V3", "%" PRIu8, pl.PWR_ON_3V3);
         RowFmt("Execution Timestamp", "%" PRIu32, pl.Execution_Timestamp);
-        RowFmt("Reply Message", "%.*s", (int)sizeof(pl.Reply_Message), pl.Reply_Message);
-        RowFmt("CRC16", "0x%04X", pl.CRC16);
+        // GS_nuri5 1204: Reply Message 는 가변 길이 (header.length - 5), CRC16 은 메시지 바로 뒤
+        // (길이를 확인하지 않고 읽는다: GS_nuri5 그대로, CLAUDE.md Known defects)
+        uint8_t len = pl.header.length - 5;
+        RowFmt("Reply Message", "%.*s", (int)len, pl.Reply_Message);
+        uint16_t crc;
+        memcpy(&crc, pl.Reply_Message + len, sizeof(crc));
+        RowFmt("CRC16", "0x%04X", crc);
         break;
     }
 
@@ -361,11 +379,20 @@ bool DrawRomaLgpmReport(ReportCtx & c)
         auto &pl = view.u.lgpm_3v3pwroff;
         rpt5::RowText("Type", "LGPM 3V3 PWR OFF (CC 4)");
 
+        HeaderRow("[PWR Header]");
+        RowFmt("CMD Code", "%" PRIu8, pl.header.cmd_code);
+        RowFmt("Sync", "%" PRIu8, pl.header.sync);
+        RowFmt("Length", "%" PRIu8, pl.header.length);
         HeaderRow("[Payload Info]");
         RowFmt("PWR_OFF_3V3", "%" PRIu8, pl.PWR_OFF_3V3);
         RowFmt("Execution Timestamp", "%" PRIu32, pl.Execution_Timestamp);
-        RowFmt("Reply Message", "%.*s", (int)sizeof(pl.Reply_Message), pl.Reply_Message);
-        RowFmt("CRC16", "0x%04X", pl.CRC16);
+        // GS_nuri5 1204: Reply Message 는 가변 길이 (header.length - 5), CRC16 은 메시지 바로 뒤
+        // (길이를 확인하지 않고 읽는다: GS_nuri5 그대로, CLAUDE.md Known defects)
+        uint8_t len = pl.header.length - 5;
+        RowFmt("Reply Message", "%.*s", (int)len, pl.Reply_Message);
+        uint16_t crc;
+        memcpy(&crc, pl.Reply_Message + len, sizeof(crc));
+        RowFmt("CRC16", "0x%04X", crc);
         break;
     }
 
@@ -374,11 +401,20 @@ bool DrawRomaLgpmReport(ReportCtx & c)
         auto &pl = view.u.lgpm_mainboostswon;
         rpt5::RowText("Type", "LGPM MAIN BOOST SW ON (CC 5)");
 
+        HeaderRow("[PWR Header]");
+        RowFmt("CMD Code", "%" PRIu8, pl.header.cmd_code);
+        RowFmt("Sync", "%" PRIu8, pl.header.sync);
+        RowFmt("Length", "%" PRIu8, pl.header.length);
         HeaderRow("[Payload Info]");
         RowFmt("MAIN_BOOST_SW_ON", "%" PRIu8, pl.MAIN_BOOST_SW_ON);
         RowFmt("Execution Timestamp", "%" PRIu32, pl.Execution_Timestamp);
-        RowFmt("Reply Message", "%.*s", (int)sizeof(pl.Reply_Message), pl.Reply_Message);
-        RowFmt("CRC16", "0x%04X", pl.CRC16);
+        // GS_nuri5 1204: Reply Message 는 가변 길이 (header.length - 5), CRC16 은 메시지 바로 뒤
+        // (길이를 확인하지 않고 읽는다: GS_nuri5 그대로, CLAUDE.md Known defects)
+        uint8_t len = pl.header.length - 5;
+        RowFmt("Reply Message", "%.*s", (int)len, pl.Reply_Message);
+        uint16_t crc;
+        memcpy(&crc, pl.Reply_Message + len, sizeof(crc));
+        RowFmt("CRC16", "0x%04X", crc);
         break;
     }
 
@@ -387,11 +423,20 @@ bool DrawRomaLgpmReport(ReportCtx & c)
         auto &pl = view.u.lgpm_mainboostswoff;
         rpt5::RowText("Type", "LGPM MAIN BOOST SW OFF (CC 6)");
 
+        HeaderRow("[PWR Header]");
+        RowFmt("CMD Code", "%" PRIu8, pl.header.cmd_code);
+        RowFmt("Sync", "%" PRIu8, pl.header.sync);
+        RowFmt("Length", "%" PRIu8, pl.header.length);
         HeaderRow("[Payload Info]");
         RowFmt("MAIN_BOOST_SW_OFF", "%" PRIu8, pl.MAIN_BOOST_SW_OFF);
         RowFmt("Execution Timestamp", "%" PRIu32, pl.Execution_Timestamp);
-        RowFmt("Reply Message", "%.*s", (int)sizeof(pl.Reply_Message), pl.Reply_Message);
-        RowFmt("CRC16", "0x%04X", pl.CRC16);
+        // GS_nuri5 1204: Reply Message 는 가변 길이 (header.length - 5), CRC16 은 메시지 바로 뒤
+        // (길이를 확인하지 않고 읽는다: GS_nuri5 그대로, CLAUDE.md Known defects)
+        uint8_t len = pl.header.length - 5;
+        RowFmt("Reply Message", "%.*s", (int)len, pl.Reply_Message);
+        uint16_t crc;
+        memcpy(&crc, pl.Reply_Message + len, sizeof(crc));
+        RowFmt("CRC16", "0x%04X", crc);
         break;
     }
 
@@ -400,11 +445,20 @@ bool DrawRomaLgpmReport(ReportCtx & c)
         auto &pl = view.u.lgpm_subboostswon;
         rpt5::RowText("Type", "LGPM SUB BOOST SW ON (CC 7)");
 
+        HeaderRow("[PWR Header]");
+        RowFmt("CMD Code", "%" PRIu8, pl.header.cmd_code);
+        RowFmt("Sync", "%" PRIu8, pl.header.sync);
+        RowFmt("Length", "%" PRIu8, pl.header.length);
         HeaderRow("[Payload Info]");
         RowFmt("SUB_BOOST_SW_ON", "%" PRIu8, pl.SUB_BOOST_SW_ON);
         RowFmt("Execution Timestamp", "%" PRIu32, pl.Execution_Timestamp);
-        RowFmt("Reply Message", "%.*s", (int)sizeof(pl.Reply_Message), pl.Reply_Message);
-        RowFmt("CRC16", "0x%04X", pl.CRC16);
+        // GS_nuri5 1204: Reply Message 는 가변 길이 (header.length - 5), CRC16 은 메시지 바로 뒤
+        // (길이를 확인하지 않고 읽는다: GS_nuri5 그대로, CLAUDE.md Known defects)
+        uint8_t len = pl.header.length - 5;
+        RowFmt("Reply Message", "%.*s", (int)len, pl.Reply_Message);
+        uint16_t crc;
+        memcpy(&crc, pl.Reply_Message + len, sizeof(crc));
+        RowFmt("CRC16", "0x%04X", crc);
         break;
     }
 
@@ -413,11 +467,20 @@ bool DrawRomaLgpmReport(ReportCtx & c)
         auto &pl = view.u.lgpm_subboostswoff;
         rpt5::RowText("Type", "LGPM SUB BOOST SW OFF (CC 8)");
 
+        HeaderRow("[PWR Header]");
+        RowFmt("CMD Code", "%" PRIu8, pl.header.cmd_code);
+        RowFmt("Sync", "%" PRIu8, pl.header.sync);
+        RowFmt("Length", "%" PRIu8, pl.header.length);
         HeaderRow("[Payload Info]");
         RowFmt("SUB_BOOST_SW_OFF", "%" PRIu8, pl.SUB_BOOST_SW_OFF);
         RowFmt("Execution Timestamp", "%" PRIu32, pl.Execution_Timestamp);
-        RowFmt("Reply Message", "%.*s", (int)sizeof(pl.Reply_Message), pl.Reply_Message);
-        RowFmt("CRC16", "0x%04X", pl.CRC16);
+        // GS_nuri5 1204: Reply Message 는 가변 길이 (header.length - 5), CRC16 은 메시지 바로 뒤
+        // (길이를 확인하지 않고 읽는다: GS_nuri5 그대로, CLAUDE.md Known defects)
+        uint8_t len = pl.header.length - 5;
+        RowFmt("Reply Message", "%.*s", (int)len, pl.Reply_Message);
+        uint16_t crc;
+        memcpy(&crc, pl.Reply_Message + len, sizeof(crc));
+        RowFmt("CRC16", "0x%04X", crc);
         break;
     }
 
@@ -426,11 +489,20 @@ bool DrawRomaLgpmReport(ReportCtx & c)
         auto &pl = view.u.lgpm_v28mainon;
         rpt5::RowText("Type", "LGPM V28 MAIN ON (CC 9)");
 
+        HeaderRow("[PWR Header]");
+        RowFmt("CMD Code", "%" PRIu8, pl.header.cmd_code);
+        RowFmt("Sync", "%" PRIu8, pl.header.sync);
+        RowFmt("Length", "%" PRIu8, pl.header.length);
         HeaderRow("[Payload Info]");
         RowFmt("V28_MAIN_ON", "%" PRIu8, pl.V28_MAIN_ON);
         RowFmt("Execution Timestamp", "%" PRIu32, pl.Execution_Timestamp);
-        RowFmt("Reply Message", "%.*s", (int)sizeof(pl.Reply_Message), pl.Reply_Message);
-        RowFmt("CRC16", "0x%04X", pl.CRC16);
+        // GS_nuri5 1204: Reply Message 는 가변 길이 (header.length - 5), CRC16 은 메시지 바로 뒤
+        // (길이를 확인하지 않고 읽는다: GS_nuri5 그대로, CLAUDE.md Known defects)
+        uint8_t len = pl.header.length - 5;
+        RowFmt("Reply Message", "%.*s", (int)len, pl.Reply_Message);
+        uint16_t crc;
+        memcpy(&crc, pl.Reply_Message + len, sizeof(crc));
+        RowFmt("CRC16", "0x%04X", crc);
         break;
     }
 
@@ -439,11 +511,20 @@ bool DrawRomaLgpmReport(ReportCtx & c)
         auto &pl = view.u.lgpm_v28mainoff;
         rpt5::RowText("Type", "LGPM V28 MAIN OFF (CC 10)");
 
+        HeaderRow("[PWR Header]");
+        RowFmt("CMD Code", "%" PRIu8, pl.header.cmd_code);
+        RowFmt("Sync", "%" PRIu8, pl.header.sync);
+        RowFmt("Length", "%" PRIu8, pl.header.length);
         HeaderRow("[Payload Info]");
         RowFmt("V28_MAIN_OFF", "%" PRIu8, pl.V28_MAIN_OFF);
         RowFmt("Execution Timestamp", "%" PRIu32, pl.Execution_Timestamp);
-        RowFmt("Reply Message", "%.*s", (int)sizeof(pl.Reply_Message), pl.Reply_Message);
-        RowFmt("CRC16", "0x%04X", pl.CRC16);
+        // GS_nuri5 1204: Reply Message 는 가변 길이 (header.length - 5), CRC16 은 메시지 바로 뒤
+        // (길이를 확인하지 않고 읽는다: GS_nuri5 그대로, CLAUDE.md Known defects)
+        uint8_t len = pl.header.length - 5;
+        RowFmt("Reply Message", "%.*s", (int)len, pl.Reply_Message);
+        uint16_t crc;
+        memcpy(&crc, pl.Reply_Message + len, sizeof(crc));
+        RowFmt("CRC16", "0x%04X", crc);
         break;
     }
 
@@ -452,11 +533,20 @@ bool DrawRomaLgpmReport(ReportCtx & c)
         auto &pl = view.u.lgpm_v28subon;
         rpt5::RowText("Type", "LGPM V28 SUB ON (CC 11)");
 
+        HeaderRow("[PWR Header]");
+        RowFmt("CMD Code", "%" PRIu8, pl.header.cmd_code);
+        RowFmt("Sync", "%" PRIu8, pl.header.sync);
+        RowFmt("Length", "%" PRIu8, pl.header.length);
         HeaderRow("[Payload Info]");
         RowFmt("V28_SUB_ON", "%" PRIu8, pl.V28_SUB_ON);
         RowFmt("Execution Timestamp", "%" PRIu32, pl.Execution_Timestamp);
-        RowFmt("Reply Message", "%.*s", (int)sizeof(pl.Reply_Message), pl.Reply_Message);
-        RowFmt("CRC16", "0x%04X", pl.CRC16);
+        // GS_nuri5 1204: Reply Message 는 가변 길이 (header.length - 5), CRC16 은 메시지 바로 뒤
+        // (길이를 확인하지 않고 읽는다: GS_nuri5 그대로, CLAUDE.md Known defects)
+        uint8_t len = pl.header.length - 5;
+        RowFmt("Reply Message", "%.*s", (int)len, pl.Reply_Message);
+        uint16_t crc;
+        memcpy(&crc, pl.Reply_Message + len, sizeof(crc));
+        RowFmt("CRC16", "0x%04X", crc);
         break;
     }
 
@@ -465,11 +555,20 @@ bool DrawRomaLgpmReport(ReportCtx & c)
         auto &pl = view.u.lgpm_v28suboff;
         rpt5::RowText("Type", "LGPM V28 SUB OFF (CC 12)");
 
+        HeaderRow("[PWR Header]");
+        RowFmt("CMD Code", "%" PRIu8, pl.header.cmd_code);
+        RowFmt("Sync", "%" PRIu8, pl.header.sync);
+        RowFmt("Length", "%" PRIu8, pl.header.length);
         HeaderRow("[Payload Info]");
         RowFmt("V28_SUB_OFF", "%" PRIu8, pl.V28_SUB_OFF);
         RowFmt("Execution Timestamp", "%" PRIu32, pl.Execution_Timestamp);
-        RowFmt("Reply Message", "%.*s", (int)sizeof(pl.Reply_Message), pl.Reply_Message);
-        RowFmt("CRC16", "0x%04X", pl.CRC16);
+        // GS_nuri5 1204: Reply Message 는 가변 길이 (header.length - 5), CRC16 은 메시지 바로 뒤
+        // (길이를 확인하지 않고 읽는다: GS_nuri5 그대로, CLAUDE.md Known defects)
+        uint8_t len = pl.header.length - 5;
+        RowFmt("Reply Message", "%.*s", (int)len, pl.Reply_Message);
+        uint16_t crc;
+        memcpy(&crc, pl.Reply_Message + len, sizeof(crc));
+        RowFmt("CRC16", "0x%04X", crc);
         break;
     }
 
@@ -478,11 +577,20 @@ bool DrawRomaLgpmReport(ReportCtx & c)
         auto &pl = view.u.lgpm_v12mainon;
         rpt5::RowText("Type", "LGPM V12 MAIN ON (CC 13)");
 
+        HeaderRow("[PWR Header]");
+        RowFmt("CMD Code", "%" PRIu8, pl.header.cmd_code);
+        RowFmt("Sync", "%" PRIu8, pl.header.sync);
+        RowFmt("Length", "%" PRIu8, pl.header.length);
         HeaderRow("[Payload Info]");
         RowFmt("V12_MAIN_ON", "%" PRIu8, pl.V12_MAIN_ON);
         RowFmt("Execution Timestamp", "%" PRIu32, pl.Execution_Timestamp);
-        RowFmt("Reply Message", "%.*s", (int)sizeof(pl.Reply_Message), pl.Reply_Message);
-        RowFmt("CRC16", "0x%04X", pl.CRC16);
+        // GS_nuri5 1204: Reply Message 는 가변 길이 (header.length - 5), CRC16 은 메시지 바로 뒤
+        // (길이를 확인하지 않고 읽는다: GS_nuri5 그대로, CLAUDE.md Known defects)
+        uint8_t len = pl.header.length - 5;
+        RowFmt("Reply Message", "%.*s", (int)len, pl.Reply_Message);
+        uint16_t crc;
+        memcpy(&crc, pl.Reply_Message + len, sizeof(crc));
+        RowFmt("CRC16", "0x%04X", crc);
         break;
     }
 
@@ -491,11 +599,20 @@ bool DrawRomaLgpmReport(ReportCtx & c)
         auto &pl = view.u.lgpm_v12mainoff;
         rpt5::RowText("Type", "LGPM V12 MAIN OFF (CC 14)");
 
+        HeaderRow("[PWR Header]");
+        RowFmt("CMD Code", "%" PRIu8, pl.header.cmd_code);
+        RowFmt("Sync", "%" PRIu8, pl.header.sync);
+        RowFmt("Length", "%" PRIu8, pl.header.length);
         HeaderRow("[Payload Info]");
         RowFmt("V12_MAIN_OFF", "%" PRIu8, pl.V12_MAIN_OFF);
         RowFmt("Execution Timestamp", "%" PRIu32, pl.Execution_Timestamp);
-        RowFmt("Reply Message", "%.*s", (int)sizeof(pl.Reply_Message), pl.Reply_Message);
-        RowFmt("CRC16", "0x%04X", pl.CRC16);
+        // GS_nuri5 1204: Reply Message 는 가변 길이 (header.length - 5), CRC16 은 메시지 바로 뒤
+        // (길이를 확인하지 않고 읽는다: GS_nuri5 그대로, CLAUDE.md Known defects)
+        uint8_t len = pl.header.length - 5;
+        RowFmt("Reply Message", "%.*s", (int)len, pl.Reply_Message);
+        uint16_t crc;
+        memcpy(&crc, pl.Reply_Message + len, sizeof(crc));
+        RowFmt("CRC16", "0x%04X", crc);
         break;
     }
 
@@ -504,11 +621,20 @@ bool DrawRomaLgpmReport(ReportCtx & c)
         auto &pl = view.u.lgpm_pwrsenseinfo;
         rpt5::RowText("Type", "LGPM PWR SENSE INFO (CC 15)");
 
+        HeaderRow("[PWR Header]");
+        RowFmt("CMD Code", "%" PRIu8, pl.header.cmd_code);
+        RowFmt("Sync", "%" PRIu8, pl.header.sync);
+        RowFmt("Length", "%" PRIu8, pl.header.length);
         HeaderRow("[Payload Info]");
         RowFmt("PWR_SENSE_INFO", "%" PRIu8, pl.PWR_SENSE_INFO);
         RowFmt("Execution Timestamp", "%" PRIu32, pl.Execution_Timestamp);
-        RowFmt("Reply Message", "%.*s", (int)sizeof(pl.Reply_Message), pl.Reply_Message);
-        RowFmt("CRC16", "0x%04X", pl.CRC16);
+        // GS_nuri5 1204: Reply Message 는 가변 길이 (header.length - 5), CRC16 은 메시지 바로 뒤
+        // (길이를 확인하지 않고 읽는다: GS_nuri5 그대로, CLAUDE.md Known defects)
+        uint8_t len = pl.header.length - 5;
+        RowFmt("Reply Message", "%.*s", (int)len, pl.Reply_Message);
+        uint16_t crc;
+        memcpy(&crc, pl.Reply_Message + len, sizeof(crc));
+        RowFmt("CRC16", "0x%04X", crc);
         break;
     }
 
@@ -517,11 +643,20 @@ bool DrawRomaLgpmReport(ReportCtx & c)
         auto &pl = view.u.lgpm_pwrseqon;
         rpt5::RowText("Type", "LGPM PWR SEQ ON (CC 16)");
 
+        HeaderRow("[PWR Header]");
+        RowFmt("CMD Code", "%" PRIu8, pl.header.cmd_code);
+        RowFmt("Sync", "%" PRIu8, pl.header.sync);
+        RowFmt("Length", "%" PRIu8, pl.header.length);
         HeaderRow("[Payload Info]");
         RowFmt("PWR_SEQ_ON", "%" PRIu8, pl.PWR_SEQ_ON);
         RowFmt("Execution Timestamp", "%" PRIu32, pl.Execution_Timestamp);
-        RowFmt("Reply Message", "%.*s", (int)sizeof(pl.Reply_Message), pl.Reply_Message);
-        RowFmt("CRC16", "0x%04X", pl.CRC16);
+        // GS_nuri5 1204: Reply Message 는 가변 길이 (header.length - 5), CRC16 은 메시지 바로 뒤
+        // (길이를 확인하지 않고 읽는다: GS_nuri5 그대로, CLAUDE.md Known defects)
+        uint8_t len = pl.header.length - 5;
+        RowFmt("Reply Message", "%.*s", (int)len, pl.Reply_Message);
+        uint16_t crc;
+        memcpy(&crc, pl.Reply_Message + len, sizeof(crc));
+        RowFmt("CRC16", "0x%04X", crc);
         break;
     }
 
@@ -530,11 +665,20 @@ bool DrawRomaLgpmReport(ReportCtx & c)
         auto &pl = view.u.lgpm_pwrseqoff;
         rpt5::RowText("Type", "LGPM PWR SEQ OFF (CC 17)");
 
+        HeaderRow("[PWR Header]");
+        RowFmt("CMD Code", "%" PRIu8, pl.header.cmd_code);
+        RowFmt("Sync", "%" PRIu8, pl.header.sync);
+        RowFmt("Length", "%" PRIu8, pl.header.length);
         HeaderRow("[Payload Info]");
         RowFmt("PWR_SEQ_OFF", "%" PRIu8, pl.PWR_SEQ_OFF);
         RowFmt("Execution Timestamp", "%" PRIu32, pl.Execution_Timestamp);
-        RowFmt("Reply Message", "%.*s", (int)sizeof(pl.Reply_Message), pl.Reply_Message);
-        RowFmt("CRC16", "0x%04X", pl.CRC16);
+        // GS_nuri5 1204: Reply Message 는 가변 길이 (header.length - 5), CRC16 은 메시지 바로 뒤
+        // (길이를 확인하지 않고 읽는다: GS_nuri5 그대로, CLAUDE.md Known defects)
+        uint8_t len = pl.header.length - 5;
+        RowFmt("Reply Message", "%.*s", (int)len, pl.Reply_Message);
+        uint16_t crc;
+        memcpy(&crc, pl.Reply_Message + len, sizeof(crc));
+        RowFmt("CRC16", "0x%04X", crc);
         break;
     }
 
@@ -543,11 +687,20 @@ bool DrawRomaLgpmReport(ReportCtx & c)
         auto &pl = view.u.lgpm_rwacontrol_idx1;
         rpt5::RowText("Type", "LGPM RWA CONTROL idx1 (CC 18)");
 
+        HeaderRow("[PWR Header]");
+        RowFmt("CMD Code", "%" PRIu8, pl.header.cmd_code);
+        RowFmt("Sync", "%" PRIu8, pl.header.sync);
+        RowFmt("Length", "%" PRIu8, pl.header.length);
         HeaderRow("[Payload Info]");
         RowFmt("RWA_CONTROL", "%" PRIu8, pl.RWA_CONTROL);
         RowFmt("Execution Timestamp", "%" PRIu32, pl.Execution_Timestamp);
-        RowFmt("Reply Message", "%.*s", (int)sizeof(pl.Reply_Message), pl.Reply_Message);
-        RowFmt("CRC16", "0x%04X", pl.CRC16);
+        // GS_nuri5 1204: Reply Message 는 가변 길이 (header.length - 5), CRC16 은 메시지 바로 뒤
+        // (길이를 확인하지 않고 읽는다: GS_nuri5 그대로, CLAUDE.md Known defects)
+        uint8_t len = pl.header.length - 5;
+        RowFmt("Reply Message", "%.*s", (int)len, pl.Reply_Message);
+        uint16_t crc;
+        memcpy(&crc, pl.Reply_Message + len, sizeof(crc));
+        RowFmt("CRC16", "0x%04X", crc);
         break;
     }
 
@@ -556,11 +709,20 @@ bool DrawRomaLgpmReport(ReportCtx & c)
         auto &pl = view.u.lgpm_rwacontrol_idx2;
         rpt5::RowText("Type", "LGPM RWA CONTROL idx2 (CC 19)");
 
+        HeaderRow("[PWR Header]");
+        RowFmt("CMD Code", "%" PRIu8, pl.header.cmd_code);
+        RowFmt("Sync", "%" PRIu8, pl.header.sync);
+        RowFmt("Length", "%" PRIu8, pl.header.length);
         HeaderRow("[Payload Info]");
         RowFmt("RWA_CONTROL", "%" PRIu8, pl.RWA_CONTROL);
         RowFmt("Execution Timestamp", "%" PRIu32, pl.Execution_Timestamp);
-        RowFmt("Reply Message", "%.*s", (int)sizeof(pl.Reply_Message), pl.Reply_Message);
-        RowFmt("CRC16", "0x%04X", pl.CRC16);
+        // GS_nuri5 1204: Reply Message 는 가변 길이 (header.length - 5), CRC16 은 메시지 바로 뒤
+        // (길이를 확인하지 않고 읽는다: GS_nuri5 그대로, CLAUDE.md Known defects)
+        uint8_t len = pl.header.length - 5;
+        RowFmt("Reply Message", "%.*s", (int)len, pl.Reply_Message);
+        uint16_t crc;
+        memcpy(&crc, pl.Reply_Message + len, sizeof(crc));
+        RowFmt("CRC16", "0x%04X", crc);
         break;
     }
 
@@ -569,11 +731,20 @@ bool DrawRomaLgpmReport(ReportCtx & c)
         auto &pl = view.u.lgpm_rwacontrol_idx3;
         rpt5::RowText("Type", "LGPM RWA CONTROL idx3 (CC 20)");
 
+        HeaderRow("[PWR Header]");
+        RowFmt("CMD Code", "%" PRIu8, pl.header.cmd_code);
+        RowFmt("Sync", "%" PRIu8, pl.header.sync);
+        RowFmt("Length", "%" PRIu8, pl.header.length);
         HeaderRow("[Payload Info]");
         RowFmt("RWA_CONTROL", "%" PRIu8, pl.RWA_CONTROL);
         RowFmt("Execution Timestamp", "%" PRIu32, pl.Execution_Timestamp);
-        RowFmt("Reply Message", "%.*s", (int)sizeof(pl.Reply_Message), pl.Reply_Message);
-        RowFmt("CRC16", "0x%04X", pl.CRC16);
+        // GS_nuri5 1204: Reply Message 는 가변 길이 (header.length - 5), CRC16 은 메시지 바로 뒤
+        // (길이를 확인하지 않고 읽는다: GS_nuri5 그대로, CLAUDE.md Known defects)
+        uint8_t len = pl.header.length - 5;
+        RowFmt("Reply Message", "%.*s", (int)len, pl.Reply_Message);
+        uint16_t crc;
+        memcpy(&crc, pl.Reply_Message + len, sizeof(crc));
+        RowFmt("CRC16", "0x%04X", crc);
         break;
     }
 
@@ -582,11 +753,20 @@ bool DrawRomaLgpmReport(ReportCtx & c)
         auto &pl = view.u.lgpm_rwapwron;
         rpt5::RowText("Type", "LGPM RWA PWR ON (CC 21)");
 
+        HeaderRow("[PWR Header]");
+        RowFmt("CMD Code", "%" PRIu8, pl.header.cmd_code);
+        RowFmt("Sync", "%" PRIu8, pl.header.sync);
+        RowFmt("Length", "%" PRIu8, pl.header.length);
         HeaderRow("[Payload Info]");
         RowFmt("RWA_PWR_ON", "%" PRIu8, pl.RWA_PWR_ON);
         RowFmt("Execution Timestamp", "%" PRIu32, pl.Execution_Timestamp);
-        RowFmt("Reply Message", "%.*s", (int)sizeof(pl.Reply_Message), pl.Reply_Message);
-        RowFmt("CRC16", "0x%04X", pl.CRC16);
+        // GS_nuri5 1204: Reply Message 는 가변 길이 (header.length - 5), CRC16 은 메시지 바로 뒤
+        // (길이를 확인하지 않고 읽는다: GS_nuri5 그대로, CLAUDE.md Known defects)
+        uint8_t len = pl.header.length - 5;
+        RowFmt("Reply Message", "%.*s", (int)len, pl.Reply_Message);
+        uint16_t crc;
+        memcpy(&crc, pl.Reply_Message + len, sizeof(crc));
+        RowFmt("CRC16", "0x%04X", crc);
         break;
     }
 
@@ -595,11 +775,20 @@ bool DrawRomaLgpmReport(ReportCtx & c)
         auto &pl = view.u.lgpm_rwapwroff;
         rpt5::RowText("Type", "LGPM RWA PWR OFF (CC 22)");
 
+        HeaderRow("[PWR Header]");
+        RowFmt("CMD Code", "%" PRIu8, pl.header.cmd_code);
+        RowFmt("Sync", "%" PRIu8, pl.header.sync);
+        RowFmt("Length", "%" PRIu8, pl.header.length);
         HeaderRow("[Payload Info]");
         RowFmt("RWA_PWR_OFF", "%" PRIu8, pl.RWA_PWR_OFF);
         RowFmt("Execution Timestamp", "%" PRIu32, pl.Execution_Timestamp);
-        RowFmt("Reply Message", "%.*s", (int)sizeof(pl.Reply_Message), pl.Reply_Message);
-        RowFmt("CRC16", "0x%04X", pl.CRC16);
+        // GS_nuri5 1204: Reply Message 는 가변 길이 (header.length - 5), CRC16 은 메시지 바로 뒤
+        // (길이를 확인하지 않고 읽는다: GS_nuri5 그대로, CLAUDE.md Known defects)
+        uint8_t len = pl.header.length - 5;
+        RowFmt("Reply Message", "%.*s", (int)len, pl.Reply_Message);
+        uint16_t crc;
+        memcpy(&crc, pl.Reply_Message + len, sizeof(crc));
+        RowFmt("CRC16", "0x%04X", crc);
         break;
     }
 
@@ -608,11 +797,20 @@ bool DrawRomaLgpmReport(ReportCtx & c)
         auto &pl = view.u.lgpm_rwasenseinfo;
         rpt5::RowText("Type", "LGPM RWA SENSE INFO (CC 23)");
 
+        HeaderRow("[PWR Header]");
+        RowFmt("CMD Code", "%" PRIu8, pl.header.cmd_code);
+        RowFmt("Sync", "%" PRIu8, pl.header.sync);
+        RowFmt("Length", "%" PRIu8, pl.header.length);
         HeaderRow("[Payload Info]");
         RowFmt("RWA_SENSE_INFO", "%" PRIu8, pl.RWA_SENSE_INFO);
         RowFmt("Execution Timestamp", "%" PRIu32, pl.Execution_Timestamp);
-        RowFmt("Reply Message", "%.*s", (int)sizeof(pl.Reply_Message), pl.Reply_Message);
-        RowFmt("CRC16", "0x%04X", pl.CRC16);
+        // GS_nuri5 1204: Reply Message 는 가변 길이 (header.length - 5), CRC16 은 메시지 바로 뒤
+        // (길이를 확인하지 않고 읽는다: GS_nuri5 그대로, CLAUDE.md Known defects)
+        uint8_t len = pl.header.length - 5;
+        RowFmt("Reply Message", "%.*s", (int)len, pl.Reply_Message);
+        uint16_t crc;
+        memcpy(&crc, pl.Reply_Message + len, sizeof(crc));
+        RowFmt("CRC16", "0x%04X", crc);
         break;
     }
 

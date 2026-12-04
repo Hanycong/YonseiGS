@@ -129,7 +129,11 @@ void DrawReportTab(float fontscale)
                     {
                         rpt5::RowText("Type", "Decode failed (size/shape mismatch)");
                         rpt5::RowFmt("Payload Size", "%" PRIu16, view.raw_size);
-                        rpt5::RowText("Payload", "See hex dump below");
+                        // GS_nuri5 1204: 표가 창을 채워 아래 hex dump 가 안 보이므로 표 안에 원시 바이트를 보인다
+                        if (view.raw_size > 0)
+                            rpt5::RowArr_Hex("Payload (Hex)", view.raw_bytes, view.raw_size, 16);
+                        else
+                            rpt5::RowText("Payload (Hex)", "(empty)");
                     }
                     // EPS / ADCS / UANT 리포트는 view/beacon/report/report_<종류>.cpp
                     // BEE-1000: 예전 종류 먼저 (그대로), 5차 위성: 5차 형식 먼저 (ADCS 설정 리포트 형식이 다름)
@@ -138,7 +142,7 @@ void DrawReportTab(float fontscale)
                     }
                     else if ((bee1000 ? view.payload_valid : true) &&
                              (DrawAppReport(ctx) || DrawEpsP80Report(ctx) || DrawEpsReport(view) ||
-                              DrawAdcsGetReport(ctx) || DrawAdcsReport(view) || DrawUantReport(view) ||
+                              DrawAdcsGetReport(ctx) || DrawAclReport(ctx) || DrawAdcsReport(view) || DrawUantReport(view) ||
                               DrawRomaLgpmReport(ctx)))
                     {
                     }

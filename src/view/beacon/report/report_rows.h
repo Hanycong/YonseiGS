@@ -156,4 +156,5 @@ bool DrawBee1012AppBody(ReportCtx & c);   // report_bee1012.cpp: BEE1012 LTRX/KI
 bool DrawSd1satAppBody(ReportCtx & c);    // report_sd1sat.cpp: SD1SAT 앱
 bool DrawEpsP80Report(ReportCtx & c);     // report_eps_p80.cpp: EPS 질의/HK/HK ALL/BCN/POWER_IF/BP8, EPS COMMAND STATUS
 bool DrawAdcsGetReport(ReportCtx & c);    // report_adcs_get.cpp: ADCS GET 계열 (5차 형식)
+bool DrawAclReport(ReportCtx & c);        // report_acl.cpp: ACL 앱 (UELYSYS, GS_nuri5 1204)
 bool DrawRomaLgpmReport(ReportCtx & c);   // report_roma_lgpm.cpp: PAYUEL ROMA / LGPM

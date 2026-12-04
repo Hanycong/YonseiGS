@@ -305,7 +305,11 @@ bool DrawUelysysAppBody(ReportCtx & c)
                 RowFmt("Module ID", "%" PRIu16, report.module_id);
             } else if (view.reflected_cc == UELYSYS_STX_PARAM_INIT_CC) {
                 STX_ParamInit_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                HeaderRow("Module ID");
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 HeaderRow("Symbol Rate");
                 RowSTXRet(report.SymbolRateStatus);
                 HeaderRow("Center Freq");
@@ -318,91 +322,151 @@ bool DrawUelysysAppBody(ReportCtx & c)
                 RowSTXRet(report.TxPowerStatus);
             } else if (view.reflected_cc == UELYSYS_STX_SET_SYMBOL_RATE_CC) {
                 STX_SetSymbolRate_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
             } else if (view.reflected_cc == UELYSYS_STX_SET_TX_POWER_CC) {
                 STX_SetTxPower_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
             } else if (view.reflected_cc == UELYSYS_STX_SET_CENTER_FREQ_CC) {
                 STX_SetCenterFreq_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
             } else if (view.reflected_cc == UELYSYS_STX_SET_MODCOD_CC) {
                 STX_SetModCode_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
             } else if (view.reflected_cc == UELYSYS_STX_SET_ROLL_OFF_CC) {
                 STX_SetRollOff_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
             } else if (view.reflected_cc == UELYSYS_STX_SET_PILOT_SIGNAL_CC) {
                 STX_SetPilotSig_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
             } else if (view.reflected_cc == UELYSYS_STX_SET_FEC_FRAME_SIZE_CC) {
                 STX_SetFECFrame_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
             } else if (view.reflected_cc == UELYSYS_STX_SET_PRETX_DELAY_CC) {
                 STX_SetPreTxDelay_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
             } else if (view.reflected_cc == UELYSYS_STX_SET_ALL_PARAMETERS_CC) {
                 STX_SetAllParam_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
             } else if (view.reflected_cc == UELYSYS_STX_SET_RS485_BAUD_CC) {
                 STX_SetRS485_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
             } else if (view.reflected_cc == UELYSYS_STX_SET_MOD_DATA_IFACE_CC) {
                 STX_SetModInterface_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
             } else if (view.reflected_cc == UELYSYS_STX_GET_SYMBOL_RATE_CC) {
                 STX_GetSymbolRate_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
                 RowFmt("symbol rate", "%" PRIu8, report.msps);
             } else if (view.reflected_cc == UELYSYS_STX_GET_TX_POWER_CC) {
                 STX_GetTxPower_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
                 RowFmt("tx power", "%" PRIu8, report.dbm);
             } else if (view.reflected_cc == UELYSYS_STX_GET_CENTER_FREQ_CC) {
                 STX_GetCenterFreq_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
                 RowFmt("center freq", "%f", report.mhz);
             } else if (view.reflected_cc == UELYSYS_STX_GET_MODCOD_CC) {
                 STX_GetModCode_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
                 RowFmt("modcod", "%" PRIu8, report.modcod);
             } else if (view.reflected_cc == UELYSYS_STX_GET_ROLL_OFF_CC) {
                 STX_GetRollOff_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
                 RowFmt("roll off", "%" PRIu8, report.roll_off);
             } else if (view.reflected_cc == UELYSYS_STX_GET_PILOT_SIGNAL_CC) {
                 STX_GetPilot_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
                 RowFmt("pilot", "%" PRIu8, report.pilot);
             } else if (view.reflected_cc == UELYSYS_STX_GET_FEC_FRAME_SIZE_CC) {
                 STX_GetFECFrame_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
                 RowFmt("frame", "%" PRIu8, report.frame);
             } else if (view.reflected_cc == UELYSYS_STX_GET_PRETX_DELAY_CC) {
                 STX_GetPreTxDelay_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
                 RowFmt("pretx delay", "%" PRIu16, report.ms);
             } else if (view.reflected_cc == UELYSYS_STX_GET_ALL_PRAMETERS_CC) {
                 STX_GetAllParams_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
                 RowFmt("symbol rate", "%" PRIu8, report.params.symbol_rate);
                 RowFmt("tx power", "%" PRIu8, report.params.tx_power_dbm);
@@ -414,7 +478,10 @@ bool DrawUelysysAppBody(ReportCtx & c)
                 RowFmt("center freq", "%f", report.params.center_freq_mhz);
             } else if (view.reflected_cc == UELYSYS_STX_GET_REPORT_CC) {
                 STX_GetReport_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
                 RowFmt("state", "%" PRIu8, report.report.state);
                 RowFmt("Flags", "%" PRIu8, report.report.flags);
@@ -422,7 +489,10 @@ bool DrawUelysysAppBody(ReportCtx & c)
                 RowFmt("FW version", "%" PRIu32, report.report.fw_version);
             } else if (view.reflected_cc == UELYSYS_STX_GET_MOD_DATA_IFACE_CC) {
                 STX_GetDataIface_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
                 RowFmt("interface type", "%" PRIu8, report.iface.interface_type);
                 RowFmt("lvds_io_type", "%" PRIu8, report.iface.lvds_io_type);
@@ -430,7 +500,10 @@ bool DrawUelysysAppBody(ReportCtx & c)
                 // GS_nuri5 와 달리: 받은 크기(n)만 복사, n < 4 이면 항목 0개, 항목 수는 배열 크기까지,
                 // 이름은 31자까지 (널 문자가 없어도 옆 필드를 읽지 않게)
                 STX_DIR_Report_t report{};
-                memcpy(&report, p, n < sizeof(report) ? n : sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), n >= sizeof(module_id) + sizeof(report) ? sizeof(report) : (n > sizeof(module_id) ? n - sizeof(module_id) : 0));
                 RowSTXRet(report.ret);
                 int count = (n >= sizeof(esup_ret_t)) ? (int)((n - sizeof(esup_ret_t)) / sizeof(stx_dir_entry_t)) : 0;
                 if (count > (int)(sizeof(report.entries) / sizeof(report.entries[0])))
@@ -444,7 +517,10 @@ bool DrawUelysysAppBody(ReportCtx & c)
                 // GS_nuri5 와 달리: 받은 크기(n)만 복사, n < 4 이면 항목 0개, 항목 수는 배열 크기까지,
                 // 이름은 31자까지 (널 문자가 없어도 옆 필드를 읽지 않게)
                 STX_DIRNext_Report_t report{};
-                memcpy(&report, p, n < sizeof(report) ? n : sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), n >= sizeof(module_id) + sizeof(report) ? sizeof(report) : (n > sizeof(module_id) ? n - sizeof(module_id) : 0));
                 RowSTXRet(report.ret);
                 int count = (n >= sizeof(esup_ret_t)) ? (int)((n - sizeof(esup_ret_t)) / sizeof(stx_dir_entry_t)) : 0;
                 if (count > (int)(sizeof(report.entries) / sizeof(report.entries[0])))
@@ -456,23 +532,35 @@ bool DrawUelysysAppBody(ReportCtx & c)
                 }
             } else if (view.reflected_cc == UELYSYS_STX_FILESYS_CC_DELFILE) {
                 STX_FileAction_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
                 RowFmt("File Name", "%.*s", (int)sizeof(report.FileName), report.FileName);
             } else if (view.reflected_cc == UELYSYS_STX_FILESYS_CC_DELALLFILE) {
                 STX_DelAllFile_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
             } else if (view.reflected_cc == UELYSYS_STX_FILESYS_CC_CREATEFILE) {
                 STX_CreateFile_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.DeviceResult);
                 RowFmt("File Name", "%.*s", (int)sizeof(report.FileName), report.FileName);
                 RowFmt("Request Size", "%" PRIu32, report.RequestedSize);
                 RowFmt("File Handle", "%" PRIx32, report.FileHandle);
             } else if (view.reflected_cc == UELYSYS_STX_FILESYS_CC_WRITEFILE) {
                 STX_WriteFile_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.DeviceResult);
                 RowFmt("Path", "%.*s", (int)sizeof(report.LocalPath), report.LocalPath);
                 RowFmt("File Handle", "%" PRIx32, report.FileHandle);
@@ -481,14 +569,20 @@ bool DrawUelysysAppBody(ReportCtx & c)
                 RowFmt("Err Count", "%" PRIu8, report.ErrorCount);
             } else if (view.reflected_cc == UELYSYS_STX_FILESYS_CC_OPENFILE) {
                 STX_OpenFile_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.DeviceResult);
                 RowFmt("File Name", "%.*s", (int)sizeof(report.FileName), report.FileName);
                 RowFmt("File Handle", "%" PRIi32, report.FileHandle);
                 RowFmt("File Length", "%" PRIu32, report.FileLength);
             } else if (view.reflected_cc == UELYSYS_STX_FILESYS_CC_READFILE) {
                 STX_ReadFile_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), view.ret_val_size);
                 RowSTXRet(report.ret);
                 RowFmt("File Handle", "%" PRIu32, report.file_handle);
                 RowFmt("Packet_len", "%" PRIu16, report.packet_len);
@@ -497,34 +591,55 @@ bool DrawUelysysAppBody(ReportCtx & c)
                 RowArr_Hex("Data", report.data, (int)(report.packet_len < sizeof(report.data) ? report.packet_len : sizeof(report.data)), 16);
             } else if (view.reflected_cc == UELYSYS_STX_FILESYS_CC_SENDFILE) {
                 STX_SendFile_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
                 RowFmt("File Name", "%.*s", (int)sizeof(report.FileName), report.FileName);
             } else if (view.reflected_cc == UELYSYS_STX_FILESYS_CC_SENDFILERTI) {
                 STX_SendFileWithError_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
                 RowFmt("File Name", "%.*s", (int)sizeof(report.FileName), report.FileName);
             } else if (view.reflected_cc == UELYSYS_STX_SYSCONF_CC_TRANSMITMODE) {
                 STX_TxMode_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
             } else if (view.reflected_cc == UELYSYS_STX_SYSCONF_CC_IDLEMODE) {
                 STX_IdleMode_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
             } else if (view.reflected_cc == UELYSYS_STX_FILESYS_CC_DELALLFILE) {
                 STX_DelAllFile_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
             } else if (view.reflected_cc == UELYSYS_STX_SYSCONF_CC_UPDATEFW) {
                 STX_UpdateFW_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
                 RowFmt("File Name", "%.*s", (int)sizeof(report.FileName), report.FileName);
             } else if (view.reflected_cc == UELYSYS_STX_SYSCONF_CC_SAFESHUTDOWN) {
                 STX_ShutDown_Report_t report;
-                memcpy(&report, p, sizeof(report));
+                module_id_t module_id;
+                memcpy(&module_id, p, sizeof(module_id));
+                RowFmt("Module ID", "%" PRIu16, module_id);
+                memcpy(&report, p + sizeof(module_id), sizeof(report));
                 RowSTXRet(report.ret);
             }
         else RowText("Payload", n ? "See full raw bytes below" : "No return payload");
@@ -660,7 +775,33 @@ bool DrawUelysysAppBody(ReportCtx & c)
                    (uint16_t)((x.crc16_be[0] << 8) | x.crc16_be[1]));
             RowArr_Hex("payload_error",
                        reinterpret_cast<const uint8_t *>(&x), sizeof(x), 4);
-        } else if (view.reflected_cc == UELYSYS_PAYUEL_CAM_REPORT_BCN_CC) show_hexdump = true;
+        } else if (view.reflected_cc == UELYSYS_PAYUEL_OBC_REPORT_BCN_CC) {
+            // GS_nuri5 1204 그대로: Boot Time(uint32)을 csp_htobe16 / PRIu16 으로 표시 (CLAUDE.md Known defects)
+            PAYUEL_OBC_ObcBcn_Report_Payload_t x;
+            memcpy(&x, p, sizeof(x));
+            RowFmt("InitErr", "%" PRIu8, x.InitError);
+            RowFmt("SdMountState", "%" PRIu8, x.SdMountState);
+            RowFmt("Boot Count a", "%" PRIu16, csp_htobe16(x.BootCount_a));
+            RowFmt("Boot Time a", "%" PRIu16, csp_htobe16(x.BootTime_a));
+            RowFmt("Boot Count b", "%" PRIu16, csp_htobe16(x.BootCount_b));
+            RowFmt("Boot Time b", "%" PRIu16, csp_htobe16(x.BootTime_b));
+            RowFmt("Shutter Count a", "%" PRIu16, csp_htobe16(x.ShutterCount_a));
+            RowFmt("Shutter Count b", "%" PRIu16, csp_htobe16(x.ShutterCount_b));
+            RowFmt("Alpha Temp", "%" PRIi8, x.AlphaTemp);
+            RowFmt("Beta Temp", "%" PRIi8, x.BetaTemp);
+            RowFmt("Imu Temp", "%" PRIi8, x.ImuTemp);
+            RowFmt("TC1", "%" PRIi8, x.TC1);
+        }
+        else if (view.reflected_cc == UELYSYS_PAYUEL_CAM_REPORT_BCN_CC) {
+            PAYUEL_CAM_Bcn_Report_Payload_t x;
+            memcpy(&x, p, sizeof(x));
+            RowFmt("PI Boot State", "%" PRIu8, x.PI_Boot_State);
+            RowFmt("PI Boot Count", "%" PRIu16, csp_htobe16(x.PI_Boot_Count));
+            RowFmt("CAM Detect State", "%" PRIu8, x.CAM_Detect_State);
+            RowFmt("CAM Shutter Count", "%" PRIu16, csp_htobe16(x.CAM_Shutter_Count));
+            RowFmt("CPU Temp x100", "%" PRIi16, csp_htobe16(x.CPU_Temp_x100));
+            RowFmt("Free Disk MB", "%" PRIu32, csp_htobe32(x.Free_Disk_MB));
+        }
             else if (view.reflected_cc ==UELYSYS_PAYUEL_OBC_DOWNLOAD_RANGE_CC){
                 uint8_t x[6]; memcpy(&x, p, sizeof(x));
                 RowFmt("Camera ID", "%" PRIu8, x[0]);
