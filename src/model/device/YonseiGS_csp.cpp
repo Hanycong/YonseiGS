@@ -50,12 +50,13 @@ char WatchdogReadBuf[32];
 extern Setup * setup;
 struct usart_conf conf;
 
-static const unsigned int k_rdp_default_window_size = 6;
+// GS_nuri5 1204: FTP 업로드용으로 window 6 -> 3, ack delay count 3 -> 2 (원래 값: 6, 30000, 16000, 1, 8000, 3)
+static const unsigned int k_rdp_default_window_size = 3;
 static const unsigned int k_rdp_default_conn_timeout_ms = 30000;
 static const unsigned int k_rdp_default_packet_timeout_ms = 16000;
 static const unsigned int k_rdp_default_delayed_acks = 1;
 static const unsigned int k_rdp_default_ack_timeout_ms = 8000;
-static const unsigned int k_rdp_default_ack_delay_count = 3;
+static const unsigned int k_rdp_default_ack_delay_count = 2;
 
 static const unsigned int k_rdp_ftp_conn_timeout_ms = 120000;
 static const unsigned int k_rdp_ftp_packet_timeout_ms = 30000;
