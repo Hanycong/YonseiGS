@@ -3,7 +3,7 @@
 - **이전 이식 기준**: GS_nuri5 `5ad9f91` ("1103", 2026-11-03). [NURI5_FEATURE_DIFF.md](NURI5_FEATURE_DIFF.md)의 기능은 모두 이 버전 기준으로 옮겼다.
 - **새 버전**: GS_nuri5 `8a5a802` ("1204", 2026-12-04, 커밋 1개). 로컬 경로 `~/GS/GS_nuri5`
 - **원칙**: 이전 이식과 같다. YonseiGS의 구조(view / viewmodel / model, 공용 인코더, 카탈로그)는 유지하고 **내용만** 새 버전으로 맞춘다.
-  GS_nuri5의 버그는 그대로 옮기지 않고 고친다(8절). BEE-1000 모드의 동작은 바꾸지 않는다.
+  이번 업데이트에서는 GS_nuri5의 결함도 그대로 옮긴다(7절의 결정). BEE-1000 모드의 동작은 바꾸지 않는다.
 
 ## 0. 비교 방법
 
@@ -37,11 +37,11 @@ GS_nuri5 주석은 "revised for FTP Upload"다. YonseiGS에는 FTP 전용 RDP �
 |---|---|---|
 | `UELYSYS_TTC_BEACON_BURST` | `0x1884` | 정의만 있고 아직 쓰는 곳이 없다 |
 | `PAYUEL_OBC_ObcBcn_Report_Payload_t` | OBC 비콘 리포트(InitError, BootCount/Time a·b, ShutterCount a·b, 온도 4개, SdMountState), packed | 리포트 화면(4절)에서 쓴다 |
-| **ACL 앱** (`ACL_CMD_ID 0x1868`, CC 0–9) | `ACL_StartSession/DeleteSession/SetRoutineHkEntries/SwitchInterface/ReadTlm/SetDsRoutedTlmId` 명령 payload, `ACL_StatusTlm_Payload_t`(세션 8개), `ACL_SampleHead_t`/`ACL_SampleTlm_Payload_t`(최대 277 B), `ACL_EstLite_t`, 파일 헤더 구조체 | 새 앱. **MID가 ADCS2와 같다**(8절) |
+| **ACL 앱** (`ACL_CMD_ID 0x1868`, CC 0–9) | `ACL_StartSession/DeleteSession/SetRoutineHkEntries/SwitchInterface/ReadTlm/SetDsRoutedTlmId` 명령 payload, `ACL_StatusTlm_Payload_t`(세션 8개), `ACL_SampleHead_t`/`ACL_SampleTlm_Payload_t`(최대 277 B), `ACL_EstLite_t`, 파일 헤더 구조체 | 새 앱. **MID가 ADCS2와 같다**(7절 N4) |
 | `PAYUEL_CAM_*_Report_Payload_t` 7개 | Bcn, Shot, ProcessBinning, ImageMeta, ImageChunk 헤더, DownloadImage, DownloadRange (`PAYUEL_CAM_REPORT_PATH_LEN 96`) | CAM 리포트 검증(3절)에 쓰인다 |
 | **ADCS2** (`ADCS2_CMD_ID 0x1868`, CC 0/10/11/15/20/28/40) | `ADCS2_LogCmd_Payload_t`(FrameMask, Period, Duration, FileName[64]) | UELYSYS용. YonseiGS에 이미 있는 `BEE1012_ADCS2_CMD_ID 0x1865`와 이름이 겹치지 않는다 |
 | `BEE1012_TTC_InsertAbs/InsertRel/PlumbEntryWrite` | BEE1012 전용 TTC 구조체. 명령 최대 157 B(UELYSYS는 더 작다), chunk 162 B | 4절의 BEE1012 TTC 폼이 쓴다 |
-| LGPM 리포트 구조체 22개 | `typedef struct NAME {...}` → `typedef struct __attribute__((packed)) {...}`. 필드는 같다 | 헤더 3 B + u8 + u32라 지금 레이아웃과 크기가 같다(22 B). 이식할 때 `static_assert`로 확인 |
+| LGPM 리포트 구조체 22개 | `typedef struct NAME {...}` → `typedef struct __attribute__((packed)) {...}`. 필드는 같다 | **크기와 필드 위치가 바뀐다**: 22개 중 10개(McuAliveCheck 24→22, MainBoostSwOn 36→33, PwrSenseInfo 196→195, PwrSeqOn 92→89 등). 끝/중간의 정렬 padding이 사라져 실제 전송 레이아웃과 맞게 된다. 3절의 가변 길이 해석과 같은 커밋에서 바꾼다 |
 
 `miman_coms.h` → YonseiGS `model/device/YonseiGS_coms.h`:
 
@@ -114,13 +114,13 @@ UELYSYS 콤보는 `adcs2`(3번)가 끼어들어 뒤 항목의 번호가 하나�
 |---|---|---|---|---|
 | 1 | `test: nuri5_reference 를 GS_nuri5 1204 메뉴에 맞춤` | `tools/nuri5_reference/n5_main.cpp` (UELYSYS/SD1SAT 콤보 이름 목록, "Generate Cmd" 버튼) | 프로그램 코드 | 새 덤프로 1204 기준값 생성 |
 | 2 | `feat(csp): RDP 기본값 window 3, ack delay 2 (GS_nuri5 1204)` | `YonseiGS_csp.cpp` 상수 2개 | FTP 프로필 timeout | 빌드, `ops_test.sh` |
-| 3 | `feat(defs): ACL / ADCS2 / CAM·OBC 리포트 / BEE1012 TTC 정의 추가` | `mission_defs.h`, `YonseiGS_coms.h` (정의, ReportKind, DetermineReportKind, module_id_t, STX_DIR packed 제거) | 해석/화면 로직 | 빌드, LGPM 크기 `static_assert`, golden 전부 동일 |
-| 4 | `feat(telemetry): STX module_id / CAM / LGPM 가변 길이 / ACL 리포트 해석` | `n5_report_decoder.cpp` | BEE-1000 리포트 경로 | `n5_downlink_test.sh` (새 기대값 추가) |
+| 3 | `feat(defs): ACL / ADCS2 / CAM·OBC 리포트 / BEE1012 TTC 정의 추가` | `mission_defs.h`, `YonseiGS_coms.h` (정의, ReportKind, DetermineReportKind, module_id_t, STX_DIR packed 제거 — 크기 1156 B 그대로) | 해석/화면 로직, LGPM 구조체 | 빌드, 구조체 크기 비교, golden 전부 동일 |
+| 4 | `feat(telemetry): STX module_id / CAM / LGPM 가변 길이 / ACL 리포트 해석` | `n5_report_decoder.cpp`, `mission_defs.h`(LGPM packed) | BEE-1000 리포트 경로 | `n5_downlink_test.sh` vs GS_nuri5 1204 |
 | 5 | `feat(report): STX Module ID, OBC·CAM 비콘, ACL, LGPM 헤더 행` | `report_uelysys.cpp`, `report_roma_lgpm.cpp`, `report_tab.cpp`(Payload Hex 행) | 다른 위성 리포트 | `beacon_report_golden.sh` vs GS_nuri5 1204 |
 | 6 | `feat(telemetry): 리포트 chunk 원본 .bin 저장, 업링크 노드 로그` | `n5_report_assembler.cpp`, 업링크 태스크 | 조립 로직 | `n5_downlink_test.sh` |
 | 7 | `fix(cmdgen): CAM DOWNLOAD_RANGE CC 9, SD1SAT GPS OEM CMD LOG CC 10, TTC CommandSize 보정` | `forms_payuel_cam.cpp`, `sd1sat/forms_gps.cpp`, TTC 폼 2개, 카탈로그 CC | 다른 폼 | `cmdgen_golden.sh` golden5 vs 1204 packets (이 4개만 달라야 함) |
 | 8 | `feat(cmdgen): 5세대 명령 라벨에 CC 번호 붙이기` | `bee1012/uelysys/sd1sat_commands.cpp`, cFE 표 라벨 | BEE-1000 / COSMIC 라벨 | picker5 vs 1204 picker |
-| 9 | `feat(cmdgen): BEE1012 TTC 1100번대, UELYSYS ttc REPORT(3002)` | 카탈로그, `view/cmdgen/bee1012/forms_ttc.cpp`(신규), uelysys ttc 폼 | | picker5 / golden5 / golden5f |
+| 9 | `feat(cmdgen): BEE1012 TTC 1100번대, UELYSYS ttc REPORT(3002)` | 카탈로그, `view/cmdgen/bee1012/forms_ttc.cpp`(기존 파일에 1100번대 추가) | | picker5 / golden5 / golden5f |
 | 10 | `feat(cmdgen): UELYSYS ADCS2 / ACL 콤보, SD1SAT CFE_TIME 콤보` | 카탈로그, `view/cmdgen/uelysys/forms_adcs2.cpp`·`forms_acl.cpp`(신규) | | picker5 / golden5 / golden5f |
 | 11 | `docs: CLAUDE.md, NURI5_FEATURE_DIFF.md 에 1204 반영` | 문서 | | |
 
@@ -134,14 +134,50 @@ UELYSYS 콤보는 `adcs2`(3번)가 끼어들어 뒤 항목의 번호가 하나�
 | `bin/tle/active.dat`, `cubesat.dat` | TLE는 실행할 때 내려받는다 |
 | `SD1_FTP/cfs_minimal`, `UYS_ftp_up/acl.so`, `ds_file_tbl.tbl`, `ds_filter_tbl.tbl`, `build/run.sh` | 위성에 FTP로 올리는 파일(SD1-SAT 위성 쪽 실행 스크립트 `/mnt/sdcard/arbalabs/run.sh` 등). GS 코드가 아니다. 필요하면 `data/` 아래에 따로 복사 |
 
-## 7. GS_nuri5 1204의 결함 (그대로 옮기지 않음)
+## 7. GS_nuri5 1204의 결함
+
+**결정 (2026-12-04)**: N1–N3, N6, N7은 **GS_nuri5와 똑같이** 옮기고 CLAUDE.md Known defects에 기록한다(이전 이식과 달리 고치지 않음).
+N5는 고친다: ACL 명령을 UELYSYS "All"에도 표시한다(picker 비교에서 이 차이만 예외). N4는 FSW 확인 전까지 GS_nuri5와 같게 둔다.
 
 | # | 위치 | 문제 | 처리 |
 |---|---|---|---|
-| N1 | LGPM 해석 22곳 | `memcpy(&v.u.lgpm_x, payload, payload_len)`: 길이를 확인하기 전에 받은 길이만큼 구조체에 복사한다(구조체 22 B보다 긴 응답이면 union 다른 멤버까지 덮음). `else false;`는 아무 일도 하지 않는 문장이라 3 B 미만 응답이 다음 검사로 넘어간다 | 길이를 확인한 뒤 `min(payload_len, sizeof)`만 복사, 3 B 미만은 `return false` |
-| N2 | LGPM 화면 | `len = header.length − 5`가 0보다 작거나 12보다 크면 Reply Message / CRC를 구조체 밖에서 읽는다 | 원본 바이트(`raw_bytes`, `raw_size`) 범위 안에서만 읽음 |
-| N3 | OBC 비콘 화면 | `BootTime_a/b`(uint32)를 `csp_htobe16` + `PRIu16`으로 표시 → 상위 16비트를 잃는다 | `csp_htobe32` + `PRIu32` |
+| N1 | LGPM 해석 22곳 | `memcpy(&v.u.lgpm_x, payload, payload_len)`: 길이를 확인하기 전에 받은 길이만큼 구조체에 복사한다(구조체 22 B보다 긴 응답이면 union 다른 멤버까지 덮음). `else false;`는 아무 일도 하지 않는 문장이라 3 B 미만 응답이 다음 검사로 넘어간다 | 그대로 옮김 |
+| N2 | LGPM 화면 | `len = header.length − 5`가 0보다 작거나 12보다 크면 Reply Message / CRC를 구조체 밖에서 읽는다 | 그대로 옮김 |
+| N3 | OBC 비콘 화면 | `BootTime_a/b`(uint32)를 `csp_htobe16` + `PRIu16`으로 표시 → 상위 16비트를 잃는다 | 그대로 옮김 |
 | N4 | `DetermineReportKind` | `ACL_CMD_ID`와 `ADCS2_CMD_ID`가 모두 `0x1868`이다. ACL 검사가 먼저라 ADCS2 응답(CC 0, 그리고 ACL CC 0–9와 겹치는 CC)이 ACL 리포트로 표시된다 | 동작은 GS_nuri5와 같게 두고, MID가 맞는지 FSW 확인 필요 (CLAUDE.md Known defects) |
-| N5 | UELYSYS "All" 필터 | `IsUelysysCommandIndex`가 `sub_index <= 34`까지만 돌아서 ACL(35) 명령이 "All"에 나오지 않는다 | 결정 필요: GS_nuri5와 같게 둘지 / "All"에 넣을지 |
-| N6 | ACL READTLM 화면 | `memcpy(&p, view.raw_bytes, sizeof(p))`: 받은 길이와 관계없이 285 B를 읽는다 | `raw_size` 만큼만 복사 |
-| N7 | ACL/ADCS2 폼 | 버튼 이름이 모두 `"Generate Cmd"`(ID 태그 없음). 한 번에 한 폼만 그려서 지금은 충돌하지 않는다 | 공용 폼으로 옮기면 사라짐 |
+| N5 | UELYSYS "All" 필터 | `IsUelysysCommandIndex`가 `sub_index <= 34`까지만 돌아서 ACL(35) 명령이 "All"에 나오지 않는다 | "All"에도 표시 (고침) |
+| N6 | ACL READTLM 화면 | `memcpy(&p, view.raw_bytes, sizeof(p))`: 받은 길이와 관계없이 285 B를 읽는다 | 그대로 옮김 |
+| N7 | ACL/ADCS2 폼 | 버튼 이름이 모두 `"Generate Cmd"`(ID 태그 없음). 한 번에 한 폼만 그려서 지금은 충돌하지 않는다 | 그대로 옮김 (`NoArgCommandForm` 에 버튼 글자 인자를 추가해 인자 없는 명령도 "Generate Cmd") |
+| N8 | ADCS2 LOG(12340) 폼 | `char filename[64] = {0};` 이 static 이 아니라 매 프레임 비워진다 → 입력이 남지 않고 FileName 은 늘 0 으로 나간다 | 그대로 옮김 |
+| N9 | STX READFILE 화면 | 초기화하지 않은 구조체에 `p + 2` 부터 `ret_val_size`(최대 512) 바이트를 복사한다. 받은 길이가 짧으면 나머지는 쓰레기 값, 길면 구조체(510 B) 밖까지 쓰고 받은 버퍼 밖 2 B 를 읽는다 | 그대로 옮김 |
+
+## 8. 반영 결과 (2026-12-04)
+
+| # | 커밋 | 확인 결과 |
+|---|---|---|
+| 1 | `905de3b` test: nuri5_reference 1204 메뉴 | 1204 기준값(`picker.txt`/`packets.txt`) 생성 |
+| 2 | `29b6912` feat(csp): RDP window 3, ack delay 2 | 빌드, `ops_test.sh` 실패 0 |
+| 3 | `da45562` feat(defs) | golden 7개 파일 모두 이전과 같음, 구조체 크기 같음 |
+| 4 | `66e0a55` feat(telemetry): 리포트 해석 | `n5_downlink_test.sh` 공통 부분: 아래 "남은 차이"만 다름 |
+| 5 | `4613a27` feat(report): 리포트 화면 | `beacon_report_golden.sh` BEE1012/UELYSYS/SD1SAT 모드 128,223 사례 같음 (예외는 아래) |
+| 6 | `b7b5f8d` feat(telemetry): chunk 저장, 노드 로그 | `n5_downlink_test.sh`: GS_nuri5 chunk 25개가 모두 같은 바이트로 있음, ours-only 실패 0 |
+| 7 | `eb71512` fix(cmdgen): CC 2건, CommandSize | golden5 는 6609/12010 만 바뀜, 1204 기준과 패킷 차이 0 |
+| 8 | `01d54f5` feat(catalog): 라벨 | 패킷 변화 없음, 라벨 1204 와 모두 같음 |
+| — | `e603a1e` test: cmdgen_golden 이 "Generate Cmd" 도 누름 | 기존 결과 같음 |
+| 9 | `4eb8c07` feat(cmdgen): BEE1012 ttc 1100번대, 3002 | BEE1012 콤보 같음, 패킷 차이 0 |
+| 10 | `cafc891` feat(cmdgen): adcs2 / ACL / CFE_TIME | 패킷 차이 0, 콤보 차이는 UELYSYS All 의 124xx(N5)뿐. BEE-1000 golden/forms/catalog 그대로 |
+
+순서는 5절 계획과 조금 다르다(7–10을 5–6보다 먼저 커밋, 11은 이 문서 커밋). 파일이 겹치지 않아 각 커밋은 따로 빌드된다.
+
+**남은 차이 (모두 의도했거나 이전부터 있던 것)**
+
+| 하네스 | 차이 | 이유 |
+|---|---|---|
+| `cmdgen_golden` | 6400–6405, 6800–6804 패킷이 GS_nuri5 에만 있음 | 메뉴에 없는 숨은 명령. 1204 이전부터 같음 |
+| `n5_downlink_test` | 포트 10 + MID 0x1870 리포트 128 CC | 이 저장소는 포트 10 의 0x1870 을 PAYYONSEI I2C 로 본다 (`8cdf17a`, 1204 이전부터) |
+| `n5_downlink_test` | 리포트 chunk `.bin` 이 이 저장소에 더 많음 | GS_nuri5 는 ms 단위 이름을 `"wb"` 로 열어 같은 ms 의 chunk 를 덮어쓴다. 여기는 `OpenTelemetryFile`(겹치면 번호를 붙임)이라 chunk 마다 1개 |
+| `beacon_report_golden` | 비콘 "데이터 없음" 화면 4개 | 1204 이전부터 다름 (GS_nuri5 비콘 화면 코드는 1204 에서 바뀌지 않음) |
+| `beacon_report_golden` | STX 파일 이름 문자열(54/55/56/58/64), SD1SAT EPS cc 3 | 이 저장소는 문자열 필드를 `%.*s` 로 필드 길이까지만 찍는다 (이전부터) |
+| `beacon_report_golden` | STX READFILE(57) | N9: 초기화하지 않은 바이트라 두 빌드의 값이 다르다 |
+| `beacon_report_golden` | GS_nuri5 가 STX DIR/DIRNEXT, SD1SAT EPS cc 21, SD1SAT UTRX cc 10/12/13/20–22/30/31 에서 죽음 | GS_nuri5 쪽 메모리 오류. 이 저장소는 범위를 제한해 읽어 죽지 않는다 (비교에서 그 사례만 뺌). 한 프로세스에서 계속 돌리면 앞 사례가 망가뜨린 메모리 때문에 엉뚱한 곳에서 죽으므로, 하네스는 죽은 사례 다음부터 다시 돌려야 한다 |
+

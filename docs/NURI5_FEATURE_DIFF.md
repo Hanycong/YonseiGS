@@ -3,6 +3,7 @@
 - **BASE**: YonseiGS가 갈라져 나온 코드. YonseiGS `be6d8c5`(2026-06-02)
 - **NURI5**: `DSS/GS_nuri5` main `5ad9f91`(2026-11-03, 56커밋). 실제 5차 발사 운용 버전
 - **CURRENT**: 리팩토링 브랜치 `claude/magical-clarke-1nv81b`. 구조는 이쪽을 유지
+- **1204 업데이트**: 이 문서는 NURI5 `5ad9f91` 기준이다. 그 뒤 `8a5a802`(2026-12-04)의 변경과 반영 결과는 [NURI5_UPDATE_1204.md](NURI5_UPDATE_1204.md)에 따로 적었다 (CURRENT에 반영 완료)
 
 | 파일 | BASE | NURI5 |
 |---|---|---|

@@ -302,6 +302,13 @@ structure and bug fixes win. Feature diff table: [docs/NURI5_FEATURE_DIFF.md](do
 - **FTP**: engines V1 force (port 15) / V2 (port 9, default) / Ryu (port 19, `lib/libftp_client_ryu`, upstream NO-GO → opt-in),
   Stop + resume, Dest Node (`FtpShared.dest_node`) as FTP host. AMP: `AmpOn()` single entry, `AmpTimerStop` flag.
   Control: WATCHDOG buttons (UTRX WDT CLEAR, EPS WDT CLEAR ALL). `csp_buffer_init(2048)`, rotator read-fail retry 1 s.
+- **1204 update** (GS_nuri5 `5ad9f91` → `8a5a802`, 2026-12-04): see [docs/NURI5_UPDATE_1204.md](docs/NURI5_UPDATE_1204.md).
+  RDP default window 3 / ack delay count 2; STX reports carry a 2-byte module ID; LGPM reports are packed + variable length;
+  ACL app (MID 0x1868 = ADCS2's MID) and UELYSYS adcs2 combo (`view/cmdgen/uelysys/forms_{adcs2,acl}.cpp`, ACL also listed in
+  "All" unlike GS_nuri5); BEE1012 ttc uses 1100–1128 (BEE1012_TTC structs) instead of 3000s; SD1-SAT CFE_TIME combo;
+  labels carry the CC (`"10_ds SET_DEST_EXT"`); report chunks saved to `<raw>/report_chunk/*.bin` (never overwritten,
+  unlike GS_nuri5). GS_nuri5 1204's own defects were ported **as-is** by decision (N1–N4, N6–N9 below).
+  `NoArgCommandForm` takes an optional button label; `SendCfePayloadCommand5` (cmdgen5_common) sends header + payload.
 - **Verification**: `tools/nuri5_reference.sh <GS_nuri5> <OUT>` dumps GS_nuri5's command menus/packets;
   `tools/cmdgen_golden.sh` now also writes `picker5.txt` / `golden5.txt` in the same format (must match).
   `tools/n5_downlink_test.sh` (receive/parse/save vs GS_nuri5), `tools/beacon_report_golden.sh` (rendered text vs GS_nuri5),
@@ -399,6 +406,15 @@ Duplicate code was folded into shared classes/functions (source 91k → 73k line
   waits for `iteration` beacons).
 - After every pass AutoPilot sets `use = false` on all satellites and re-downloads the TLE, so
   the Pass Schedule list empties until satellites are selected again in TLE Manager.
+- **GS_nuri5 1204 defects, ported as-is** (docs/NURI5_UPDATE_1204.md §7):
+  N1 LGPM decode memcpys `payload_len` bytes into the union member before checking the length, and `else false;` is a
+  no-op (short replies fall through); N2 LGPM view reads Reply Message/CRC outside the struct when `length - 5` is < 0
+  or > 12; N3 OBC beacon `BootTime_a/b` (uint32) shown via `csp_htobe16` (upper 16 bits lost); N4 `ACL_CMD_ID` ==
+  `ADCS2_CMD_ID` (0x1868) and ACL is checked first, so ADCS2 replies with CC 0–9 are shown as ACL (needs FSW
+  confirmation); N6 ACL READTLM view copies 285 B regardless of the received length; N8 ADCS2 LOG (12340) `filename`
+  is a non-static local, so input is lost every frame and FileName is always sent as zeros; N9 STX READFILE view
+  copies `ret_val_size` (up to 512) bytes from `p + 2` into an uninitialized 510-byte struct (garbage when short,
+  overflow when long).
 - `SatelliteObject::Initializer` propagates all 64 `_nextaos` slots, including empty ones (default
   `DateTime`, year 1) when there are fewer than 64 passes in 7 days → SGP4 throws `(e <= -0.001)`,
   caught and logged as `[DEBUG]`, for every satellite on TLE Manager **Select**. Harmless today
