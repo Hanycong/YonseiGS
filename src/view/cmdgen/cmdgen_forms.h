@@ -58,6 +58,8 @@ bool DrawUelysysGpioForms(uint16_t fnccode);                    // UELYSYS gpio
 bool DrawUelysysSchLabForms(uint16_t fnccode);                  // UELYSYS sch_lab
 bool DrawUelysysSpForms(uint16_t fnccode);                      // UELYSYS sp
 bool DrawUelysysStxForms(uint16_t fnccode);                     // UELYSYS stx
+bool DrawUelysysAdcs2Forms(uint16_t fnccode);                   // UELYSYS adcs2 (GS_nuri5 1204)
+bool DrawUelysysAclForms(uint16_t fnccode);                     // UELYSYS ACL (GS_nuri5 1204)
 bool DrawUelysysTtcForms(uint16_t fnccode);                     // UELYSYS ttc
 bool DrawUelysysPayuelObcForms(uint16_t fnccode);               // UELYSYS payuel_obc
 bool DrawUelysysPayuelCamForms(uint16_t fnccode);               // UELYSYS payuel_cam

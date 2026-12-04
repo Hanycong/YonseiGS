@@ -6,6 +6,10 @@
 #include <fstream>
 #include <sstream>
 #include <string>
+#include <vector>
+
+#include "ccsds_cmd.h"
+#include "telecommand_sender.h"
 
 extern Console console;
 
@@ -152,4 +156,14 @@ std::vector<std::vector<float>> AIOBC_datachunk_parser(std::string path)
 
     file.close();
     return data;
+}
+
+void SendCfePayloadCommand5(uint16_t msgid, uint8_t fnccode, const void *payload, size_t payload_size)
+{
+    WriteSystemName(msgid);
+    std::vector<uint8_t> cmd(CFE_SB_CMD_HDR_SIZE + payload_size, 0);
+    if (payload_size > 0)
+        memcpy(cmd.data() + CFE_SB_CMD_HDR_SIZE, payload, payload_size);
+    mim::tc::EncodeCfeCommand16(cmd.data(), cmd.size(), msgid, fnccode);
+    mim::tc::SendTelecommand(cmd.data(), cmd.size(), MIM_PT_TMTC_TEST);
 }

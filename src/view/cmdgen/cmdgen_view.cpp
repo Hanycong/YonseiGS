@@ -103,7 +103,9 @@ void DrawCmdGeneratorBody(bool initial_mode)
         || DrawSd1SatPaysd1LothanForms(id)
         || DrawSd1SatSnbpForms(id)
         || DrawSd1SatGpsForms(id)
-        || DrawSd1SatFmForms(id);
+        || DrawSd1SatFmForms(id)
+        || DrawUelysysAdcs2Forms(id)
+        || DrawUelysysAclForms(id);
         return;
     }
 

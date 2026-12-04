@@ -26,8 +26,10 @@ public:
     // id      : 명령 번호 (명령 카탈로그의 id)
     // msgid   : 기본 Message ID,  fnccode : 기본 Function Code
     // tag     : 위젯 ID 꼬리표 ("##direct_1801" 등, 화면에 보이지 않음). 없으면 ""
-    constexpr NoArgCommandForm(int id, uint16_t msgid, uint8_t fnccode, const char * tag, Labels labels = kShort)
-        : id_(id), msgid_(msgid), fnccode_(fnccode), tag_(tag), labels_(labels) {}
+    // button  : 버튼 글자 (GS_nuri5 1204 의 ADCS2/ACL 은 "Generate Cmd")
+    constexpr NoArgCommandForm(int id, uint16_t msgid, uint8_t fnccode, const char * tag, Labels labels = kShort,
+                               const char * button = "Generate CMD")
+        : id_(id), msgid_(msgid), fnccode_(fnccode), tag_(tag), labels_(labels), button_(button) {}
 
     int  Id() const { return id_; }
     void Draw();
@@ -38,6 +40,7 @@ private:
     uint8_t      fnccode_;
     const char * tag_;
     Labels       labels_;
+    const char * button_;
 };
 
 // forms[0..count) 에서 번호가 id 인 폼을 찾아 그린다. 있으면 true

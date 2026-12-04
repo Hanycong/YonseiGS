@@ -28,7 +28,7 @@ void NoArgCommandForm::Draw()
         ImGui::InputScalar(label, ImGuiDataType_U8, &fnccode_);
     }
 
-    snprintf(label, sizeof(label), "Generate CMD%s", tag_);
+    snprintf(label, sizeof(label), "%s%s", button_, tag_);
     if (ImGui::Button(label))
         mim::vm::CmdGeneratorViewModel().SendNoArgCommand(msgid_, fnccode_);
 }

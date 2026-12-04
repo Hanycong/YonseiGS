@@ -701,6 +701,23 @@ static const CommandDef kCommands[] = {
     {  9918, "18_SDR_CONTROLLER PSDR_UPDATE_FW",               "UELYSYS",   "SDR_CONTROLLER",    "SDR_CONTROLLER",    0x1840,  18, CmdKind::Single,   Criticality::Hazardous, true },
     {  9919, "19_SDR_CONTROLLER PSDR_GET_CUR_FW",              "UELYSYS",   "SDR_CONTROLLER",    "SDR_CONTROLLER",    0x1840,  19, CmdKind::Single,   Criticality::Hazardous, true },
     {  9920, "20_SDR_CONTROLLER PSDR_GET_THERMAL",             "UELYSYS",   "SDR_CONTROLLER",    "SDR_CONTROLLER",    0x1840,  20, CmdKind::Single,   Criticality::Config,    true },
+    { 12300, "00_ADCS2_NOOP",                                  "UELYSYS",   "adcs2",             "adcs2",             0x1868,   0, CmdKind::Single,   Criticality::Query,     true },
+    { 12310, "10_ADCS2_GET_ATTITUDE",                          "UELYSYS",   "adcs2",             "adcs2",             0x1868,  10, CmdKind::Single,   Criticality::Query,     true },
+    { 12311, "11_ADCS2_GET_ATTITUDE_HIRES",                    "UELYSYS",   "adcs2",             "adcs2",             0x1868,  11, CmdKind::Single,   Criticality::Query,     true },
+    { 12315, "15_ADCS2_GET_CONTROLLER",                        "UELYSYS",   "adcs2",             "adcs2",             0x1868,  15, CmdKind::Single,   Criticality::Query,     true },
+    { 12320, "20_ADCS2_GET_RAW_CALIBRATED_MAG_SENSOR",         "UELYSYS",   "adcs2",             "adcs2",             0x1868,  20, CmdKind::Single,   Criticality::Query,     true },
+    { 12328, "28_ADCS2_GET_RAW_CALIBRATED_HSS_SENSOR",         "UELYSYS",   "adcs2",             "adcs2",             0x1868,  28, CmdKind::Single,   Criticality::Query,     true },
+    { 12340, "40_ADCS2_LOG",                                   "UELYSYS",   "adcs2",             "adcs2",             0x1868,  40, CmdKind::Single,   Criticality::Config,    true },
+    { 12400, "00_ACL_NOOP",                                    "UELYSYS",   "ACL",               "ACL",               0x1868,   0, CmdKind::Single,   Criticality::Query,     true },
+    { 12401, "01_ACL_RESET_COUNTERS",                          "UELYSYS",   "ACL",               "ACL",               0x1868,   1, CmdKind::Single,   Criticality::Config,    true },
+    { 12402, "02_ACL_GET_STATUS",                              "UELYSYS",   "ACL",               "ACL",               0x1868,   2, CmdKind::Single,   Criticality::Query,     true },
+    { 12403, "03_ACL_START_SESSION",                           "UELYSYS",   "ACL",               "ACL",               0x1868,   3, CmdKind::Single,   Criticality::Config,    true },
+    { 12404, "04_ACL_DELETE_SESSION",                          "UELYSYS",   "ACL",               "ACL",               0x1868,   4, CmdKind::Single,   Criticality::Config,    true },
+    { 12405, "05_ACL_DELETE_ALL_SESSION",                      "UELYSYS",   "ACL",               "ACL",               0x1868,   5, CmdKind::Single,   Criticality::Config,    true },
+    { 12406, "06_ACL_SET_ROUTINE_HK_ENTRIES",                  "UELYSYS",   "ACL",               "ACL",               0x1868,   6, CmdKind::Single,   Criticality::Config,    true },
+    { 12407, "07_ACL_SWITCH_INTERFACE",                        "UELYSYS",   "ACL",               "ACL",               0x1868,   7, CmdKind::Single,   Criticality::Config,    true },
+    { 12408, "08_ACL_READ_TLM",                                "UELYSYS",   "ACL",               "ACL",               0x1868,   8, CmdKind::Single,   Criticality::Query,     true },
+    { 12409, "09_ACL_SET_DS_ROUTED_TLM",                       "UELYSYS",   "ACL",               "ACL",               0x1868,   9, CmdKind::Single,   Criticality::Config,    true },
 };
 
 // 서브시스템 콤보 (0번 "All" 은 이 위성 명령 전체, 마지막 "Generic / Manual" 은 공용 원시 명령 0~9)
@@ -708,6 +725,7 @@ static const char * const kCategories[] = {
     "All",
     "MEOW",
     "adcs",
+    "adcs2",
     "ci_lab",
     "ds",
     "eo",
@@ -739,6 +757,7 @@ static const char * const kCategories[] = {
     "cfe_srl",
     "PAYYONSEI_OBC",
     "SDR_CONTROLLER",
+    "ACL",
     "Generic / Manual",
 };
 

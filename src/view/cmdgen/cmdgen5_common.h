@@ -274,6 +274,9 @@ bool BuildAIOBCDataChunkCommand(AIOBC_DataChunkCmd_t &cmd, uint16_t msgid, uint8
 // AIOBC DATA CHUNK CSV (줄마다 float 34개)
 std::vector<std::vector<float>> AIOBC_datachunk_parser(std::string path);
 size_t UelysysCopyHexBytes(uint8_t *dst, size_t dst_size, const char *hex_text);
+// 머리 8 B + payload 명령을 조립해 보낸다 (TC 로그에 앱 이름, 2바이트 길이, MIM_PT_TMTC_TEST).
+// GS_nuri5 1204 의 ADCS2/ACL 폼이 case 마다 적던 조립 코드와 같은 바이트
+void SendCfePayloadCommand5(uint16_t msgid, uint8_t fnccode, const void *payload, size_t payload_size);
 
 // BEE1012/UELYSYS cFE 코어·THRUST·PAYYONSEI·SDR 표 기반 명령 (forms_cfe_table.cpp). 처리한 번호면 true
 bool DrawBee1012CfeCommandEditor(int gui_index);
