@@ -262,6 +262,7 @@ static const CommandDef kCommands[] = {
     {  2985, "85_eps CSP_UPTIME",                              "UELYSYS",   "eps",               "eps",               0x1875,  85, CmdKind::Single,   Criticality::Query,     true },
     {  3000, "0_ttc NOOP",                                     "UELYSYS",   "ttc",               "ttc",               0x1880,   0, CmdKind::Single,   Criticality::Query,     true },
     {  3001, "1_ttc RESET_COUNTERS",                           "UELYSYS",   "ttc",               "ttc",               0x1880,   1, CmdKind::Single,   Criticality::Config,    true },
+    {  3002, "2_ttc REPORT",                                   "UELYSYS",   "ttc",               "ttc",               0x1880,   2, CmdKind::Single,   Criticality::Query,     true },
     {  3010, "10_ttc GET_TIMELINE_HK",                         "UELYSYS",   "ttc",               "ttc",               0x1880,  10, CmdKind::Single,   Criticality::Query,     true },
     {  3011, "11_ttc RESET_TIMELINE_HK",                       "UELYSYS",   "ttc",               "ttc",               0x1880,  11, CmdKind::Single,   Criticality::Config,    true },
     {  3012, "12_ttc GET_PENDING_ENTRY_COUNT",                 "UELYSYS",   "ttc",               "ttc",               0x1880,  12, CmdKind::Single,   Criticality::Query,     true },
