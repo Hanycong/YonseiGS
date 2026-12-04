@@ -78,8 +78,12 @@ bool DrawUelysysMeowForms(uint16_t fnccode)
             ImGui::InputScalar("CommandSize", ImGuiDataType_U16, &cmd.CommandSize);
             ImGui::InputTextMultiline("Command hex", command_hex, sizeof(command_hex), ImVec2(0, ImGui::GetTextLineHeight() * 4));
             size_t copied = UelysysCopyHexBytes(cmd.Command, sizeof(cmd.Command), command_hex);
-            if (cmd.CommandSize > copied) cmd.CommandSize = (uint16_t)copied;
             if (ImGui::Button("Generate CMD##direct_3015")) {
+                // GS_nuri5 1204: 누를 때 CommandSize 가 hex 바이트 수와 다르면 맞추고 알린다
+                if (cmd.CommandSize != copied) {
+                    cmd.CommandSize = (uint16_t)copied;
+                    console.AddLog("Command Size mismatch. Correct CommandSize to %d\n", (int)copied);
+                }
                 WriteSystemName(msgid);
                 mim::tc::EncodeCfeCommand16(&cmd, sizeof(cmd), msgid, fnccode);
                 mim::tc::SendTelecommand(&cmd, (sizeof(cmd)), MIM_PT_TMTC_TEST);

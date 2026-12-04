@@ -53,7 +53,7 @@ bool DrawSd1SatGpsForms(uint16_t fnccode)
     {
         case 12010: { // gps oem cmd log
             static uint16_t msgid = SD1SAT_GPS_CMD_ID;
-            static uint8_t fnccode = SD1SAT_GPS_GET_APPDATA_CC;
+            static uint8_t fnccode = SD1SAT_GPS_OEM_CMD_LOG_CC;   // GS_nuri5 1204: GET_APPDATA(3) -> OEM_CMD_LOG(10)
             static GPS_OEM_Cmd_Log_Payload_t payload{};
             ImGui::InputScalar("msgid", ImGuiDataType_U16, &msgid);
             ImGui::InputScalar("fnccode", ImGuiDataType_U8, &fnccode);

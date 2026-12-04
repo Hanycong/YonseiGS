@@ -496,7 +496,7 @@ static const CommandDef kCommands[] = {
     {  6606, "payuel_cam CHUNK DOWNLOAD",                     "UELYSYS",   "payuel_cam",        "payuel_cam",        0x18c3,   6, CmdKind::Single,   Criticality::Config,    true },
     {  6607, "payuel_cam SEND BCN",                           "UELYSYS",   "payuel_cam",        "payuel_cam",        0x18c3,   7, CmdKind::Single,   Criticality::Query,     true },
     {  6608, "payuel_cam DOWNLOAD IMAGE",                     "UELYSYS",   "payuel_cam",        "payuel_cam",        0x18c3,   8, CmdKind::Single,   Criticality::Config,    true },
-    {  6609, "payuel_cam DOWNLOAD_IMAGE_RANGE",               "UELYSYS",   "payuel_cam",        "payuel_cam",        0x18c3,   8, CmdKind::Single,   Criticality::Config,    true },
+    {  6609, "payuel_cam DOWNLOAD_IMAGE_RANGE",               "UELYSYS",   "payuel_cam",        "payuel_cam",        0x18c3,   9, CmdKind::Single,   Criticality::Config,    true },
     {  6610, "payuel_cam_REPORT_BCN",                         "UELYSYS",   "payuel_cam",        "payuel_cam",        0x18c3,  10, CmdKind::Single,   Criticality::Query,     true },
     {  7000, "PAYUEL_LGPM NOOP",                              "UELYSYS",   "payuel_lgpm",       "payuel_lgpm",       0x1835,   0, CmdKind::Single,   Criticality::Query,     true },
     {  7001, "PAYUEL_LGPM RESET_COUNTERS",                    "UELYSYS",   "payuel_lgpm",       "payuel_lgpm",       0x1835,   1, CmdKind::Single,   Criticality::Config,    true },

@@ -267,7 +267,7 @@ static const CommandDef kCommands[] = {
     { 12001, "GPS RESET COUNTERS",                            "SD1-SAT",   "GPS",               "GPS",               0x1990,   1, CmdKind::Single,   Criticality::Config,    true },
     { 12002, "GPS GET COUNTERS",                              "SD1-SAT",   "GPS",               "GPS",               0x1990,   2, CmdKind::Single,   Criticality::Query,     true },
     { 12003, "GPS GET APPDATA",                               "SD1-SAT",   "GPS",               "GPS",               0x1990,   3, CmdKind::Single,   Criticality::Query,     true },
-    { 12010, "GPS OEM CMD LOG",                               "SD1-SAT",   "GPS",               "GPS",               0x1990,   3, CmdKind::Single,   Criticality::Config,    true },
+    { 12010, "GPS OEM CMD LOG",                               "SD1-SAT",   "GPS",               "GPS",               0x1990,  10, CmdKind::Single,   Criticality::Config,    true },
     { 12011, "GPS OEM MD LOG ONCE",                           "SD1-SAT",   "GPS",               "GPS",               0x1990,  11, CmdKind::Single,   Criticality::Config,    true },
     { 12012, "GPS OEM CMD LOG ONTIME",                        "SD1-SAT",   "GPS",               "GPS",               0x1990,  12, CmdKind::Single,   Criticality::Config,    true },
     { 12013, "GPS OEM CMD LOG ONCHANGED",                     "SD1-SAT",   "GPS",               "GPS",               0x1990,  13, CmdKind::Single,   Criticality::Config,    true },

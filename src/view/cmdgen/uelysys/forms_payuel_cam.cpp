@@ -136,7 +136,7 @@ bool DrawUelysysPayuelCamForms(uint16_t fnccode)
 
         case 6609: { // payuel_cam DOWNLOAD_IMAGE_RANGE
             static uint16_t msgid=(uint16_t)(UELYSYS_PAYUEL_CAM_CMD_ID);; 
-            static uint8_t fnccode=(uint8_t)(UELYSYS_PAYUEL_CAM_DOWNLOAD_IMAGE_CC);
+            static uint8_t fnccode=(uint8_t)(UELYSYS_PAYUEL_CAM_DOWNLOAD_RANGE_CC);   // GS_nuri5 1204: 8 -> 9
             struct __attribute__((packed)) Payload { 
                 uint8_t ImageSlot; 
                 uint8_t ImageNumber; 
