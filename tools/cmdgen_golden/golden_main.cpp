@@ -23,6 +23,7 @@
 #include "../../src/view/YonseiGS_imgui.cpp"
 #include "legacy_tables.h"
 
+#include <strings.h>
 #include <string>
 #include <vector>
 #include <map>
@@ -79,9 +80,10 @@ bool Button(const char* label, const ImVec2&)
     Rec("Button", label);
     if (!g_press)
         return false;
-    // 5차 위성 폼은 "Generate CMD##<id>" 처럼 ID 를 붙인 버튼을 쓴다 (GS_nuri5 하네스와 같은 기준)
+    // 5차 위성 폼은 "Generate CMD##<id>" 처럼 ID 를 붙인 버튼을 쓴다 (GS_nuri5 하네스와 같은 기준).
+    // GS_nuri5 1204 의 ADCS2 / ACL 폼은 "Generate Cmd" 라 대소문자는 가리지 않는다
     if (mim::sat::Current() != mim::sat::SAT_BEE1000)
-        return strncmp(label, "Generate CMD", 12) == 0;
+        return strncasecmp(label, "Generate CMD", 12) == 0;
     return strcmp(label, "Generate CMD") == 0;
 }
 bool InputScalar(const char* label, ImGuiDataType data_type, void* p_data, const void*, const void*, const char* format, ImGuiInputTextFlags)
