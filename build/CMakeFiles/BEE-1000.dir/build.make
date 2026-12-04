@@ -56,10 +56,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/hyyang/GS_refactoring/YonseiGS
+CMAKE_SOURCE_DIR = /home/jsj/GS/YonseiGS
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/hyyang/GS_refactoring/YonseiGS/build
+CMAKE_BINARY_DIR = /home/jsj/GS/YonseiGS/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/BEE-1000.dir/depend.make
@@ -72,230 +72,3227 @@ include CMakeFiles/BEE-1000.dir/progress.make
 # Include the compile flags for this target's objects.
 include CMakeFiles/BEE-1000.dir/flags.make
 
-CMakeFiles/BEE-1000.dir/src/miman_config.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
-CMakeFiles/BEE-1000.dir/src/miman_config.cpp.o: ../src/miman_config.cpp
-CMakeFiles/BEE-1000.dir/src/miman_config.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/hyyang/GS_refactoring/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/BEE-1000.dir/src/miman_config.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/miman_config.cpp.o -MF CMakeFiles/BEE-1000.dir/src/miman_config.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/miman_config.cpp.o -c /home/hyyang/GS_refactoring/YonseiGS/src/miman_config.cpp
+CMakeFiles/BEE-1000.dir/src/common/YonseiGS_config.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/common/YonseiGS_config.cpp.o: ../src/common/YonseiGS_config.cpp
+CMakeFiles/BEE-1000.dir/src/common/YonseiGS_config.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/BEE-1000.dir/src/common/YonseiGS_config.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/common/YonseiGS_config.cpp.o -MF CMakeFiles/BEE-1000.dir/src/common/YonseiGS_config.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/common/YonseiGS_config.cpp.o -c /home/jsj/GS/YonseiGS/src/common/YonseiGS_config.cpp
 
-CMakeFiles/BEE-1000.dir/src/miman_config.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/miman_config.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/hyyang/GS_refactoring/YonseiGS/src/miman_config.cpp > CMakeFiles/BEE-1000.dir/src/miman_config.cpp.i
+CMakeFiles/BEE-1000.dir/src/common/YonseiGS_config.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/common/YonseiGS_config.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/common/YonseiGS_config.cpp > CMakeFiles/BEE-1000.dir/src/common/YonseiGS_config.cpp.i
 
-CMakeFiles/BEE-1000.dir/src/miman_config.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/miman_config.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/hyyang/GS_refactoring/YonseiGS/src/miman_config.cpp -o CMakeFiles/BEE-1000.dir/src/miman_config.cpp.s
+CMakeFiles/BEE-1000.dir/src/common/YonseiGS_config.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/common/YonseiGS_config.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/common/YonseiGS_config.cpp -o CMakeFiles/BEE-1000.dir/src/common/YonseiGS_config.cpp.s
 
-CMakeFiles/BEE-1000.dir/src/miman_coms.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
-CMakeFiles/BEE-1000.dir/src/miman_coms.cpp.o: ../src/miman_coms.cpp
-CMakeFiles/BEE-1000.dir/src/miman_coms.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/hyyang/GS_refactoring/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/BEE-1000.dir/src/miman_coms.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/miman_coms.cpp.o -MF CMakeFiles/BEE-1000.dir/src/miman_coms.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/miman_coms.cpp.o -c /home/hyyang/GS_refactoring/YonseiGS/src/miman_coms.cpp
+CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_coms.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_coms.cpp.o: ../src/model/device/YonseiGS_coms.cpp
+CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_coms.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_coms.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_coms.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_coms.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_coms.cpp.o -c /home/jsj/GS/YonseiGS/src/model/device/YonseiGS_coms.cpp
 
-CMakeFiles/BEE-1000.dir/src/miman_coms.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/miman_coms.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/hyyang/GS_refactoring/YonseiGS/src/miman_coms.cpp > CMakeFiles/BEE-1000.dir/src/miman_coms.cpp.i
+CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_coms.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_coms.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/device/YonseiGS_coms.cpp > CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_coms.cpp.i
 
-CMakeFiles/BEE-1000.dir/src/miman_coms.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/miman_coms.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/hyyang/GS_refactoring/YonseiGS/src/miman_coms.cpp -o CMakeFiles/BEE-1000.dir/src/miman_coms.cpp.s
+CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_coms.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_coms.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/device/YonseiGS_coms.cpp -o CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_coms.cpp.s
 
-CMakeFiles/BEE-1000.dir/src/miman_csp.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
-CMakeFiles/BEE-1000.dir/src/miman_csp.cpp.o: ../src/miman_csp.cpp
-CMakeFiles/BEE-1000.dir/src/miman_csp.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/hyyang/GS_refactoring/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/BEE-1000.dir/src/miman_csp.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/miman_csp.cpp.o -MF CMakeFiles/BEE-1000.dir/src/miman_csp.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/miman_csp.cpp.o -c /home/hyyang/GS_refactoring/YonseiGS/src/miman_csp.cpp
+CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_csp.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_csp.cpp.o: ../src/model/device/YonseiGS_csp.cpp
+CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_csp.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_csp.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_csp.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_csp.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_csp.cpp.o -c /home/jsj/GS/YonseiGS/src/model/device/YonseiGS_csp.cpp
 
-CMakeFiles/BEE-1000.dir/src/miman_csp.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/miman_csp.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/hyyang/GS_refactoring/YonseiGS/src/miman_csp.cpp > CMakeFiles/BEE-1000.dir/src/miman_csp.cpp.i
+CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_csp.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_csp.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/device/YonseiGS_csp.cpp > CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_csp.cpp.i
 
-CMakeFiles/BEE-1000.dir/src/miman_csp.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/miman_csp.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/hyyang/GS_refactoring/YonseiGS/src/miman_csp.cpp -o CMakeFiles/BEE-1000.dir/src/miman_csp.cpp.s
+CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_csp.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_csp.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/device/YonseiGS_csp.cpp -o CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_csp.cpp.s
 
-CMakeFiles/BEE-1000.dir/src/miman_ftprdp.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
-CMakeFiles/BEE-1000.dir/src/miman_ftprdp.cpp.o: ../src/miman_ftprdp.cpp
-CMakeFiles/BEE-1000.dir/src/miman_ftprdp.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/hyyang/GS_refactoring/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/BEE-1000.dir/src/miman_ftprdp.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/miman_ftprdp.cpp.o -MF CMakeFiles/BEE-1000.dir/src/miman_ftprdp.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/miman_ftprdp.cpp.o -c /home/hyyang/GS_refactoring/YonseiGS/src/miman_ftprdp.cpp
+CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_ftprdp.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_ftprdp.cpp.o: ../src/model/service/YonseiGS_ftprdp.cpp
+CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_ftprdp.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_ftprdp.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_ftprdp.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_ftprdp.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_ftprdp.cpp.o -c /home/jsj/GS/YonseiGS/src/model/service/YonseiGS_ftprdp.cpp
 
-CMakeFiles/BEE-1000.dir/src/miman_ftprdp.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/miman_ftprdp.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/hyyang/GS_refactoring/YonseiGS/src/miman_ftprdp.cpp > CMakeFiles/BEE-1000.dir/src/miman_ftprdp.cpp.i
+CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_ftprdp.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_ftprdp.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/service/YonseiGS_ftprdp.cpp > CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_ftprdp.cpp.i
 
-CMakeFiles/BEE-1000.dir/src/miman_ftprdp.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/miman_ftprdp.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/hyyang/GS_refactoring/YonseiGS/src/miman_ftprdp.cpp -o CMakeFiles/BEE-1000.dir/src/miman_ftprdp.cpp.s
+CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_ftprdp.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_ftprdp.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/service/YonseiGS_ftprdp.cpp -o CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_ftprdp.cpp.s
 
-CMakeFiles/BEE-1000.dir/src/miman_imgui.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
-CMakeFiles/BEE-1000.dir/src/miman_imgui.cpp.o: ../src/miman_imgui.cpp
-CMakeFiles/BEE-1000.dir/src/miman_imgui.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/hyyang/GS_refactoring/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/BEE-1000.dir/src/miman_imgui.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/miman_imgui.cpp.o -MF CMakeFiles/BEE-1000.dir/src/miman_imgui.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/miman_imgui.cpp.o -c /home/hyyang/GS_refactoring/YonseiGS/src/miman_imgui.cpp
+CMakeFiles/BEE-1000.dir/src/view/YonseiGS_imgui.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/YonseiGS_imgui.cpp.o: ../src/view/YonseiGS_imgui.cpp
+CMakeFiles/BEE-1000.dir/src/view/YonseiGS_imgui.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/YonseiGS_imgui.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/YonseiGS_imgui.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/YonseiGS_imgui.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/YonseiGS_imgui.cpp.o -c /home/jsj/GS/YonseiGS/src/view/YonseiGS_imgui.cpp
 
-CMakeFiles/BEE-1000.dir/src/miman_imgui.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/miman_imgui.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/hyyang/GS_refactoring/YonseiGS/src/miman_imgui.cpp > CMakeFiles/BEE-1000.dir/src/miman_imgui.cpp.i
+CMakeFiles/BEE-1000.dir/src/view/YonseiGS_imgui.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/YonseiGS_imgui.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/YonseiGS_imgui.cpp > CMakeFiles/BEE-1000.dir/src/view/YonseiGS_imgui.cpp.i
 
-CMakeFiles/BEE-1000.dir/src/miman_imgui.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/miman_imgui.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/hyyang/GS_refactoring/YonseiGS/src/miman_imgui.cpp -o CMakeFiles/BEE-1000.dir/src/miman_imgui.cpp.s
+CMakeFiles/BEE-1000.dir/src/view/YonseiGS_imgui.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/YonseiGS_imgui.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/YonseiGS_imgui.cpp -o CMakeFiles/BEE-1000.dir/src/view/YonseiGS_imgui.cpp.s
 
-CMakeFiles/BEE-1000.dir/src/miman_orbital.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
-CMakeFiles/BEE-1000.dir/src/miman_orbital.cpp.o: ../src/miman_orbital.cpp
-CMakeFiles/BEE-1000.dir/src/miman_orbital.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/hyyang/GS_refactoring/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/BEE-1000.dir/src/miman_orbital.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/miman_orbital.cpp.o -MF CMakeFiles/BEE-1000.dir/src/miman_orbital.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/miman_orbital.cpp.o -c /home/hyyang/GS_refactoring/YonseiGS/src/miman_orbital.cpp
+CMakeFiles/BEE-1000.dir/src/model/orbit/YonseiGS_orbital.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/orbit/YonseiGS_orbital.cpp.o: ../src/model/orbit/YonseiGS_orbital.cpp
+CMakeFiles/BEE-1000.dir/src/model/orbit/YonseiGS_orbital.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/orbit/YonseiGS_orbital.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/orbit/YonseiGS_orbital.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/orbit/YonseiGS_orbital.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/orbit/YonseiGS_orbital.cpp.o -c /home/jsj/GS/YonseiGS/src/model/orbit/YonseiGS_orbital.cpp
 
-CMakeFiles/BEE-1000.dir/src/miman_orbital.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/miman_orbital.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/hyyang/GS_refactoring/YonseiGS/src/miman_orbital.cpp > CMakeFiles/BEE-1000.dir/src/miman_orbital.cpp.i
+CMakeFiles/BEE-1000.dir/src/model/orbit/YonseiGS_orbital.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/orbit/YonseiGS_orbital.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/orbit/YonseiGS_orbital.cpp > CMakeFiles/BEE-1000.dir/src/model/orbit/YonseiGS_orbital.cpp.i
 
-CMakeFiles/BEE-1000.dir/src/miman_orbital.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/miman_orbital.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/hyyang/GS_refactoring/YonseiGS/src/miman_orbital.cpp -o CMakeFiles/BEE-1000.dir/src/miman_orbital.cpp.s
+CMakeFiles/BEE-1000.dir/src/model/orbit/YonseiGS_orbital.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/orbit/YonseiGS_orbital.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/orbit/YonseiGS_orbital.cpp -o CMakeFiles/BEE-1000.dir/src/model/orbit/YonseiGS_orbital.cpp.s
 
-CMakeFiles/BEE-1000.dir/src/miman_radial.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
-CMakeFiles/BEE-1000.dir/src/miman_radial.cpp.o: ../src/miman_radial.cpp
-CMakeFiles/BEE-1000.dir/src/miman_radial.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/hyyang/GS_refactoring/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/BEE-1000.dir/src/miman_radial.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/miman_radial.cpp.o -MF CMakeFiles/BEE-1000.dir/src/miman_radial.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/miman_radial.cpp.o -c /home/hyyang/GS_refactoring/YonseiGS/src/miman_radial.cpp
+CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_radial.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_radial.cpp.o: ../src/model/device/YonseiGS_radial.cpp
+CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_radial.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_radial.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_radial.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_radial.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_radial.cpp.o -c /home/jsj/GS/YonseiGS/src/model/device/YonseiGS_radial.cpp
 
-CMakeFiles/BEE-1000.dir/src/miman_radial.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/miman_radial.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/hyyang/GS_refactoring/YonseiGS/src/miman_radial.cpp > CMakeFiles/BEE-1000.dir/src/miman_radial.cpp.i
+CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_radial.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_radial.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/device/YonseiGS_radial.cpp > CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_radial.cpp.i
 
-CMakeFiles/BEE-1000.dir/src/miman_radial.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/miman_radial.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/hyyang/GS_refactoring/YonseiGS/src/miman_radial.cpp -o CMakeFiles/BEE-1000.dir/src/miman_radial.cpp.s
+CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_radial.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_radial.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/device/YonseiGS_radial.cpp -o CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_radial.cpp.s
 
-CMakeFiles/BEE-1000.dir/src/miman_model.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
-CMakeFiles/BEE-1000.dir/src/miman_model.cpp.o: ../src/miman_model.cpp
-CMakeFiles/BEE-1000.dir/src/miman_model.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/hyyang/GS_refactoring/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/BEE-1000.dir/src/miman_model.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/miman_model.cpp.o -MF CMakeFiles/BEE-1000.dir/src/miman_model.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/miman_model.cpp.o -c /home/hyyang/GS_refactoring/YonseiGS/src/miman_model.cpp
+CMakeFiles/BEE-1000.dir/src/view/YonseiGS_model.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/YonseiGS_model.cpp.o: ../src/view/YonseiGS_model.cpp
+CMakeFiles/BEE-1000.dir/src/view/YonseiGS_model.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/YonseiGS_model.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/YonseiGS_model.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/YonseiGS_model.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/YonseiGS_model.cpp.o -c /home/jsj/GS/YonseiGS/src/view/YonseiGS_model.cpp
 
-CMakeFiles/BEE-1000.dir/src/miman_model.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/miman_model.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/hyyang/GS_refactoring/YonseiGS/src/miman_model.cpp > CMakeFiles/BEE-1000.dir/src/miman_model.cpp.i
+CMakeFiles/BEE-1000.dir/src/view/YonseiGS_model.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/YonseiGS_model.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/YonseiGS_model.cpp > CMakeFiles/BEE-1000.dir/src/view/YonseiGS_model.cpp.i
 
-CMakeFiles/BEE-1000.dir/src/miman_model.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/miman_model.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/hyyang/GS_refactoring/YonseiGS/src/miman_model.cpp -o CMakeFiles/BEE-1000.dir/src/miman_model.cpp.s
+CMakeFiles/BEE-1000.dir/src/view/YonseiGS_model.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/YonseiGS_model.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/YonseiGS_model.cpp -o CMakeFiles/BEE-1000.dir/src/view/YonseiGS_model.cpp.s
 
-CMakeFiles/BEE-1000.dir/src/miman_s_control.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
-CMakeFiles/BEE-1000.dir/src/miman_s_control.cpp.o: ../src/miman_s_control.cpp
-CMakeFiles/BEE-1000.dir/src/miman_s_control.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/hyyang/GS_refactoring/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/BEE-1000.dir/src/miman_s_control.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/miman_s_control.cpp.o -MF CMakeFiles/BEE-1000.dir/src/miman_s_control.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/miman_s_control.cpp.o -c /home/hyyang/GS_refactoring/YonseiGS/src/miman_s_control.cpp
+CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_s_control.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_s_control.cpp.o: ../src/model/device/YonseiGS_s_control.cpp
+CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_s_control.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_s_control.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_s_control.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_s_control.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_s_control.cpp.o -c /home/jsj/GS/YonseiGS/src/model/device/YonseiGS_s_control.cpp
 
-CMakeFiles/BEE-1000.dir/src/miman_s_control.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/miman_s_control.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/hyyang/GS_refactoring/YonseiGS/src/miman_s_control.cpp > CMakeFiles/BEE-1000.dir/src/miman_s_control.cpp.i
+CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_s_control.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_s_control.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/device/YonseiGS_s_control.cpp > CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_s_control.cpp.i
 
-CMakeFiles/BEE-1000.dir/src/miman_s_control.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/miman_s_control.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/hyyang/GS_refactoring/YonseiGS/src/miman_s_control.cpp -o CMakeFiles/BEE-1000.dir/src/miman_s_control.cpp.s
+CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_s_control.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_s_control.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/device/YonseiGS_s_control.cpp -o CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_s_control.cpp.s
 
-CMakeFiles/BEE-1000.dir/src/miman_autopilot.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
-CMakeFiles/BEE-1000.dir/src/miman_autopilot.cpp.o: ../src/miman_autopilot.cpp
-CMakeFiles/BEE-1000.dir/src/miman_autopilot.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/hyyang/GS_refactoring/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/BEE-1000.dir/src/miman_autopilot.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/miman_autopilot.cpp.o -MF CMakeFiles/BEE-1000.dir/src/miman_autopilot.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/miman_autopilot.cpp.o -c /home/hyyang/GS_refactoring/YonseiGS/src/miman_autopilot.cpp
+CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_autopilot.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_autopilot.cpp.o: ../src/model/service/YonseiGS_autopilot.cpp
+CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_autopilot.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_autopilot.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_autopilot.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_autopilot.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_autopilot.cpp.o -c /home/jsj/GS/YonseiGS/src/model/service/YonseiGS_autopilot.cpp
 
-CMakeFiles/BEE-1000.dir/src/miman_autopilot.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/miman_autopilot.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/hyyang/GS_refactoring/YonseiGS/src/miman_autopilot.cpp > CMakeFiles/BEE-1000.dir/src/miman_autopilot.cpp.i
+CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_autopilot.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_autopilot.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/service/YonseiGS_autopilot.cpp > CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_autopilot.cpp.i
 
-CMakeFiles/BEE-1000.dir/src/miman_autopilot.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/miman_autopilot.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/hyyang/GS_refactoring/YonseiGS/src/miman_autopilot.cpp -o CMakeFiles/BEE-1000.dir/src/miman_autopilot.cpp.s
+CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_autopilot.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_autopilot.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/service/YonseiGS_autopilot.cpp -o CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_autopilot.cpp.s
 
-CMakeFiles/BEE-1000.dir/src/main.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
-CMakeFiles/BEE-1000.dir/src/main.cpp.o: ../src/main.cpp
-CMakeFiles/BEE-1000.dir/src/main.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/hyyang/GS_refactoring/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/BEE-1000.dir/src/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/main.cpp.o -MF CMakeFiles/BEE-1000.dir/src/main.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/main.cpp.o -c /home/hyyang/GS_refactoring/YonseiGS/src/main.cpp
+CMakeFiles/BEE-1000.dir/src/app/main.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/app/main.cpp.o: ../src/app/main.cpp
+CMakeFiles/BEE-1000.dir/src/app/main.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/BEE-1000.dir/src/app/main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/app/main.cpp.o -MF CMakeFiles/BEE-1000.dir/src/app/main.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/app/main.cpp.o -c /home/jsj/GS/YonseiGS/src/app/main.cpp
 
-CMakeFiles/BEE-1000.dir/src/main.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/hyyang/GS_refactoring/YonseiGS/src/main.cpp > CMakeFiles/BEE-1000.dir/src/main.cpp.i
+CMakeFiles/BEE-1000.dir/src/app/main.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/app/main.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/app/main.cpp > CMakeFiles/BEE-1000.dir/src/app/main.cpp.i
 
-CMakeFiles/BEE-1000.dir/src/main.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/hyyang/GS_refactoring/YonseiGS/src/main.cpp -o CMakeFiles/BEE-1000.dir/src/main.cpp.s
+CMakeFiles/BEE-1000.dir/src/app/main.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/app/main.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/app/main.cpp -o CMakeFiles/BEE-1000.dir/src/app/main.cpp.s
 
-CMakeFiles/BEE-1000.dir/src/miman_theme.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
-CMakeFiles/BEE-1000.dir/src/miman_theme.cpp.o: ../src/miman_theme.cpp
-CMakeFiles/BEE-1000.dir/src/miman_theme.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/hyyang/GS_refactoring/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/BEE-1000.dir/src/miman_theme.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/miman_theme.cpp.o -MF CMakeFiles/BEE-1000.dir/src/miman_theme.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/miman_theme.cpp.o -c /home/hyyang/GS_refactoring/YonseiGS/src/miman_theme.cpp
+CMakeFiles/BEE-1000.dir/src/app/YonseiGS_theme.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/app/YonseiGS_theme.cpp.o: ../src/app/YonseiGS_theme.cpp
+CMakeFiles/BEE-1000.dir/src/app/YonseiGS_theme.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/BEE-1000.dir/src/app/YonseiGS_theme.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/app/YonseiGS_theme.cpp.o -MF CMakeFiles/BEE-1000.dir/src/app/YonseiGS_theme.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/app/YonseiGS_theme.cpp.o -c /home/jsj/GS/YonseiGS/src/app/YonseiGS_theme.cpp
 
-CMakeFiles/BEE-1000.dir/src/miman_theme.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/miman_theme.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/hyyang/GS_refactoring/YonseiGS/src/miman_theme.cpp > CMakeFiles/BEE-1000.dir/src/miman_theme.cpp.i
+CMakeFiles/BEE-1000.dir/src/app/YonseiGS_theme.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/app/YonseiGS_theme.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/app/YonseiGS_theme.cpp > CMakeFiles/BEE-1000.dir/src/app/YonseiGS_theme.cpp.i
 
-CMakeFiles/BEE-1000.dir/src/miman_theme.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/miman_theme.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/hyyang/GS_refactoring/YonseiGS/src/miman_theme.cpp -o CMakeFiles/BEE-1000.dir/src/miman_theme.cpp.s
+CMakeFiles/BEE-1000.dir/src/app/YonseiGS_theme.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/app/YonseiGS_theme.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/app/YonseiGS_theme.cpp -o CMakeFiles/BEE-1000.dir/src/app/YonseiGS_theme.cpp.s
 
-CMakeFiles/BEE-1000.dir/src/miman_satcontext.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
-CMakeFiles/BEE-1000.dir/src/miman_satcontext.cpp.o: ../src/miman_satcontext.cpp
-CMakeFiles/BEE-1000.dir/src/miman_satcontext.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/hyyang/GS_refactoring/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/BEE-1000.dir/src/miman_satcontext.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/miman_satcontext.cpp.o -MF CMakeFiles/BEE-1000.dir/src/miman_satcontext.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/miman_satcontext.cpp.o -c /home/hyyang/GS_refactoring/YonseiGS/src/miman_satcontext.cpp
+CMakeFiles/BEE-1000.dir/src/app/main_menu.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/app/main_menu.cpp.o: ../src/app/main_menu.cpp
+CMakeFiles/BEE-1000.dir/src/app/main_menu.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/BEE-1000.dir/src/app/main_menu.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/app/main_menu.cpp.o -MF CMakeFiles/BEE-1000.dir/src/app/main_menu.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/app/main_menu.cpp.o -c /home/jsj/GS/YonseiGS/src/app/main_menu.cpp
 
-CMakeFiles/BEE-1000.dir/src/miman_satcontext.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/miman_satcontext.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/hyyang/GS_refactoring/YonseiGS/src/miman_satcontext.cpp > CMakeFiles/BEE-1000.dir/src/miman_satcontext.cpp.i
+CMakeFiles/BEE-1000.dir/src/app/main_menu.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/app/main_menu.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/app/main_menu.cpp > CMakeFiles/BEE-1000.dir/src/app/main_menu.cpp.i
 
-CMakeFiles/BEE-1000.dir/src/miman_satcontext.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/miman_satcontext.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/hyyang/GS_refactoring/YonseiGS/src/miman_satcontext.cpp -o CMakeFiles/BEE-1000.dir/src/miman_satcontext.cpp.s
+CMakeFiles/BEE-1000.dir/src/app/main_menu.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/app/main_menu.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/app/main_menu.cpp -o CMakeFiles/BEE-1000.dir/src/app/main_menu.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/app/workspace.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/app/workspace.cpp.o: ../src/app/workspace.cpp
+CMakeFiles/BEE-1000.dir/src/app/workspace.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/BEE-1000.dir/src/app/workspace.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/app/workspace.cpp.o -MF CMakeFiles/BEE-1000.dir/src/app/workspace.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/app/workspace.cpp.o -c /home/jsj/GS/YonseiGS/src/app/workspace.cpp
+
+CMakeFiles/BEE-1000.dir/src/app/workspace.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/app/workspace.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/app/workspace.cpp > CMakeFiles/BEE-1000.dir/src/app/workspace.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/app/workspace.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/app/workspace.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/app/workspace.cpp -o CMakeFiles/BEE-1000.dir/src/app/workspace.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/app/YonseiGS_satcontext.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/app/YonseiGS_satcontext.cpp.o: ../src/app/YonseiGS_satcontext.cpp
+CMakeFiles/BEE-1000.dir/src/app/YonseiGS_satcontext.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/BEE-1000.dir/src/app/YonseiGS_satcontext.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/app/YonseiGS_satcontext.cpp.o -MF CMakeFiles/BEE-1000.dir/src/app/YonseiGS_satcontext.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/app/YonseiGS_satcontext.cpp.o -c /home/jsj/GS/YonseiGS/src/app/YonseiGS_satcontext.cpp
+
+CMakeFiles/BEE-1000.dir/src/app/YonseiGS_satcontext.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/app/YonseiGS_satcontext.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/app/YonseiGS_satcontext.cpp > CMakeFiles/BEE-1000.dir/src/app/YonseiGS_satcontext.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/app/YonseiGS_satcontext.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/app/YonseiGS_satcontext.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/app/YonseiGS_satcontext.cpp -o CMakeFiles/BEE-1000.dir/src/app/YonseiGS_satcontext.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/service/svc_thread.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/service/svc_thread.cpp.o: ../src/model/service/svc_thread.cpp
+CMakeFiles/BEE-1000.dir/src/model/service/svc_thread.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/service/svc_thread.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/service/svc_thread.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/service/svc_thread.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/service/svc_thread.cpp.o -c /home/jsj/GS/YonseiGS/src/model/service/svc_thread.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/service/svc_thread.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/service/svc_thread.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/service/svc_thread.cpp > CMakeFiles/BEE-1000.dir/src/model/service/svc_thread.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/service/svc_thread.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/service/svc_thread.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/service/svc_thread.cpp -o CMakeFiles/BEE-1000.dir/src/model/service/svc_thread.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/service/svc_tx.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/service/svc_tx.cpp.o: ../src/model/service/svc_tx.cpp
+CMakeFiles/BEE-1000.dir/src/model/service/svc_tx.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/service/svc_tx.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/service/svc_tx.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/service/svc_tx.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/service/svc_tx.cpp.o -c /home/jsj/GS/YonseiGS/src/model/service/svc_tx.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/service/svc_tx.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/service/svc_tx.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/service/svc_tx.cpp > CMakeFiles/BEE-1000.dir/src/model/service/svc_tx.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/service/svc_tx.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/service/svc_tx.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/service/svc_tx.cpp -o CMakeFiles/BEE-1000.dir/src/model/service/svc_tx.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/service/svc_tracking.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/service/svc_tracking.cpp.o: ../src/model/service/svc_tracking.cpp
+CMakeFiles/BEE-1000.dir/src/model/service/svc_tracking.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/service/svc_tracking.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/service/svc_tracking.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/service/svc_tracking.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/service/svc_tracking.cpp.o -c /home/jsj/GS/YonseiGS/src/model/service/svc_tracking.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/service/svc_tracking.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/service/svc_tracking.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/service/svc_tracking.cpp > CMakeFiles/BEE-1000.dir/src/model/service/svc_tracking.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/service/svc_tracking.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/service/svc_tracking.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/service/svc_tracking.cpp -o CMakeFiles/BEE-1000.dir/src/model/service/svc_tracking.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/service/svc_radio.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/service/svc_radio.cpp.o: ../src/model/service/svc_radio.cpp
+CMakeFiles/BEE-1000.dir/src/model/service/svc_radio.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/service/svc_radio.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/service/svc_radio.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/service/svc_radio.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/service/svc_radio.cpp.o -c /home/jsj/GS/YonseiGS/src/model/service/svc_radio.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/service/svc_radio.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/service/svc_radio.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/service/svc_radio.cpp > CMakeFiles/BEE-1000.dir/src/model/service/svc_radio.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/service/svc_radio.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/service/svc_radio.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/service/svc_radio.cpp -o CMakeFiles/BEE-1000.dir/src/model/service/svc_radio.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/service/svc_ftp.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/service/svc_ftp.cpp.o: ../src/model/service/svc_ftp.cpp
+CMakeFiles/BEE-1000.dir/src/model/service/svc_ftp.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/service/svc_ftp.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/service/svc_ftp.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/service/svc_ftp.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/service/svc_ftp.cpp.o -c /home/jsj/GS/YonseiGS/src/model/service/svc_ftp.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/service/svc_ftp.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/service/svc_ftp.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/service/svc_ftp.cpp > CMakeFiles/BEE-1000.dir/src/model/service/svc_ftp.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/service/svc_ftp.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/service/svc_ftp.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/service/svc_ftp.cpp -o CMakeFiles/BEE-1000.dir/src/model/service/svc_ftp.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/service/svc_station.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/service/svc_station.cpp.o: ../src/model/service/svc_station.cpp
+CMakeFiles/BEE-1000.dir/src/model/service/svc_station.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/service/svc_station.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/service/svc_station.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/service/svc_station.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/service/svc_station.cpp.o -c /home/jsj/GS/YonseiGS/src/model/service/svc_station.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/service/svc_station.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/service/svc_station.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/service/svc_station.cpp > CMakeFiles/BEE-1000.dir/src/model/service/svc_station.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/service/svc_station.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/service/svc_station.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/service/svc_station.cpp -o CMakeFiles/BEE-1000.dir/src/model/service/svc_station.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/service/pass_script.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/service/pass_script.cpp.o: ../src/model/service/pass_script.cpp
+CMakeFiles/BEE-1000.dir/src/model/service/pass_script.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/service/pass_script.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/service/pass_script.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/service/pass_script.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/service/pass_script.cpp.o -c /home/jsj/GS/YonseiGS/src/model/service/pass_script.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/service/pass_script.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/service/pass_script.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/service/pass_script.cpp > CMakeFiles/BEE-1000.dir/src/model/service/pass_script.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/service/pass_script.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/service/pass_script.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/service/pass_script.cpp -o CMakeFiles/BEE-1000.dir/src/model/service/pass_script.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/command_catalog.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/telecommand/command_catalog.cpp.o: ../src/model/telecommand/command_catalog.cpp
+CMakeFiles/BEE-1000.dir/src/model/telecommand/command_catalog.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/telecommand/command_catalog.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/telecommand/command_catalog.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/telecommand/command_catalog.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/telecommand/command_catalog.cpp.o -c /home/jsj/GS/YonseiGS/src/model/telecommand/command_catalog.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/command_catalog.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/telecommand/command_catalog.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/telecommand/command_catalog.cpp > CMakeFiles/BEE-1000.dir/src/model/telecommand/command_catalog.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/command_catalog.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/telecommand/command_catalog.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/telecommand/command_catalog.cpp -o CMakeFiles/BEE-1000.dir/src/model/telecommand/command_catalog.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/raw_commands.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/telecommand/raw_commands.cpp.o: ../src/model/telecommand/raw_commands.cpp
+CMakeFiles/BEE-1000.dir/src/model/telecommand/raw_commands.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/telecommand/raw_commands.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/telecommand/raw_commands.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/telecommand/raw_commands.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/telecommand/raw_commands.cpp.o -c /home/jsj/GS/YonseiGS/src/model/telecommand/raw_commands.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/raw_commands.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/telecommand/raw_commands.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/telecommand/raw_commands.cpp > CMakeFiles/BEE-1000.dir/src/model/telecommand/raw_commands.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/raw_commands.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/telecommand/raw_commands.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/telecommand/raw_commands.cpp -o CMakeFiles/BEE-1000.dir/src/model/telecommand/raw_commands.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/missions/sat_mode.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/missions/sat_mode.cpp.o: ../src/model/missions/sat_mode.cpp
+CMakeFiles/BEE-1000.dir/src/model/missions/sat_mode.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/missions/sat_mode.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/missions/sat_mode.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/missions/sat_mode.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/missions/sat_mode.cpp.o -c /home/jsj/GS/YonseiGS/src/model/missions/sat_mode.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/missions/sat_mode.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/missions/sat_mode.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/missions/sat_mode.cpp > CMakeFiles/BEE-1000.dir/src/model/missions/sat_mode.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/missions/sat_mode.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/missions/sat_mode.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/missions/sat_mode.cpp -o CMakeFiles/BEE-1000.dir/src/model/missions/sat_mode.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/service/tc_log.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/service/tc_log.cpp.o: ../src/model/service/tc_log.cpp
+CMakeFiles/BEE-1000.dir/src/model/service/tc_log.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/service/tc_log.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/service/tc_log.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/service/tc_log.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/service/tc_log.cpp.o -c /home/jsj/GS/YonseiGS/src/model/service/tc_log.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/service/tc_log.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/service/tc_log.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/service/tc_log.cpp > CMakeFiles/BEE-1000.dir/src/model/service/tc_log.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/service/tc_log.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/service/tc_log.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/service/tc_log.cpp -o CMakeFiles/BEE-1000.dir/src/model/service/tc_log.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/missions/bee1000/bee1000_commands.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/missions/bee1000/bee1000_commands.cpp.o: ../src/model/missions/bee1000/bee1000_commands.cpp
+CMakeFiles/BEE-1000.dir/src/model/missions/bee1000/bee1000_commands.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/missions/bee1000/bee1000_commands.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/missions/bee1000/bee1000_commands.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/missions/bee1000/bee1000_commands.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/missions/bee1000/bee1000_commands.cpp.o -c /home/jsj/GS/YonseiGS/src/model/missions/bee1000/bee1000_commands.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/missions/bee1000/bee1000_commands.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/missions/bee1000/bee1000_commands.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/missions/bee1000/bee1000_commands.cpp > CMakeFiles/BEE-1000.dir/src/model/missions/bee1000/bee1000_commands.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/missions/bee1000/bee1000_commands.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/missions/bee1000/bee1000_commands.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/missions/bee1000/bee1000_commands.cpp -o CMakeFiles/BEE-1000.dir/src/model/missions/bee1000/bee1000_commands.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_commands.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_commands.cpp.o: ../src/model/missions/cosmic/cosmic_commands.cpp
+CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_commands.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_commands.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_commands.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_commands.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_commands.cpp.o -c /home/jsj/GS/YonseiGS/src/model/missions/cosmic/cosmic_commands.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_commands.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_commands.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/missions/cosmic/cosmic_commands.cpp > CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_commands.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_commands.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_commands.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/missions/cosmic/cosmic_commands.cpp -o CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_commands.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/frequency_view.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/frequency_view.cpp.o: ../src/view/frequency_view.cpp
+CMakeFiles/BEE-1000.dir/src/view/frequency_view.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/frequency_view.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/frequency_view.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/frequency_view.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/frequency_view.cpp.o -c /home/jsj/GS/YonseiGS/src/view/frequency_view.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/frequency_view.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/frequency_view.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/frequency_view.cpp > CMakeFiles/BEE-1000.dir/src/view/frequency_view.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/frequency_view.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/frequency_view.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/frequency_view.cpp -o CMakeFiles/BEE-1000.dir/src/view/frequency_view.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/rotator_view.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/rotator_view.cpp.o: ../src/view/rotator_view.cpp
+CMakeFiles/BEE-1000.dir/src/view/rotator_view.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/rotator_view.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/rotator_view.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/rotator_view.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/rotator_view.cpp.o -c /home/jsj/GS/YonseiGS/src/view/rotator_view.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/rotator_view.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/rotator_view.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/rotator_view.cpp > CMakeFiles/BEE-1000.dir/src/view/rotator_view.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/rotator_view.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/rotator_view.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/rotator_view.cpp -o CMakeFiles/BEE-1000.dir/src/view/rotator_view.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/track_view.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/track_view.cpp.o: ../src/view/track_view.cpp
+CMakeFiles/BEE-1000.dir/src/view/track_view.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/track_view.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/track_view.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/track_view.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/track_view.cpp.o -c /home/jsj/GS/YonseiGS/src/view/track_view.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/track_view.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/track_view.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/track_view.cpp > CMakeFiles/BEE-1000.dir/src/view/track_view.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/track_view.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/track_view.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/track_view.cpp -o CMakeFiles/BEE-1000.dir/src/view/track_view.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/beacon_view.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/beacon_view.cpp.o: ../src/view/beacon_view.cpp
+CMakeFiles/BEE-1000.dir/src/view/beacon_view.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/beacon_view.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/beacon_view.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/beacon_view.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/beacon_view.cpp.o -c /home/jsj/GS/YonseiGS/src/view/beacon_view.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/beacon_view.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/beacon_view.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/beacon_view.cpp > CMakeFiles/BEE-1000.dir/src/view/beacon_view.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/beacon_view.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/beacon_view.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/beacon_view.cpp -o CMakeFiles/BEE-1000.dir/src/view/beacon_view.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/control_view.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/control_view.cpp.o: ../src/view/control_view.cpp
+CMakeFiles/BEE-1000.dir/src/view/control_view.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/control_view.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/control_view.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/control_view.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/control_view.cpp.o -c /home/jsj/GS/YonseiGS/src/view/control_view.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/control_view.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/control_view.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/control_view.cpp > CMakeFiles/BEE-1000.dir/src/view/control_view.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/control_view.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/control_view.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/control_view.cpp -o CMakeFiles/BEE-1000.dir/src/view/control_view.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/ftp_view.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/ftp_view.cpp.o: ../src/view/ftp_view.cpp
+CMakeFiles/BEE-1000.dir/src/view/ftp_view.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/ftp_view.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/ftp_view.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/ftp_view.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/ftp_view.cpp.o -c /home/jsj/GS/YonseiGS/src/view/ftp_view.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/ftp_view.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/ftp_view.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/ftp_view.cpp > CMakeFiles/BEE-1000.dir/src/view/ftp_view.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/ftp_view.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/ftp_view.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/ftp_view.cpp -o CMakeFiles/BEE-1000.dir/src/view/ftp_view.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/ui_kit.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/ui_kit.cpp.o: ../src/view/ui_kit.cpp
+CMakeFiles/BEE-1000.dir/src/view/ui_kit.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/ui_kit.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/ui_kit.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/ui_kit.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/ui_kit.cpp.o -c /home/jsj/GS/YonseiGS/src/view/ui_kit.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/ui_kit.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/ui_kit.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/ui_kit.cpp > CMakeFiles/BEE-1000.dir/src/view/ui_kit.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/ui_kit.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/ui_kit.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/ui_kit.cpp -o CMakeFiles/BEE-1000.dir/src/view/ui_kit.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/file_dialog.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/file_dialog.cpp.o: ../src/view/file_dialog.cpp
+CMakeFiles/BEE-1000.dir/src/view/file_dialog.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/file_dialog.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/file_dialog.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/file_dialog.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/file_dialog.cpp.o -c /home/jsj/GS/YonseiGS/src/view/file_dialog.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/file_dialog.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/file_dialog.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/file_dialog.cpp > CMakeFiles/BEE-1000.dir/src/view/file_dialog.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/file_dialog.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/file_dialog.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/file_dialog.cpp -o CMakeFiles/BEE-1000.dir/src/view/file_dialog.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/popups/setup_popup.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/popups/setup_popup.cpp.o: ../src/view/popups/setup_popup.cpp
+CMakeFiles/BEE-1000.dir/src/view/popups/setup_popup.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/popups/setup_popup.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/popups/setup_popup.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/popups/setup_popup.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/popups/setup_popup.cpp.o -c /home/jsj/GS/YonseiGS/src/view/popups/setup_popup.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/popups/setup_popup.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/popups/setup_popup.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/popups/setup_popup.cpp > CMakeFiles/BEE-1000.dir/src/view/popups/setup_popup.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/popups/setup_popup.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/popups/setup_popup.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/popups/setup_popup.cpp -o CMakeFiles/BEE-1000.dir/src/view/popups/setup_popup.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/popups/param_table0_popup.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/popups/param_table0_popup.cpp.o: ../src/view/popups/param_table0_popup.cpp
+CMakeFiles/BEE-1000.dir/src/view/popups/param_table0_popup.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/popups/param_table0_popup.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/popups/param_table0_popup.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/popups/param_table0_popup.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/popups/param_table0_popup.cpp.o -c /home/jsj/GS/YonseiGS/src/view/popups/param_table0_popup.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/popups/param_table0_popup.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/popups/param_table0_popup.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/popups/param_table0_popup.cpp > CMakeFiles/BEE-1000.dir/src/view/popups/param_table0_popup.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/popups/param_table0_popup.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/popups/param_table0_popup.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/popups/param_table0_popup.cpp -o CMakeFiles/BEE-1000.dir/src/view/popups/param_table0_popup.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/popups/param_table1_popup.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/popups/param_table1_popup.cpp.o: ../src/view/popups/param_table1_popup.cpp
+CMakeFiles/BEE-1000.dir/src/view/popups/param_table1_popup.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/popups/param_table1_popup.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/popups/param_table1_popup.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/popups/param_table1_popup.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/popups/param_table1_popup.cpp.o -c /home/jsj/GS/YonseiGS/src/view/popups/param_table1_popup.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/popups/param_table1_popup.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/popups/param_table1_popup.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/popups/param_table1_popup.cpp > CMakeFiles/BEE-1000.dir/src/view/popups/param_table1_popup.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/popups/param_table1_popup.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/popups/param_table1_popup.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/popups/param_table1_popup.cpp -o CMakeFiles/BEE-1000.dir/src/view/popups/param_table1_popup.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/popups/param_table5_popup.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/popups/param_table5_popup.cpp.o: ../src/view/popups/param_table5_popup.cpp
+CMakeFiles/BEE-1000.dir/src/view/popups/param_table5_popup.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/popups/param_table5_popup.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/popups/param_table5_popup.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/popups/param_table5_popup.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/popups/param_table5_popup.cpp.o -c /home/jsj/GS/YonseiGS/src/view/popups/param_table5_popup.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/popups/param_table5_popup.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/popups/param_table5_popup.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/popups/param_table5_popup.cpp > CMakeFiles/BEE-1000.dir/src/view/popups/param_table5_popup.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/popups/param_table5_popup.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/popups/param_table5_popup.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/popups/param_table5_popup.cpp -o CMakeFiles/BEE-1000.dir/src/view/popups/param_table5_popup.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/popups/load_popup.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/popups/load_popup.cpp.o: ../src/view/popups/load_popup.cpp
+CMakeFiles/BEE-1000.dir/src/view/popups/load_popup.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_41) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/popups/load_popup.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/popups/load_popup.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/popups/load_popup.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/popups/load_popup.cpp.o -c /home/jsj/GS/YonseiGS/src/view/popups/load_popup.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/popups/load_popup.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/popups/load_popup.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/popups/load_popup.cpp > CMakeFiles/BEE-1000.dir/src/view/popups/load_popup.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/popups/load_popup.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/popups/load_popup.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/popups/load_popup.cpp -o CMakeFiles/BEE-1000.dir/src/view/popups/load_popup.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/popups/tle_popup.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/popups/tle_popup.cpp.o: ../src/view/popups/tle_popup.cpp
+CMakeFiles/BEE-1000.dir/src/view/popups/tle_popup.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_42) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/popups/tle_popup.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/popups/tle_popup.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/popups/tle_popup.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/popups/tle_popup.cpp.o -c /home/jsj/GS/YonseiGS/src/view/popups/tle_popup.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/popups/tle_popup.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/popups/tle_popup.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/popups/tle_popup.cpp > CMakeFiles/BEE-1000.dir/src/view/popups/tle_popup.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/popups/tle_popup.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/popups/tle_popup.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/popups/tle_popup.cpp -o CMakeFiles/BEE-1000.dir/src/view/popups/tle_popup.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/popups/fds_popup.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/popups/fds_popup.cpp.o: ../src/view/popups/fds_popup.cpp
+CMakeFiles/BEE-1000.dir/src/view/popups/fds_popup.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_43) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/popups/fds_popup.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/popups/fds_popup.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/popups/fds_popup.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/popups/fds_popup.cpp.o -c /home/jsj/GS/YonseiGS/src/view/popups/fds_popup.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/popups/fds_popup.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/popups/fds_popup.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/popups/fds_popup.cpp > CMakeFiles/BEE-1000.dir/src/view/popups/fds_popup.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/popups/fds_popup.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/popups/fds_popup.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/popups/fds_popup.cpp -o CMakeFiles/BEE-1000.dir/src/view/popups/fds_popup.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/popups/satinfo_popup.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/popups/satinfo_popup.cpp.o: ../src/view/popups/satinfo_popup.cpp
+CMakeFiles/BEE-1000.dir/src/view/popups/satinfo_popup.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_44) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/popups/satinfo_popup.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/popups/satinfo_popup.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/popups/satinfo_popup.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/popups/satinfo_popup.cpp.o -c /home/jsj/GS/YonseiGS/src/view/popups/satinfo_popup.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/popups/satinfo_popup.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/popups/satinfo_popup.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/popups/satinfo_popup.cpp > CMakeFiles/BEE-1000.dir/src/view/popups/satinfo_popup.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/popups/satinfo_popup.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/popups/satinfo_popup.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/popups/satinfo_popup.cpp -o CMakeFiles/BEE-1000.dir/src/view/popups/satinfo_popup.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/popups/s_band_popup.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/popups/s_band_popup.cpp.o: ../src/view/popups/s_band_popup.cpp
+CMakeFiles/BEE-1000.dir/src/view/popups/s_band_popup.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_45) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/popups/s_band_popup.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/popups/s_band_popup.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/popups/s_band_popup.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/popups/s_band_popup.cpp.o -c /home/jsj/GS/YonseiGS/src/view/popups/s_band_popup.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/popups/s_band_popup.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/popups/s_band_popup.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/popups/s_band_popup.cpp > CMakeFiles/BEE-1000.dir/src/view/popups/s_band_popup.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/popups/s_band_popup.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/popups/s_band_popup.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/popups/s_band_popup.cpp -o CMakeFiles/BEE-1000.dir/src/view/popups/s_band_popup.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen_view.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen_view.cpp.o: ../src/view/cmdgen/cmdgen_view.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen_view.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_46) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen_view.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen_view.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen_view.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen_view.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/cmdgen_view.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen_view.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen_view.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/cmdgen_view.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen_view.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen_view.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen_view.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/cmdgen_view.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen_view.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/noarg_form.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/noarg_form.cpp.o: ../src/view/cmdgen/noarg_form.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/noarg_form.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_47) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/noarg_form.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/noarg_form.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/noarg_form.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/noarg_form.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/noarg_form.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/noarg_form.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/noarg_form.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/noarg_form.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/noarg_form.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/noarg_form.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/noarg_form.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/noarg_form.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/noarg_form.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_raw.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_raw.cpp.o: ../src/view/cmdgen/raw/forms_raw.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_raw.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_48) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_raw.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_raw.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_raw.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_raw.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/raw/forms_raw.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_raw.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_raw.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/raw/forms_raw.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_raw.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_raw.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_raw.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/raw/forms_raw.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_raw.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_eps.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_eps.cpp.o: ../src/view/cmdgen/bee1000/forms_eps.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_eps.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_49) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_eps.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_eps.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_eps.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_eps.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_eps.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_eps.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_eps.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_eps.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_eps.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_eps.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_eps.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_eps.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_eps.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_adcs.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_adcs.cpp.o: ../src/view/cmdgen/bee1000/forms_adcs.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_adcs.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_50) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_adcs.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_adcs.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_adcs.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_adcs.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_adcs.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_adcs.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_adcs.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_adcs.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_adcs.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_adcs.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_adcs.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_adcs.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_adcs.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sc.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sc.cpp.o: ../src/view/cmdgen/bee1000/forms_sc.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sc.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_51) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sc.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sc.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sc.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sc.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_sc.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sc.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sc.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_sc.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sc.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sc.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sc.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_sc.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sc.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_to_lab.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_to_lab.cpp.o: ../src/view/cmdgen/bee1000/forms_to_lab.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_to_lab.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_52) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_to_lab.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_to_lab.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_to_lab.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_to_lab.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_to_lab.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_to_lab.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_to_lab.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_to_lab.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_to_lab.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_to_lab.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_to_lab.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_to_lab.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_to_lab.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_uant.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_uant.cpp.o: ../src/view/cmdgen/bee1000/forms_uant.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_uant.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_53) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_uant.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_uant.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_uant.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_uant.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_uant.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_uant.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_uant.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_uant.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_uant.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_uant.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_uant.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_uant.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_uant.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sp.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sp.cpp.o: ../src/view/cmdgen/bee1000/forms_sp.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sp.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_54) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sp.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sp.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sp.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sp.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_sp.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sp.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sp.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_sp.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sp.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sp.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sp.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_sp.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sp.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_payuzuc.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_payuzuc.cpp.o: ../src/view/cmdgen/bee1000/forms_payuzuc.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_payuzuc.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_55) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_payuzuc.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_payuzuc.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_payuzuc.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_payuzuc.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_payuzuc.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_payuzuc.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_payuzuc.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_payuzuc.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_payuzuc.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_payuzuc.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_payuzuc.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_payuzuc.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_payuzuc.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_fm.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_fm.cpp.o: ../src/view/cmdgen/bee1000/forms_fm.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_fm.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_56) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_fm.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_fm.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_fm.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_fm.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_fm.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_fm.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_fm.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_fm.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_fm.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_fm.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_fm.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_fm.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_fm.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_ftp.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_ftp.cpp.o: ../src/view/cmdgen/cosmic/forms_ftp.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_ftp.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_57) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_ftp.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_ftp.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_ftp.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_ftp.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/cosmic/forms_ftp.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_ftp.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_ftp.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/cosmic/forms_ftp.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_ftp.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_ftp.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_ftp.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/cosmic/forms_ftp.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_ftp.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_unknown.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_unknown.cpp.o: ../src/view/cmdgen/bee1000/forms_unknown.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_unknown.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_58) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_unknown.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_unknown.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_unknown.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_unknown.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_unknown.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_unknown.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_unknown.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_unknown.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_unknown.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_unknown.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_unknown.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_unknown.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_unknown.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_utrx.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_utrx.cpp.o: ../src/view/cmdgen/bee1000/forms_utrx.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_utrx.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_59) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_utrx.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_utrx.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_utrx.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_utrx.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_utrx.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_utrx.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_utrx.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_utrx.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_utrx.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_utrx.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_utrx.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_utrx.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_utrx.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_to_lab.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_to_lab.cpp.o: ../src/view/cmdgen/cosmic/forms_to_lab.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_to_lab.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_60) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_to_lab.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_to_lab.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_to_lab.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_to_lab.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/cosmic/forms_to_lab.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_to_lab.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_to_lab.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/cosmic/forms_to_lab.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_to_lab.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_to_lab.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_to_lab.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/cosmic/forms_to_lab.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_to_lab.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_eps.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_eps.cpp.o: ../src/view/cmdgen/cosmic/forms_eps.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_eps.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_61) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_eps.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_eps.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_eps.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_eps.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/cosmic/forms_eps.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_eps.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_eps.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/cosmic/forms_eps.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_eps.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_eps.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_eps.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/cosmic/forms_eps.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_eps.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_sp.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_sp.cpp.o: ../src/view/cmdgen/cosmic/forms_sp.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_sp.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_62) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_sp.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_sp.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_sp.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_sp.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/cosmic/forms_sp.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_sp.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_sp.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/cosmic/forms_sp.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_sp.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_sp.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_sp.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/cosmic/forms_sp.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_sp.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_uel_pi.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_uel_pi.cpp.o: ../src/view/cmdgen/cosmic/forms_uel_pi.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_uel_pi.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_63) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_uel_pi.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_uel_pi.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_uel_pi.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_uel_pi.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/cosmic/forms_uel_pi.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_uel_pi.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_uel_pi.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/cosmic/forms_uel_pi.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_uel_pi.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_uel_pi.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_uel_pi.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/cosmic/forms_uel_pi.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_uel_pi.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_es.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_es.cpp.o: ../src/view/cmdgen/bee1000/forms_es.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_es.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_64) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_es.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_es.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_es.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_es.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_es.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_es.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_es.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_es.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_es.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_es.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_es.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1000/forms_es.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_es.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/control/ping_node_popup.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/control/ping_node_popup.cpp.o: ../src/view/control/ping_node_popup.cpp
+CMakeFiles/BEE-1000.dir/src/view/control/ping_node_popup.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_65) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/control/ping_node_popup.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/control/ping_node_popup.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/control/ping_node_popup.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/control/ping_node_popup.cpp.o -c /home/jsj/GS/YonseiGS/src/view/control/ping_node_popup.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/control/ping_node_popup.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/control/ping_node_popup.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/control/ping_node_popup.cpp > CMakeFiles/BEE-1000.dir/src/view/control/ping_node_popup.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/control/ping_node_popup.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/control/ping_node_popup.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/control/ping_node_popup.cpp -o CMakeFiles/BEE-1000.dir/src/view/control/ping_node_popup.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/control/switch_satellite_popup.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/control/switch_satellite_popup.cpp.o: ../src/view/control/switch_satellite_popup.cpp
+CMakeFiles/BEE-1000.dir/src/view/control/switch_satellite_popup.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_66) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/control/switch_satellite_popup.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/control/switch_satellite_popup.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/control/switch_satellite_popup.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/control/switch_satellite_popup.cpp.o -c /home/jsj/GS/YonseiGS/src/view/control/switch_satellite_popup.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/control/switch_satellite_popup.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/control/switch_satellite_popup.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/control/switch_satellite_popup.cpp > CMakeFiles/BEE-1000.dir/src/view/control/switch_satellite_popup.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/control/switch_satellite_popup.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/control/switch_satellite_popup.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/control/switch_satellite_popup.cpp -o CMakeFiles/BEE-1000.dir/src/view/control/switch_satellite_popup.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/control/custom_rparam_popup.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/control/custom_rparam_popup.cpp.o: ../src/view/control/custom_rparam_popup.cpp
+CMakeFiles/BEE-1000.dir/src/view/control/custom_rparam_popup.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_67) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/control/custom_rparam_popup.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/control/custom_rparam_popup.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/control/custom_rparam_popup.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/control/custom_rparam_popup.cpp.o -c /home/jsj/GS/YonseiGS/src/view/control/custom_rparam_popup.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/control/custom_rparam_popup.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/control/custom_rparam_popup.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/control/custom_rparam_popup.cpp > CMakeFiles/BEE-1000.dir/src/view/control/custom_rparam_popup.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/control/custom_rparam_popup.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/control/custom_rparam_popup.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/control/custom_rparam_popup.cpp -o CMakeFiles/BEE-1000.dir/src/view/control/custom_rparam_popup.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tabs.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tabs.cpp.o: ../src/view/beacon/beacon_tabs.cpp
+CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tabs.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_68) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tabs.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tabs.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tabs.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tabs.cpp.o -c /home/jsj/GS/YonseiGS/src/view/beacon/beacon_tabs.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tabs.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tabs.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/beacon/beacon_tabs.cpp > CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tabs.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tabs.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tabs.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/beacon/beacon_tabs.cpp -o CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tabs.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tab.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tab.cpp.o: ../src/view/beacon/beacon_tab.cpp
+CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tab.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_69) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tab.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tab.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tab.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tab.cpp.o -c /home/jsj/GS/YonseiGS/src/view/beacon/beacon_tab.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tab.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tab.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/beacon/beacon_tab.cpp > CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tab.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tab.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tab.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/beacon/beacon_tab.cpp -o CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tab.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/mission_beacon_tab.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/beacon/mission_beacon_tab.cpp.o: ../src/view/beacon/mission_beacon_tab.cpp
+CMakeFiles/BEE-1000.dir/src/view/beacon/mission_beacon_tab.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_70) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/beacon/mission_beacon_tab.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/beacon/mission_beacon_tab.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/beacon/mission_beacon_tab.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/beacon/mission_beacon_tab.cpp.o -c /home/jsj/GS/YonseiGS/src/view/beacon/mission_beacon_tab.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/mission_beacon_tab.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/beacon/mission_beacon_tab.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/beacon/mission_beacon_tab.cpp > CMakeFiles/BEE-1000.dir/src/view/beacon/mission_beacon_tab.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/mission_beacon_tab.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/beacon/mission_beacon_tab.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/beacon/mission_beacon_tab.cpp -o CMakeFiles/BEE-1000.dir/src/view/beacon/mission_beacon_tab.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report_tab.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/beacon/report_tab.cpp.o: ../src/view/beacon/report_tab.cpp
+CMakeFiles/BEE-1000.dir/src/view/beacon/report_tab.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_71) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/beacon/report_tab.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/beacon/report_tab.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/beacon/report_tab.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/beacon/report_tab.cpp.o -c /home/jsj/GS/YonseiGS/src/view/beacon/report_tab.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report_tab.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/beacon/report_tab.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/beacon/report_tab.cpp > CMakeFiles/BEE-1000.dir/src/view/beacon/report_tab.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report_tab.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/beacon/report_tab.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/beacon/report_tab.cpp -o CMakeFiles/BEE-1000.dir/src/view/beacon/report_tab.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/event_tab.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/beacon/event_tab.cpp.o: ../src/view/beacon/event_tab.cpp
+CMakeFiles/BEE-1000.dir/src/view/beacon/event_tab.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_72) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/beacon/event_tab.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/beacon/event_tab.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/beacon/event_tab.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/beacon/event_tab.cpp.o -c /home/jsj/GS/YonseiGS/src/view/beacon/event_tab.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/event_tab.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/beacon/event_tab.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/beacon/event_tab.cpp > CMakeFiles/BEE-1000.dir/src/view/beacon/event_tab.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/event_tab.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/beacon/event_tab.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/beacon/event_tab.cpp -o CMakeFiles/BEE-1000.dir/src/view/beacon/event_tab.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/response_tab.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/beacon/response_tab.cpp.o: ../src/view/beacon/response_tab.cpp
+CMakeFiles/BEE-1000.dir/src/view/beacon/response_tab.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_73) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/beacon/response_tab.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/beacon/response_tab.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/beacon/response_tab.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/beacon/response_tab.cpp.o -c /home/jsj/GS/YonseiGS/src/view/beacon/response_tab.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/response_tab.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/beacon/response_tab.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/beacon/response_tab.cpp > CMakeFiles/BEE-1000.dir/src/view/beacon/response_tab.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/response_tab.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/beacon/response_tab.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/beacon/response_tab.cpp -o CMakeFiles/BEE-1000.dir/src/view/beacon/response_tab.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/ax100_rparam_tab.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/beacon/ax100_rparam_tab.cpp.o: ../src/view/beacon/ax100_rparam_tab.cpp
+CMakeFiles/BEE-1000.dir/src/view/beacon/ax100_rparam_tab.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_74) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/beacon/ax100_rparam_tab.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/beacon/ax100_rparam_tab.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/beacon/ax100_rparam_tab.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/beacon/ax100_rparam_tab.cpp.o -c /home/jsj/GS/YonseiGS/src/view/beacon/ax100_rparam_tab.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/ax100_rparam_tab.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/beacon/ax100_rparam_tab.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/beacon/ax100_rparam_tab.cpp > CMakeFiles/BEE-1000.dir/src/view/beacon/ax100_rparam_tab.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/ax100_rparam_tab.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/beacon/ax100_rparam_tab.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/beacon/ax100_rparam_tab.cpp -o CMakeFiles/BEE-1000.dir/src/view/beacon/ax100_rparam_tab.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/frequency_vm.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/viewmodel/frequency_vm.cpp.o: ../src/viewmodel/frequency_vm.cpp
+CMakeFiles/BEE-1000.dir/src/viewmodel/frequency_vm.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_75) "Building CXX object CMakeFiles/BEE-1000.dir/src/viewmodel/frequency_vm.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/viewmodel/frequency_vm.cpp.o -MF CMakeFiles/BEE-1000.dir/src/viewmodel/frequency_vm.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/viewmodel/frequency_vm.cpp.o -c /home/jsj/GS/YonseiGS/src/viewmodel/frequency_vm.cpp
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/frequency_vm.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/viewmodel/frequency_vm.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/viewmodel/frequency_vm.cpp > CMakeFiles/BEE-1000.dir/src/viewmodel/frequency_vm.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/frequency_vm.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/viewmodel/frequency_vm.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/viewmodel/frequency_vm.cpp -o CMakeFiles/BEE-1000.dir/src/viewmodel/frequency_vm.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/rotator_vm.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/viewmodel/rotator_vm.cpp.o: ../src/viewmodel/rotator_vm.cpp
+CMakeFiles/BEE-1000.dir/src/viewmodel/rotator_vm.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_76) "Building CXX object CMakeFiles/BEE-1000.dir/src/viewmodel/rotator_vm.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/viewmodel/rotator_vm.cpp.o -MF CMakeFiles/BEE-1000.dir/src/viewmodel/rotator_vm.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/viewmodel/rotator_vm.cpp.o -c /home/jsj/GS/YonseiGS/src/viewmodel/rotator_vm.cpp
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/rotator_vm.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/viewmodel/rotator_vm.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/viewmodel/rotator_vm.cpp > CMakeFiles/BEE-1000.dir/src/viewmodel/rotator_vm.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/rotator_vm.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/viewmodel/rotator_vm.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/viewmodel/rotator_vm.cpp -o CMakeFiles/BEE-1000.dir/src/viewmodel/rotator_vm.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/track_vm.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/viewmodel/track_vm.cpp.o: ../src/viewmodel/track_vm.cpp
+CMakeFiles/BEE-1000.dir/src/viewmodel/track_vm.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_77) "Building CXX object CMakeFiles/BEE-1000.dir/src/viewmodel/track_vm.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/viewmodel/track_vm.cpp.o -MF CMakeFiles/BEE-1000.dir/src/viewmodel/track_vm.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/viewmodel/track_vm.cpp.o -c /home/jsj/GS/YonseiGS/src/viewmodel/track_vm.cpp
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/track_vm.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/viewmodel/track_vm.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/viewmodel/track_vm.cpp > CMakeFiles/BEE-1000.dir/src/viewmodel/track_vm.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/track_vm.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/viewmodel/track_vm.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/viewmodel/track_vm.cpp -o CMakeFiles/BEE-1000.dir/src/viewmodel/track_vm.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/beacon_vm.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/viewmodel/beacon_vm.cpp.o: ../src/viewmodel/beacon_vm.cpp
+CMakeFiles/BEE-1000.dir/src/viewmodel/beacon_vm.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_78) "Building CXX object CMakeFiles/BEE-1000.dir/src/viewmodel/beacon_vm.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/viewmodel/beacon_vm.cpp.o -MF CMakeFiles/BEE-1000.dir/src/viewmodel/beacon_vm.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/viewmodel/beacon_vm.cpp.o -c /home/jsj/GS/YonseiGS/src/viewmodel/beacon_vm.cpp
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/beacon_vm.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/viewmodel/beacon_vm.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/viewmodel/beacon_vm.cpp > CMakeFiles/BEE-1000.dir/src/viewmodel/beacon_vm.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/beacon_vm.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/viewmodel/beacon_vm.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/viewmodel/beacon_vm.cpp -o CMakeFiles/BEE-1000.dir/src/viewmodel/beacon_vm.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/ax100_vm.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/viewmodel/ax100_vm.cpp.o: ../src/viewmodel/ax100_vm.cpp
+CMakeFiles/BEE-1000.dir/src/viewmodel/ax100_vm.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_79) "Building CXX object CMakeFiles/BEE-1000.dir/src/viewmodel/ax100_vm.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/viewmodel/ax100_vm.cpp.o -MF CMakeFiles/BEE-1000.dir/src/viewmodel/ax100_vm.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/viewmodel/ax100_vm.cpp.o -c /home/jsj/GS/YonseiGS/src/viewmodel/ax100_vm.cpp
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/ax100_vm.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/viewmodel/ax100_vm.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/viewmodel/ax100_vm.cpp > CMakeFiles/BEE-1000.dir/src/viewmodel/ax100_vm.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/ax100_vm.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/viewmodel/ax100_vm.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/viewmodel/ax100_vm.cpp -o CMakeFiles/BEE-1000.dir/src/viewmodel/ax100_vm.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/shell_vm.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/viewmodel/shell_vm.cpp.o: ../src/viewmodel/shell_vm.cpp
+CMakeFiles/BEE-1000.dir/src/viewmodel/shell_vm.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_80) "Building CXX object CMakeFiles/BEE-1000.dir/src/viewmodel/shell_vm.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/viewmodel/shell_vm.cpp.o -MF CMakeFiles/BEE-1000.dir/src/viewmodel/shell_vm.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/viewmodel/shell_vm.cpp.o -c /home/jsj/GS/YonseiGS/src/viewmodel/shell_vm.cpp
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/shell_vm.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/viewmodel/shell_vm.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/viewmodel/shell_vm.cpp > CMakeFiles/BEE-1000.dir/src/viewmodel/shell_vm.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/shell_vm.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/viewmodel/shell_vm.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/viewmodel/shell_vm.cpp -o CMakeFiles/BEE-1000.dir/src/viewmodel/shell_vm.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/control_vm.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/viewmodel/control_vm.cpp.o: ../src/viewmodel/control_vm.cpp
+CMakeFiles/BEE-1000.dir/src/viewmodel/control_vm.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_81) "Building CXX object CMakeFiles/BEE-1000.dir/src/viewmodel/control_vm.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/viewmodel/control_vm.cpp.o -MF CMakeFiles/BEE-1000.dir/src/viewmodel/control_vm.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/viewmodel/control_vm.cpp.o -c /home/jsj/GS/YonseiGS/src/viewmodel/control_vm.cpp
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/control_vm.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/viewmodel/control_vm.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/viewmodel/control_vm.cpp > CMakeFiles/BEE-1000.dir/src/viewmodel/control_vm.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/control_vm.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/viewmodel/control_vm.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/viewmodel/control_vm.cpp -o CMakeFiles/BEE-1000.dir/src/viewmodel/control_vm.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/ftp_vm.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/viewmodel/ftp_vm.cpp.o: ../src/viewmodel/ftp_vm.cpp
+CMakeFiles/BEE-1000.dir/src/viewmodel/ftp_vm.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_82) "Building CXX object CMakeFiles/BEE-1000.dir/src/viewmodel/ftp_vm.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/viewmodel/ftp_vm.cpp.o -MF CMakeFiles/BEE-1000.dir/src/viewmodel/ftp_vm.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/viewmodel/ftp_vm.cpp.o -c /home/jsj/GS/YonseiGS/src/viewmodel/ftp_vm.cpp
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/ftp_vm.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/viewmodel/ftp_vm.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/viewmodel/ftp_vm.cpp > CMakeFiles/BEE-1000.dir/src/viewmodel/ftp_vm.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/ftp_vm.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/viewmodel/ftp_vm.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/viewmodel/ftp_vm.cpp -o CMakeFiles/BEE-1000.dir/src/viewmodel/ftp_vm.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/cmdgen_vm.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/viewmodel/cmdgen_vm.cpp.o: ../src/viewmodel/cmdgen_vm.cpp
+CMakeFiles/BEE-1000.dir/src/viewmodel/cmdgen_vm.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_83) "Building CXX object CMakeFiles/BEE-1000.dir/src/viewmodel/cmdgen_vm.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/viewmodel/cmdgen_vm.cpp.o -MF CMakeFiles/BEE-1000.dir/src/viewmodel/cmdgen_vm.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/viewmodel/cmdgen_vm.cpp.o -c /home/jsj/GS/YonseiGS/src/viewmodel/cmdgen_vm.cpp
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/cmdgen_vm.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/viewmodel/cmdgen_vm.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/viewmodel/cmdgen_vm.cpp > CMakeFiles/BEE-1000.dir/src/viewmodel/cmdgen_vm.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/cmdgen_vm.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/viewmodel/cmdgen_vm.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/viewmodel/cmdgen_vm.cpp -o CMakeFiles/BEE-1000.dir/src/viewmodel/cmdgen_vm.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/device/gs100_radio.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/device/gs100_radio.cpp.o: ../src/model/device/gs100_radio.cpp
+CMakeFiles/BEE-1000.dir/src/model/device/gs100_radio.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_84) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/device/gs100_radio.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/device/gs100_radio.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/device/gs100_radio.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/device/gs100_radio.cpp.o -c /home/jsj/GS/YonseiGS/src/model/device/gs100_radio.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/device/gs100_radio.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/device/gs100_radio.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/device/gs100_radio.cpp > CMakeFiles/BEE-1000.dir/src/model/device/gs100_radio.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/device/gs100_radio.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/device/gs100_radio.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/device/gs100_radio.cpp -o CMakeFiles/BEE-1000.dir/src/model/device/gs100_radio.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/device/switch_box.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/device/switch_box.cpp.o: ../src/model/device/switch_box.cpp
+CMakeFiles/BEE-1000.dir/src/model/device/switch_box.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_85) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/device/switch_box.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/device/switch_box.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/device/switch_box.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/device/switch_box.cpp.o -c /home/jsj/GS/YonseiGS/src/model/device/switch_box.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/device/switch_box.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/device/switch_box.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/device/switch_box.cpp > CMakeFiles/BEE-1000.dir/src/model/device/switch_box.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/device/switch_box.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/device/switch_box.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/device/switch_box.cpp -o CMakeFiles/BEE-1000.dir/src/model/device/switch_box.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/device/gs_link.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/device/gs_link.cpp.o: ../src/model/device/gs_link.cpp
+CMakeFiles/BEE-1000.dir/src/model/device/gs_link.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_86) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/device/gs_link.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/device/gs_link.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/device/gs_link.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/device/gs_link.cpp.o -c /home/jsj/GS/YonseiGS/src/model/device/gs_link.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/device/gs_link.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/device/gs_link.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/device/gs_link.cpp > CMakeFiles/BEE-1000.dir/src/model/device/gs_link.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/device/gs_link.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/device/gs_link.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/device/gs_link.cpp -o CMakeFiles/BEE-1000.dir/src/model/device/gs_link.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/device/rotator.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/device/rotator.cpp.o: ../src/model/device/rotator.cpp
+CMakeFiles/BEE-1000.dir/src/model/device/rotator.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_87) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/device/rotator.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/device/rotator.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/device/rotator.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/device/rotator.cpp.o -c /home/jsj/GS/YonseiGS/src/model/device/rotator.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/device/rotator.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/device/rotator.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/device/rotator.cpp > CMakeFiles/BEE-1000.dir/src/model/device/rotator.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/device/rotator.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/device/rotator.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/device/rotator.cpp -o CMakeFiles/BEE-1000.dir/src/model/device/rotator.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/orbit/track_target.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/orbit/track_target.cpp.o: ../src/model/orbit/track_target.cpp
+CMakeFiles/BEE-1000.dir/src/model/orbit/track_target.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_88) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/orbit/track_target.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/orbit/track_target.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/orbit/track_target.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/orbit/track_target.cpp.o -c /home/jsj/GS/YonseiGS/src/model/orbit/track_target.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/orbit/track_target.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/orbit/track_target.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/orbit/track_target.cpp > CMakeFiles/BEE-1000.dir/src/model/orbit/track_target.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/orbit/track_target.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/orbit/track_target.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/orbit/track_target.cpp -o CMakeFiles/BEE-1000.dir/src/model/orbit/track_target.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/device/ax100_radio.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/device/ax100_radio.cpp.o: ../src/model/device/ax100_radio.cpp
+CMakeFiles/BEE-1000.dir/src/model/device/ax100_radio.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_89) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/device/ax100_radio.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/device/ax100_radio.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/device/ax100_radio.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/device/ax100_radio.cpp.o -c /home/jsj/GS/YonseiGS/src/model/device/ax100_radio.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/device/ax100_radio.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/device/ax100_radio.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/device/ax100_radio.cpp > CMakeFiles/BEE-1000.dir/src/model/device/ax100_radio.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/device/ax100_radio.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/device/ax100_radio.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/device/ax100_radio.cpp -o CMakeFiles/BEE-1000.dir/src/model/device/ax100_radio.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_store.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_store.cpp.o: ../src/model/telemetry/telemetry_store.cpp
+CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_store.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_90) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_store.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_store.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_store.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_store.cpp.o -c /home/jsj/GS/YonseiGS/src/model/telemetry/telemetry_store.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_store.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_store.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/telemetry/telemetry_store.cpp > CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_store.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_store.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_store.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/telemetry/telemetry_store.cpp -o CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_store.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/direct_shell.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/telecommand/direct_shell.cpp.o: ../src/model/telecommand/direct_shell.cpp
+CMakeFiles/BEE-1000.dir/src/model/telecommand/direct_shell.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_91) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/telecommand/direct_shell.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/telecommand/direct_shell.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/telecommand/direct_shell.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/telecommand/direct_shell.cpp.o -c /home/jsj/GS/YonseiGS/src/model/telecommand/direct_shell.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/direct_shell.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/telecommand/direct_shell.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/telecommand/direct_shell.cpp > CMakeFiles/BEE-1000.dir/src/model/telecommand/direct_shell.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/direct_shell.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/telecommand/direct_shell.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/telecommand/direct_shell.cpp -o CMakeFiles/BEE-1000.dir/src/model/telecommand/direct_shell.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/obc_ping.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/telecommand/obc_ping.cpp.o: ../src/model/telecommand/obc_ping.cpp
+CMakeFiles/BEE-1000.dir/src/model/telecommand/obc_ping.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_92) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/telecommand/obc_ping.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/telecommand/obc_ping.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/telecommand/obc_ping.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/telecommand/obc_ping.cpp.o -c /home/jsj/GS/YonseiGS/src/model/telecommand/obc_ping.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/obc_ping.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/telecommand/obc_ping.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/telecommand/obc_ping.cpp > CMakeFiles/BEE-1000.dir/src/model/telecommand/obc_ping.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/obc_ping.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/telecommand/obc_ping.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/telecommand/obc_ping.cpp -o CMakeFiles/BEE-1000.dir/src/model/telecommand/obc_ping.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/command_queue.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/telecommand/command_queue.cpp.o: ../src/model/telecommand/command_queue.cpp
+CMakeFiles/BEE-1000.dir/src/model/telecommand/command_queue.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_93) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/telecommand/command_queue.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/telecommand/command_queue.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/telecommand/command_queue.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/telecommand/command_queue.cpp.o -c /home/jsj/GS/YonseiGS/src/model/telecommand/command_queue.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/command_queue.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/telecommand/command_queue.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/telecommand/command_queue.cpp > CMakeFiles/BEE-1000.dir/src/model/telecommand/command_queue.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/command_queue.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/telecommand/command_queue.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/telecommand/command_queue.cpp -o CMakeFiles/BEE-1000.dir/src/model/telecommand/command_queue.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/ftp_client.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/telecommand/ftp_client.cpp.o: ../src/model/telecommand/ftp_client.cpp
+CMakeFiles/BEE-1000.dir/src/model/telecommand/ftp_client.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_94) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/telecommand/ftp_client.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/telecommand/ftp_client.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/telecommand/ftp_client.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/telecommand/ftp_client.cpp.o -c /home/jsj/GS/YonseiGS/src/model/telecommand/ftp_client.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/ftp_client.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/telecommand/ftp_client.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/telecommand/ftp_client.cpp > CMakeFiles/BEE-1000.dir/src/model/telecommand/ftp_client.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/ftp_client.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/telecommand/ftp_client.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/telecommand/ftp_client.cpp -o CMakeFiles/BEE-1000.dir/src/model/telecommand/ftp_client.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/downlink_request.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/telecommand/downlink_request.cpp.o: ../src/model/telecommand/downlink_request.cpp
+CMakeFiles/BEE-1000.dir/src/model/telecommand/downlink_request.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_95) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/telecommand/downlink_request.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/telecommand/downlink_request.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/telecommand/downlink_request.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/telecommand/downlink_request.cpp.o -c /home/jsj/GS/YonseiGS/src/model/telecommand/downlink_request.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/downlink_request.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/telecommand/downlink_request.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/telecommand/downlink_request.cpp > CMakeFiles/BEE-1000.dir/src/model/telecommand/downlink_request.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/downlink_request.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/telecommand/downlink_request.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/telecommand/downlink_request.cpp -o CMakeFiles/BEE-1000.dir/src/model/telecommand/downlink_request.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/ccsds_cmd.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/telecommand/ccsds_cmd.cpp.o: ../src/model/telecommand/ccsds_cmd.cpp
+CMakeFiles/BEE-1000.dir/src/model/telecommand/ccsds_cmd.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_96) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/telecommand/ccsds_cmd.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/telecommand/ccsds_cmd.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/telecommand/ccsds_cmd.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/telecommand/ccsds_cmd.cpp.o -c /home/jsj/GS/YonseiGS/src/model/telecommand/ccsds_cmd.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/ccsds_cmd.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/telecommand/ccsds_cmd.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/telecommand/ccsds_cmd.cpp > CMakeFiles/BEE-1000.dir/src/model/telecommand/ccsds_cmd.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/ccsds_cmd.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/telecommand/ccsds_cmd.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/telecommand/ccsds_cmd.cpp -o CMakeFiles/BEE-1000.dir/src/model/telecommand/ccsds_cmd.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/telecommand_sender.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/telecommand/telecommand_sender.cpp.o: ../src/model/telecommand/telecommand_sender.cpp
+CMakeFiles/BEE-1000.dir/src/model/telecommand/telecommand_sender.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_97) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/telecommand/telecommand_sender.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/telecommand/telecommand_sender.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/telecommand/telecommand_sender.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/telecommand/telecommand_sender.cpp.o -c /home/jsj/GS/YonseiGS/src/model/telecommand/telecommand_sender.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/telecommand_sender.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/telecommand/telecommand_sender.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/telecommand/telecommand_sender.cpp > CMakeFiles/BEE-1000.dir/src/model/telecommand/telecommand_sender.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/telecommand_sender.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/telecommand/telecommand_sender.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/telecommand/telecommand_sender.cpp -o CMakeFiles/BEE-1000.dir/src/model/telecommand/telecommand_sender.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_procedures.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_procedures.cpp.o: ../src/model/missions/cosmic/cosmic_procedures.cpp
+CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_procedures.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_98) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_procedures.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_procedures.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_procedures.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_procedures.cpp.o -c /home/jsj/GS/YonseiGS/src/model/missions/cosmic/cosmic_procedures.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_procedures.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_procedures.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/missions/cosmic/cosmic_procedures.cpp > CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_procedures.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_procedures.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_procedures.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/missions/cosmic/cosmic_procedures.cpp -o CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_procedures.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/scheduled_command.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/telecommand/scheduled_command.cpp.o: ../src/model/telecommand/scheduled_command.cpp
+CMakeFiles/BEE-1000.dir/src/model/telecommand/scheduled_command.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_99) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/telecommand/scheduled_command.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/telecommand/scheduled_command.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/telecommand/scheduled_command.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/telecommand/scheduled_command.cpp.o -c /home/jsj/GS/YonseiGS/src/model/telecommand/scheduled_command.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/scheduled_command.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/telecommand/scheduled_command.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/telecommand/scheduled_command.cpp > CMakeFiles/BEE-1000.dir/src/model/telecommand/scheduled_command.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/scheduled_command.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/telecommand/scheduled_command.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/telecommand/scheduled_command.cpp -o CMakeFiles/BEE-1000.dir/src/model/telecommand/scheduled_command.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/setup_vm.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/viewmodel/setup_vm.cpp.o: ../src/viewmodel/setup_vm.cpp
+CMakeFiles/BEE-1000.dir/src/viewmodel/setup_vm.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_100) "Building CXX object CMakeFiles/BEE-1000.dir/src/viewmodel/setup_vm.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/viewmodel/setup_vm.cpp.o -MF CMakeFiles/BEE-1000.dir/src/viewmodel/setup_vm.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/viewmodel/setup_vm.cpp.o -c /home/jsj/GS/YonseiGS/src/viewmodel/setup_vm.cpp
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/setup_vm.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/viewmodel/setup_vm.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/viewmodel/setup_vm.cpp > CMakeFiles/BEE-1000.dir/src/viewmodel/setup_vm.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/setup_vm.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/viewmodel/setup_vm.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/viewmodel/setup_vm.cpp -o CMakeFiles/BEE-1000.dir/src/viewmodel/setup_vm.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/gs100_param_vm.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/viewmodel/gs100_param_vm.cpp.o: ../src/viewmodel/gs100_param_vm.cpp
+CMakeFiles/BEE-1000.dir/src/viewmodel/gs100_param_vm.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_101) "Building CXX object CMakeFiles/BEE-1000.dir/src/viewmodel/gs100_param_vm.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/viewmodel/gs100_param_vm.cpp.o -MF CMakeFiles/BEE-1000.dir/src/viewmodel/gs100_param_vm.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/viewmodel/gs100_param_vm.cpp.o -c /home/jsj/GS/YonseiGS/src/viewmodel/gs100_param_vm.cpp
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/gs100_param_vm.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/viewmodel/gs100_param_vm.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/viewmodel/gs100_param_vm.cpp > CMakeFiles/BEE-1000.dir/src/viewmodel/gs100_param_vm.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/gs100_param_vm.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/viewmodel/gs100_param_vm.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/viewmodel/gs100_param_vm.cpp -o CMakeFiles/BEE-1000.dir/src/viewmodel/gs100_param_vm.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/tle_vm.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/viewmodel/tle_vm.cpp.o: ../src/viewmodel/tle_vm.cpp
+CMakeFiles/BEE-1000.dir/src/viewmodel/tle_vm.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_102) "Building CXX object CMakeFiles/BEE-1000.dir/src/viewmodel/tle_vm.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/viewmodel/tle_vm.cpp.o -MF CMakeFiles/BEE-1000.dir/src/viewmodel/tle_vm.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/viewmodel/tle_vm.cpp.o -c /home/jsj/GS/YonseiGS/src/viewmodel/tle_vm.cpp
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/tle_vm.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/viewmodel/tle_vm.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/viewmodel/tle_vm.cpp > CMakeFiles/BEE-1000.dir/src/viewmodel/tle_vm.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/tle_vm.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/viewmodel/tle_vm.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/viewmodel/tle_vm.cpp -o CMakeFiles/BEE-1000.dir/src/viewmodel/tle_vm.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/fds_vm.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/viewmodel/fds_vm.cpp.o: ../src/viewmodel/fds_vm.cpp
+CMakeFiles/BEE-1000.dir/src/viewmodel/fds_vm.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_103) "Building CXX object CMakeFiles/BEE-1000.dir/src/viewmodel/fds_vm.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/viewmodel/fds_vm.cpp.o -MF CMakeFiles/BEE-1000.dir/src/viewmodel/fds_vm.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/viewmodel/fds_vm.cpp.o -c /home/jsj/GS/YonseiGS/src/viewmodel/fds_vm.cpp
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/fds_vm.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/viewmodel/fds_vm.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/viewmodel/fds_vm.cpp > CMakeFiles/BEE-1000.dir/src/viewmodel/fds_vm.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/fds_vm.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/viewmodel/fds_vm.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/viewmodel/fds_vm.cpp -o CMakeFiles/BEE-1000.dir/src/viewmodel/fds_vm.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/satinfo_vm.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/viewmodel/satinfo_vm.cpp.o: ../src/viewmodel/satinfo_vm.cpp
+CMakeFiles/BEE-1000.dir/src/viewmodel/satinfo_vm.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_104) "Building CXX object CMakeFiles/BEE-1000.dir/src/viewmodel/satinfo_vm.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/viewmodel/satinfo_vm.cpp.o -MF CMakeFiles/BEE-1000.dir/src/viewmodel/satinfo_vm.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/viewmodel/satinfo_vm.cpp.o -c /home/jsj/GS/YonseiGS/src/viewmodel/satinfo_vm.cpp
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/satinfo_vm.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/viewmodel/satinfo_vm.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/viewmodel/satinfo_vm.cpp > CMakeFiles/BEE-1000.dir/src/viewmodel/satinfo_vm.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/satinfo_vm.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/viewmodel/satinfo_vm.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/viewmodel/satinfo_vm.cpp -o CMakeFiles/BEE-1000.dir/src/viewmodel/satinfo_vm.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/s_band_vm.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/viewmodel/s_band_vm.cpp.o: ../src/viewmodel/s_band_vm.cpp
+CMakeFiles/BEE-1000.dir/src/viewmodel/s_band_vm.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_105) "Building CXX object CMakeFiles/BEE-1000.dir/src/viewmodel/s_band_vm.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/viewmodel/s_band_vm.cpp.o -MF CMakeFiles/BEE-1000.dir/src/viewmodel/s_band_vm.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/viewmodel/s_band_vm.cpp.o -c /home/jsj/GS/YonseiGS/src/viewmodel/s_band_vm.cpp
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/s_band_vm.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/viewmodel/s_band_vm.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/viewmodel/s_band_vm.cpp > CMakeFiles/BEE-1000.dir/src/viewmodel/s_band_vm.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/s_band_vm.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/viewmodel/s_band_vm.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/viewmodel/s_band_vm.cpp -o CMakeFiles/BEE-1000.dir/src/viewmodel/s_band_vm.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/service/console_log.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/service/console_log.cpp.o: ../src/model/service/console_log.cpp
+CMakeFiles/BEE-1000.dir/src/model/service/console_log.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_106) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/service/console_log.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/service/console_log.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/service/console_log.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/service/console_log.cpp.o -c /home/jsj/GS/YonseiGS/src/model/service/console_log.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/service/console_log.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/service/console_log.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/service/console_log.cpp > CMakeFiles/BEE-1000.dir/src/model/service/console_log.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/service/console_log.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/service/console_log.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/service/console_log.cpp -o CMakeFiles/BEE-1000.dir/src/model/service/console_log.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/console_view.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/console_view.cpp.o: ../src/view/console_view.cpp
+CMakeFiles/BEE-1000.dir/src/view/console_view.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_107) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/console_view.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/console_view.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/console_view.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/console_view.cpp.o -c /home/jsj/GS/YonseiGS/src/view/console_view.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/console_view.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/console_view.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/console_view.cpp > CMakeFiles/BEE-1000.dir/src/view/console_view.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/console_view.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/console_view.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/console_view.cpp -o CMakeFiles/BEE-1000.dir/src/view/console_view.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/autopilot_view.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/autopilot_view.cpp.o: ../src/view/autopilot_view.cpp
+CMakeFiles/BEE-1000.dir/src/view/autopilot_view.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_108) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/autopilot_view.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/autopilot_view.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/autopilot_view.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/autopilot_view.cpp.o -c /home/jsj/GS/YonseiGS/src/view/autopilot_view.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/autopilot_view.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/autopilot_view.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/autopilot_view.cpp > CMakeFiles/BEE-1000.dir/src/view/autopilot_view.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/autopilot_view.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/autopilot_view.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/autopilot_view.cpp -o CMakeFiles/BEE-1000.dir/src/view/autopilot_view.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/autopilot_vm.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/viewmodel/autopilot_vm.cpp.o: ../src/viewmodel/autopilot_vm.cpp
+CMakeFiles/BEE-1000.dir/src/viewmodel/autopilot_vm.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_109) "Building CXX object CMakeFiles/BEE-1000.dir/src/viewmodel/autopilot_vm.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/viewmodel/autopilot_vm.cpp.o -MF CMakeFiles/BEE-1000.dir/src/viewmodel/autopilot_vm.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/viewmodel/autopilot_vm.cpp.o -c /home/jsj/GS/YonseiGS/src/viewmodel/autopilot_vm.cpp
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/autopilot_vm.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/viewmodel/autopilot_vm.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/viewmodel/autopilot_vm.cpp > CMakeFiles/BEE-1000.dir/src/viewmodel/autopilot_vm.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/viewmodel/autopilot_vm.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/viewmodel/autopilot_vm.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/viewmodel/autopilot_vm.cpp -o CMakeFiles/BEE-1000.dir/src/viewmodel/autopilot_vm.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/telemetry/report_parser.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/telemetry/report_parser.cpp.o: ../src/model/telemetry/report_parser.cpp
+CMakeFiles/BEE-1000.dir/src/model/telemetry/report_parser.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_110) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/telemetry/report_parser.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/telemetry/report_parser.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/telemetry/report_parser.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/telemetry/report_parser.cpp.o -c /home/jsj/GS/YonseiGS/src/model/telemetry/report_parser.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/telemetry/report_parser.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/telemetry/report_parser.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/telemetry/report_parser.cpp > CMakeFiles/BEE-1000.dir/src/model/telemetry/report_parser.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/telemetry/report_parser.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/telemetry/report_parser.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/telemetry/report_parser.cpp -o CMakeFiles/BEE-1000.dir/src/model/telemetry/report_parser.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_logger.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_logger.cpp.o: ../src/model/telemetry/telemetry_logger.cpp
+CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_logger.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_111) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_logger.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_logger.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_logger.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_logger.cpp.o -c /home/jsj/GS/YonseiGS/src/model/telemetry/telemetry_logger.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_logger.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_logger.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/telemetry/telemetry_logger.cpp > CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_logger.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_logger.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_logger.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/telemetry/telemetry_logger.cpp -o CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_logger.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_files.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_files.cpp.o: ../src/model/telemetry/telemetry_files.cpp
+CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_files.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_112) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_files.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_files.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_files.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_files.cpp.o -c /home/jsj/GS/YonseiGS/src/model/telemetry/telemetry_files.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_files.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_files.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/telemetry/telemetry_files.cpp > CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_files.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_files.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_files.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/telemetry/telemetry_files.cpp -o CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_files.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_beacon.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_beacon.cpp.o: ../src/model/telemetry/n5_beacon.cpp
+CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_beacon.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_113) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_beacon.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_beacon.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_beacon.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_beacon.cpp.o -c /home/jsj/GS/YonseiGS/src/model/telemetry/n5_beacon.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_beacon.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_beacon.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/telemetry/n5_beacon.cpp > CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_beacon.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_beacon.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_beacon.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/telemetry/n5_beacon.cpp -o CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_beacon.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_decoder.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_decoder.cpp.o: ../src/model/telemetry/n5_report_decoder.cpp
+CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_decoder.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_114) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_decoder.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_decoder.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_decoder.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_decoder.cpp.o -c /home/jsj/GS/YonseiGS/src/model/telemetry/n5_report_decoder.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_decoder.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_decoder.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/telemetry/n5_report_decoder.cpp > CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_decoder.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_decoder.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_decoder.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/telemetry/n5_report_decoder.cpp -o CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_decoder.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_assembler.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_assembler.cpp.o: ../src/model/telemetry/n5_report_assembler.cpp
+CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_assembler.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_115) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_assembler.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_assembler.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_assembler.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_assembler.cpp.o -c /home/jsj/GS/YonseiGS/src/model/telemetry/n5_report_assembler.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_assembler.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_assembler.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/telemetry/n5_report_assembler.cpp > CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_assembler.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_assembler.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_assembler.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/telemetry/n5_report_assembler.cpp -o CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_assembler.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_logger.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_logger.cpp.o: ../src/model/telemetry/n5_report_logger.cpp
+CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_logger.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_116) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_logger.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_logger.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_logger.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_logger.cpp.o -c /home/jsj/GS/YonseiGS/src/model/telemetry/n5_report_logger.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_logger.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_logger.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/telemetry/n5_report_logger.cpp > CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_logger.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_logger.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_logger.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/telemetry/n5_report_logger.cpp -o CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_logger.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/cmd_generator_gs.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/telecommand/cmd_generator_gs.cpp.o: ../src/model/telecommand/cmd_generator_gs.cpp
+CMakeFiles/BEE-1000.dir/src/model/telecommand/cmd_generator_gs.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_117) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/telecommand/cmd_generator_gs.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/telecommand/cmd_generator_gs.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/telecommand/cmd_generator_gs.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/telecommand/cmd_generator_gs.cpp.o -c /home/jsj/GS/YonseiGS/src/model/telecommand/cmd_generator_gs.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/cmd_generator_gs.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/telecommand/cmd_generator_gs.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/telecommand/cmd_generator_gs.cpp > CMakeFiles/BEE-1000.dir/src/model/telecommand/cmd_generator_gs.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/cmd_generator_gs.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/telecommand/cmd_generator_gs.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/telecommand/cmd_generator_gs.cpp -o CMakeFiles/BEE-1000.dir/src/model/telecommand/cmd_generator_gs.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/packet_codec.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/telecommand/packet_codec.cpp.o: ../src/model/telecommand/packet_codec.cpp
+CMakeFiles/BEE-1000.dir/src/model/telecommand/packet_codec.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_118) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/telecommand/packet_codec.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/telecommand/packet_codec.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/telecommand/packet_codec.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/telecommand/packet_codec.cpp.o -c /home/jsj/GS/YonseiGS/src/model/telecommand/packet_codec.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/packet_codec.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/telecommand/packet_codec.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/telecommand/packet_codec.cpp > CMakeFiles/BEE-1000.dir/src/model/telecommand/packet_codec.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/telecommand/packet_codec.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/telecommand/packet_codec.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/telecommand/packet_codec.cpp -o CMakeFiles/BEE-1000.dir/src/model/telecommand/packet_codec.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps.cpp.o: ../src/view/beacon/report/report_eps.cpp
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_119) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps.cpp.o -c /home/jsj/GS/YonseiGS/src/view/beacon/report/report_eps.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/beacon/report/report_eps.cpp > CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/beacon/report/report_eps.cpp -o CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs.cpp.o: ../src/view/beacon/report/report_adcs.cpp
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_120) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs.cpp.o -c /home/jsj/GS/YonseiGS/src/view/beacon/report/report_adcs.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/beacon/report/report_adcs.cpp > CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/beacon/report/report_adcs.cpp -o CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uant.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uant.cpp.o: ../src/view/beacon/report/report_uant.cpp
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uant.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_121) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uant.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uant.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uant.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uant.cpp.o -c /home/jsj/GS/YonseiGS/src/view/beacon/report/report_uant.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uant.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uant.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/beacon/report/report_uant.cpp > CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uant.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uant.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uant.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/beacon/report/report_uant.cpp -o CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uant.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_app.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_app.cpp.o: ../src/view/beacon/report/report_app.cpp
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_app.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_122) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_app.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_app.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_app.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_app.cpp.o -c /home/jsj/GS/YonseiGS/src/view/beacon/report/report_app.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_app.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_app.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/beacon/report/report_app.cpp > CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_app.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_app.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_app.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/beacon/report/report_app.cpp -o CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_app.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uelysys.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uelysys.cpp.o: ../src/view/beacon/report/report_uelysys.cpp
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uelysys.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_123) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uelysys.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uelysys.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uelysys.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uelysys.cpp.o -c /home/jsj/GS/YonseiGS/src/view/beacon/report/report_uelysys.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uelysys.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uelysys.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/beacon/report/report_uelysys.cpp > CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uelysys.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uelysys.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uelysys.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/beacon/report/report_uelysys.cpp -o CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uelysys.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_bee1012.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_bee1012.cpp.o: ../src/view/beacon/report/report_bee1012.cpp
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_bee1012.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_124) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_bee1012.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_bee1012.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_bee1012.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_bee1012.cpp.o -c /home/jsj/GS/YonseiGS/src/view/beacon/report/report_bee1012.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_bee1012.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_bee1012.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/beacon/report/report_bee1012.cpp > CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_bee1012.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_bee1012.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_bee1012.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/beacon/report/report_bee1012.cpp -o CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_bee1012.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_sd1sat.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_sd1sat.cpp.o: ../src/view/beacon/report/report_sd1sat.cpp
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_sd1sat.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_125) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_sd1sat.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_sd1sat.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_sd1sat.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_sd1sat.cpp.o -c /home/jsj/GS/YonseiGS/src/view/beacon/report/report_sd1sat.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_sd1sat.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_sd1sat.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/beacon/report/report_sd1sat.cpp > CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_sd1sat.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_sd1sat.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_sd1sat.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/beacon/report/report_sd1sat.cpp -o CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_sd1sat.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps_p80.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps_p80.cpp.o: ../src/view/beacon/report/report_eps_p80.cpp
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps_p80.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_126) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps_p80.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps_p80.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps_p80.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps_p80.cpp.o -c /home/jsj/GS/YonseiGS/src/view/beacon/report/report_eps_p80.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps_p80.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps_p80.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/beacon/report/report_eps_p80.cpp > CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps_p80.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps_p80.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps_p80.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/beacon/report/report_eps_p80.cpp -o CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps_p80.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs_get.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs_get.cpp.o: ../src/view/beacon/report/report_adcs_get.cpp
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs_get.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_127) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs_get.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs_get.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs_get.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs_get.cpp.o -c /home/jsj/GS/YonseiGS/src/view/beacon/report/report_adcs_get.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs_get.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs_get.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/beacon/report/report_adcs_get.cpp > CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs_get.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs_get.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs_get.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/beacon/report/report_adcs_get.cpp -o CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs_get.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_roma_lgpm.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_roma_lgpm.cpp.o: ../src/view/beacon/report/report_roma_lgpm.cpp
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_roma_lgpm.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_128) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_roma_lgpm.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_roma_lgpm.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_roma_lgpm.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_roma_lgpm.cpp.o -c /home/jsj/GS/YonseiGS/src/view/beacon/report/report_roma_lgpm.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_roma_lgpm.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_roma_lgpm.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/beacon/report/report_roma_lgpm.cpp > CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_roma_lgpm.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_roma_lgpm.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_roma_lgpm.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/beacon/report/report_roma_lgpm.cpp -o CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_roma_lgpm.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_acl.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_acl.cpp.o: ../src/view/beacon/report/report_acl.cpp
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_acl.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_129) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_acl.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_acl.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_acl.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_acl.cpp.o -c /home/jsj/GS/YonseiGS/src/view/beacon/report/report_acl.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_acl.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_acl.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/beacon/report/report_acl.cpp > CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_acl.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_acl.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_acl.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/beacon/report/report_acl.cpp -o CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_acl.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_bee1012.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_bee1012.cpp.o: ../src/view/beacon/beacon_bee1012.cpp
+CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_bee1012.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_130) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_bee1012.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_bee1012.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_bee1012.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_bee1012.cpp.o -c /home/jsj/GS/YonseiGS/src/view/beacon/beacon_bee1012.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_bee1012.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_bee1012.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/beacon/beacon_bee1012.cpp > CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_bee1012.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_bee1012.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_bee1012.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/beacon/beacon_bee1012.cpp -o CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_bee1012.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_uelysys.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_uelysys.cpp.o: ../src/view/beacon/beacon_uelysys.cpp
+CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_uelysys.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_131) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_uelysys.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_uelysys.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_uelysys.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_uelysys.cpp.o -c /home/jsj/GS/YonseiGS/src/view/beacon/beacon_uelysys.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_uelysys.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_uelysys.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/beacon/beacon_uelysys.cpp > CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_uelysys.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_uelysys.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_uelysys.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/beacon/beacon_uelysys.cpp -o CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_uelysys.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_sd1sat.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_sd1sat.cpp.o: ../src/view/beacon/beacon_sd1sat.cpp
+CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_sd1sat.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_132) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_sd1sat.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_sd1sat.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_sd1sat.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_sd1sat.cpp.o -c /home/jsj/GS/YonseiGS/src/view/beacon/beacon_sd1sat.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_sd1sat.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_sd1sat.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/beacon/beacon_sd1sat.cpp > CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_sd1sat.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_sd1sat.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_sd1sat.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/beacon/beacon_sd1sat.cpp -o CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_sd1sat.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/orbit/satellite_object.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/orbit/satellite_object.cpp.o: ../src/model/orbit/satellite_object.cpp
+CMakeFiles/BEE-1000.dir/src/model/orbit/satellite_object.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_133) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/orbit/satellite_object.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/orbit/satellite_object.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/orbit/satellite_object.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/orbit/satellite_object.cpp.o -c /home/jsj/GS/YonseiGS/src/model/orbit/satellite_object.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/orbit/satellite_object.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/orbit/satellite_object.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/orbit/satellite_object.cpp > CMakeFiles/BEE-1000.dir/src/model/orbit/satellite_object.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/orbit/satellite_object.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/orbit/satellite_object.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/orbit/satellite_object.cpp -o CMakeFiles/BEE-1000.dir/src/model/orbit/satellite_object.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/orbit/tle_loader.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/orbit/tle_loader.cpp.o: ../src/model/orbit/tle_loader.cpp
+CMakeFiles/BEE-1000.dir/src/model/orbit/tle_loader.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_134) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/orbit/tle_loader.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/orbit/tle_loader.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/orbit/tle_loader.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/orbit/tle_loader.cpp.o -c /home/jsj/GS/YonseiGS/src/model/orbit/tle_loader.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/orbit/tle_loader.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/orbit/tle_loader.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/orbit/tle_loader.cpp > CMakeFiles/BEE-1000.dir/src/model/orbit/tle_loader.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/orbit/tle_loader.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/orbit/tle_loader.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/orbit/tle_loader.cpp -o CMakeFiles/BEE-1000.dir/src/model/orbit/tle_loader.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/orbit/doppler.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/orbit/doppler.cpp.o: ../src/model/orbit/doppler.cpp
+CMakeFiles/BEE-1000.dir/src/model/orbit/doppler.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_135) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/orbit/doppler.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/orbit/doppler.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/orbit/doppler.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/orbit/doppler.cpp.o -c /home/jsj/GS/YonseiGS/src/model/orbit/doppler.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/orbit/doppler.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/orbit/doppler.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/orbit/doppler.cpp > CMakeFiles/BEE-1000.dir/src/model/orbit/doppler.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/orbit/doppler.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/orbit/doppler.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/orbit/doppler.cpp -o CMakeFiles/BEE-1000.dir/src/model/orbit/doppler.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/device/rotator_io.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/device/rotator_io.cpp.o: ../src/model/device/rotator_io.cpp
+CMakeFiles/BEE-1000.dir/src/model/device/rotator_io.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_136) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/device/rotator_io.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/device/rotator_io.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/device/rotator_io.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/device/rotator_io.cpp.o -c /home/jsj/GS/YonseiGS/src/model/device/rotator_io.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/device/rotator_io.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/device/rotator_io.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/device/rotator_io.cpp > CMakeFiles/BEE-1000.dir/src/model/device/rotator_io.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/device/rotator_io.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/device/rotator_io.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/device/rotator_io.cpp -o CMakeFiles/BEE-1000.dir/src/model/device/rotator_io.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/device/gs100_param_tables.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/device/gs100_param_tables.cpp.o: ../src/model/device/gs100_param_tables.cpp
+CMakeFiles/BEE-1000.dir/src/model/device/gs100_param_tables.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_137) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/device/gs100_param_tables.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/device/gs100_param_tables.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/device/gs100_param_tables.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/device/gs100_param_tables.cpp.o -c /home/jsj/GS/YonseiGS/src/model/device/gs100_param_tables.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/device/gs100_param_tables.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/device/gs100_param_tables.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/device/gs100_param_tables.cpp > CMakeFiles/BEE-1000.dir/src/model/device/gs100_param_tables.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/device/gs100_param_tables.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/device/gs100_param_tables.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/device/gs100_param_tables.cpp -o CMakeFiles/BEE-1000.dir/src/model/device/gs100_param_tables.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/device/remote_param.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/device/remote_param.cpp.o: ../src/model/device/remote_param.cpp
+CMakeFiles/BEE-1000.dir/src/model/device/remote_param.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_138) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/device/remote_param.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/device/remote_param.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/device/remote_param.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/device/remote_param.cpp.o -c /home/jsj/GS/YonseiGS/src/model/device/remote_param.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/device/remote_param.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/device/remote_param.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/device/remote_param.cpp > CMakeFiles/BEE-1000.dir/src/model/device/remote_param.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/device/remote_param.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/device/remote_param.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/device/remote_param.cpp -o CMakeFiles/BEE-1000.dir/src/model/device/remote_param.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/device/csp_diagnostics.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/device/csp_diagnostics.cpp.o: ../src/model/device/csp_diagnostics.cpp
+CMakeFiles/BEE-1000.dir/src/model/device/csp_diagnostics.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_139) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/device/csp_diagnostics.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/device/csp_diagnostics.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/device/csp_diagnostics.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/device/csp_diagnostics.cpp.o -c /home/jsj/GS/YonseiGS/src/model/device/csp_diagnostics.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/device/csp_diagnostics.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/device/csp_diagnostics.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/device/csp_diagnostics.cpp > CMakeFiles/BEE-1000.dir/src/model/device/csp_diagnostics.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/device/csp_diagnostics.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/device/csp_diagnostics.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/device/csp_diagnostics.cpp -o CMakeFiles/BEE-1000.dir/src/model/device/csp_diagnostics.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/app/ui_state.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/app/ui_state.cpp.o: ../src/app/ui_state.cpp
+CMakeFiles/BEE-1000.dir/src/app/ui_state.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_140) "Building CXX object CMakeFiles/BEE-1000.dir/src/app/ui_state.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/app/ui_state.cpp.o -MF CMakeFiles/BEE-1000.dir/src/app/ui_state.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/app/ui_state.cpp.o -c /home/jsj/GS/YonseiGS/src/app/ui_state.cpp
+
+CMakeFiles/BEE-1000.dir/src/app/ui_state.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/app/ui_state.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/app/ui_state.cpp > CMakeFiles/BEE-1000.dir/src/app/ui_state.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/app/ui_state.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/app/ui_state.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/app/ui_state.cpp -o CMakeFiles/BEE-1000.dir/src/app/ui_state.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/service/ftp_state.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/service/ftp_state.cpp.o: ../src/model/service/ftp_state.cpp
+CMakeFiles/BEE-1000.dir/src/model/service/ftp_state.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_141) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/service/ftp_state.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/service/ftp_state.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/service/ftp_state.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/service/ftp_state.cpp.o -c /home/jsj/GS/YonseiGS/src/model/service/ftp_state.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/service/ftp_state.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/service/ftp_state.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/service/ftp_state.cpp > CMakeFiles/BEE-1000.dir/src/model/service/ftp_state.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/service/ftp_state.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/service/ftp_state.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/service/ftp_state.cpp -o CMakeFiles/BEE-1000.dir/src/model/service/ftp_state.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/service/autopilot_state.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/service/autopilot_state.cpp.o: ../src/model/service/autopilot_state.cpp
+CMakeFiles/BEE-1000.dir/src/model/service/autopilot_state.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_142) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/service/autopilot_state.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/service/autopilot_state.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/service/autopilot_state.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/service/autopilot_state.cpp.o -c /home/jsj/GS/YonseiGS/src/model/service/autopilot_state.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/service/autopilot_state.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/service/autopilot_state.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/service/autopilot_state.cpp > CMakeFiles/BEE-1000.dir/src/model/service/autopilot_state.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/service/autopilot_state.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/service/autopilot_state.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/service/autopilot_state.cpp -o CMakeFiles/BEE-1000.dir/src/model/service/autopilot_state.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/device/rotator_state.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/device/rotator_state.cpp.o: ../src/model/device/rotator_state.cpp
+CMakeFiles/BEE-1000.dir/src/model/device/rotator_state.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_143) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/device/rotator_state.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/device/rotator_state.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/device/rotator_state.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/device/rotator_state.cpp.o -c /home/jsj/GS/YonseiGS/src/model/device/rotator_state.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/device/rotator_state.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/device/rotator_state.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/device/rotator_state.cpp > CMakeFiles/BEE-1000.dir/src/model/device/rotator_state.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/device/rotator_state.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/device/rotator_state.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/device/rotator_state.cpp -o CMakeFiles/BEE-1000.dir/src/model/device/rotator_state.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/device/link_state.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/device/link_state.cpp.o: ../src/model/device/link_state.cpp
+CMakeFiles/BEE-1000.dir/src/model/device/link_state.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_144) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/device/link_state.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/device/link_state.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/device/link_state.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/device/link_state.cpp.o -c /home/jsj/GS/YonseiGS/src/model/device/link_state.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/device/link_state.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/device/link_state.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/device/link_state.cpp > CMakeFiles/BEE-1000.dir/src/model/device/link_state.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/device/link_state.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/device/link_state.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/device/link_state.cpp -o CMakeFiles/BEE-1000.dir/src/model/device/link_state.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/orbit/orbit_state.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/orbit/orbit_state.cpp.o: ../src/model/orbit/orbit_state.cpp
+CMakeFiles/BEE-1000.dir/src/model/orbit/orbit_state.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_145) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/orbit/orbit_state.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/orbit/orbit_state.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/orbit/orbit_state.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/orbit/orbit_state.cpp.o -c /home/jsj/GS/YonseiGS/src/model/orbit/orbit_state.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/orbit/orbit_state.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/orbit/orbit_state.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/orbit/orbit_state.cpp > CMakeFiles/BEE-1000.dir/src/model/orbit/orbit_state.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/orbit/orbit_state.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/orbit/orbit_state.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/orbit/orbit_state.cpp -o CMakeFiles/BEE-1000.dir/src/model/orbit/orbit_state.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_adcs.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_adcs.cpp.o: ../src/view/cmdgen/bee1012/forms_adcs.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_adcs.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_146) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_adcs.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_adcs.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_adcs.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_adcs.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_adcs.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_adcs.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_adcs.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_adcs.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_adcs.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_adcs.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_adcs.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_adcs.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_adcs.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_aiobc.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_aiobc.cpp.o: ../src/view/cmdgen/bee1012/forms_aiobc.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_aiobc.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_147) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_aiobc.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_aiobc.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_aiobc.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_aiobc.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_aiobc.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_aiobc.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_aiobc.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_aiobc.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_aiobc.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_aiobc.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_aiobc.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_aiobc.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_aiobc.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_cfe_table.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_cfe_table.cpp.o: ../src/view/cmdgen/bee1012/forms_cfe_table.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_cfe_table.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_148) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_cfe_table.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_cfe_table.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_cfe_table.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_cfe_table.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_cfe_table.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_cfe_table.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_cfe_table.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_cfe_table.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_cfe_table.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_cfe_table.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_cfe_table.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_cfe_table.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_cfe_table.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ci_lab.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ci_lab.cpp.o: ../src/view/cmdgen/bee1012/forms_ci_lab.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ci_lab.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_149) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ci_lab.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ci_lab.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ci_lab.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ci_lab.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_ci_lab.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ci_lab.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ci_lab.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_ci_lab.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ci_lab.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ci_lab.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ci_lab.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_ci_lab.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ci_lab.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ds.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ds.cpp.o: ../src/view/cmdgen/bee1012/forms_ds.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ds.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_150) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ds.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ds.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ds.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ds.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_ds.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ds.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ds.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_ds.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ds.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ds.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ds.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_ds.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ds.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_eps.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_eps.cpp.o: ../src/view/cmdgen/bee1012/forms_eps.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_eps.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_151) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_eps.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_eps.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_eps.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_eps.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_eps.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_eps.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_eps.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_eps.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_eps.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_eps.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_eps.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_eps.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_eps.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_fm.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_fm.cpp.o: ../src/view/cmdgen/bee1012/forms_fm.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_fm.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_152) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_fm.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_fm.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_fm.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_fm.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_fm.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_fm.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_fm.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_fm.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_fm.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_fm.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_fm.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_fm.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_fm.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gpio.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gpio.cpp.o: ../src/view/cmdgen/bee1012/forms_gpio.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gpio.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_153) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gpio.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gpio.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gpio.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gpio.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_gpio.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gpio.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gpio.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_gpio.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gpio.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gpio.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gpio.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_gpio.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gpio.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gps.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gps.cpp.o: ../src/view/cmdgen/bee1012/forms_gps.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gps.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_154) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gps.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gps.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gps.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gps.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_gps.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gps.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gps.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_gps.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gps.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gps.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gps.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_gps.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gps.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_hk.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_hk.cpp.o: ../src/view/cmdgen/bee1012/forms_hk.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_hk.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_155) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_hk.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_hk.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_hk.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_hk.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_hk.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_hk.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_hk.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_hk.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_hk.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_hk.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_hk.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_hk.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_hk.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ltrx.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ltrx.cpp.o: ../src/view/cmdgen/bee1012/forms_ltrx.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ltrx.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_156) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ltrx.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ltrx.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ltrx.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ltrx.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_ltrx.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ltrx.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ltrx.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_ltrx.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ltrx.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ltrx.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ltrx.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_ltrx.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ltrx.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_meow.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_meow.cpp.o: ../src/view/cmdgen/bee1012/forms_meow.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_meow.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_157) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_meow.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_meow.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_meow.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_meow.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_meow.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_meow.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_meow.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_meow.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_meow.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_meow.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_meow.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_meow.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_meow.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_mission.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_mission.cpp.o: ../src/view/cmdgen/bee1012/forms_mission.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_mission.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_158) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_mission.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_mission.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_mission.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_mission.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_mission.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_mission.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_mission.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_mission.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_mission.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_mission.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_mission.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_mission.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_mission.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_pay_slt.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_pay_slt.cpp.o: ../src/view/cmdgen/bee1012/forms_pay_slt.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_pay_slt.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_159) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_pay_slt.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_pay_slt.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_pay_slt.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_pay_slt.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_pay_slt.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_pay_slt.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_pay_slt.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_pay_slt.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_pay_slt.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_pay_slt.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_pay_slt.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_pay_slt.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_pay_slt.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_paybee_kisscam.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_paybee_kisscam.cpp.o: ../src/view/cmdgen/bee1012/forms_paybee_kisscam.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_paybee_kisscam.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_160) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_paybee_kisscam.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_paybee_kisscam.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_paybee_kisscam.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_paybee_kisscam.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_paybee_kisscam.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_paybee_kisscam.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_paybee_kisscam.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_paybee_kisscam.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_paybee_kisscam.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_paybee_kisscam.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_paybee_kisscam.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_paybee_kisscam.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_paybee_kisscam.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_rpt.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_rpt.cpp.o: ../src/view/cmdgen/bee1012/forms_rpt.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_rpt.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_161) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_rpt.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_rpt.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_rpt.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_rpt.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_rpt.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_rpt.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_rpt.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_rpt.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_rpt.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_rpt.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_rpt.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_rpt.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_rpt.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_sch_lab.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_sch_lab.cpp.o: ../src/view/cmdgen/bee1012/forms_sch_lab.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_sch_lab.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_162) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_sch_lab.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_sch_lab.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_sch_lab.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_sch_lab.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_sch_lab.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_sch_lab.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_sch_lab.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_sch_lab.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_sch_lab.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_sch_lab.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_sch_lab.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_sch_lab.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_sch_lab.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_stx.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_stx.cpp.o: ../src/view/cmdgen/bee1012/forms_stx.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_stx.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_163) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_stx.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_stx.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_stx.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_stx.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_stx.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_stx.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_stx.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_stx.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_stx.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_stx.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_stx.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_stx.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_stx.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_to_lab.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_to_lab.cpp.o: ../src/view/cmdgen/bee1012/forms_to_lab.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_to_lab.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_164) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_to_lab.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_to_lab.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_to_lab.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_to_lab.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_to_lab.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_to_lab.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_to_lab.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_to_lab.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_to_lab.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_to_lab.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_to_lab.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_to_lab.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_to_lab.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ttc.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ttc.cpp.o: ../src/view/cmdgen/bee1012/forms_ttc.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ttc.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_165) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ttc.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ttc.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ttc.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ttc.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_ttc.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ttc.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ttc.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_ttc.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ttc.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ttc.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ttc.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_ttc.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ttc.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_utrx.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_utrx.cpp.o: ../src/view/cmdgen/bee1012/forms_utrx.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_utrx.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_166) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_utrx.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_utrx.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_utrx.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_utrx.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_utrx.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_utrx.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_utrx.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_utrx.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_utrx.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_utrx.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_utrx.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/bee1012/forms_utrx.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_utrx.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ci.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ci.cpp.o: ../src/view/cmdgen/sd1sat/forms_ci.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ci.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_167) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ci.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ci.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ci.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ci.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_ci.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ci.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ci.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_ci.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ci.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ci.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ci.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_ci.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ci.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_cr.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_cr.cpp.o: ../src/view/cmdgen/sd1sat/forms_cr.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_cr.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_168) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_cr.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_cr.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_cr.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_cr.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_cr.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_cr.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_cr.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_cr.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_cr.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_cr.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_cr.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_cr.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_cr.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_eps.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_eps.cpp.o: ../src/view/cmdgen/sd1sat/forms_eps.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_eps.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_169) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_eps.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_eps.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_eps.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_eps.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_eps.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_eps.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_eps.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_eps.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_eps.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_eps.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_eps.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_eps.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_eps.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_fm.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_fm.cpp.o: ../src/view/cmdgen/sd1sat/forms_fm.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_fm.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_170) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_fm.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_fm.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_fm.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_fm.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_fm.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_fm.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_fm.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_fm.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_fm.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_fm.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_fm.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_fm.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_fm.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_gps.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_gps.cpp.o: ../src/view/cmdgen/sd1sat/forms_gps.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_gps.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_171) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_gps.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_gps.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_gps.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_gps.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_gps.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_gps.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_gps.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_gps.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_gps.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_gps.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_gps.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_gps.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_gps.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ops.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ops.cpp.o: ../src/view/cmdgen/sd1sat/forms_ops.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ops.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_172) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ops.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ops.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ops.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ops.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_ops.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ops.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ops.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_ops.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ops.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ops.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ops.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_ops.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ops.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_lothan.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_lothan.cpp.o: ../src/view/cmdgen/sd1sat/forms_paysd1_lothan.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_lothan.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_173) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_lothan.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_lothan.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_lothan.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_lothan.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_paysd1_lothan.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_lothan.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_lothan.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_paysd1_lothan.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_lothan.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_lothan.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_lothan.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_paysd1_lothan.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_lothan.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_roma.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_roma.cpp.o: ../src/view/cmdgen/sd1sat/forms_paysd1_roma.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_roma.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_174) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_roma.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_roma.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_roma.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_roma.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_paysd1_roma.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_roma.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_roma.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_paysd1_roma.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_roma.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_roma.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_roma.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_paysd1_roma.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_roma.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_snbp.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_snbp.cpp.o: ../src/view/cmdgen/sd1sat/forms_snbp.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_snbp.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_175) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_snbp.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_snbp.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_snbp.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_snbp.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_snbp.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_snbp.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_snbp.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_snbp.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_snbp.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_snbp.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_snbp.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_snbp.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_snbp.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_to.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_to.cpp.o: ../src/view/cmdgen/sd1sat/forms_to.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_to.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_176) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_to.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_to.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_to.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_to.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_to.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_to.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_to.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_to.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_to.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_to.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_to.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_to.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_to.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_uant.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_uant.cpp.o: ../src/view/cmdgen/sd1sat/forms_uant.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_uant.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_177) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_uant.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_uant.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_uant.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_uant.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_uant.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_uant.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_uant.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_uant.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_uant.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_uant.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_uant.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_uant.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_uant.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_utrx.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_utrx.cpp.o: ../src/view/cmdgen/sd1sat/forms_utrx.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_utrx.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_178) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_utrx.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_utrx.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_utrx.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_utrx.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_utrx.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_utrx.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_utrx.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_utrx.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_utrx.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_utrx.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_utrx.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/sd1sat/forms_utrx.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_utrx.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_acl.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_acl.cpp.o: ../src/view/cmdgen/uelysys/forms_acl.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_acl.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_179) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_acl.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_acl.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_acl.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_acl.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_acl.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_acl.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_acl.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_acl.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_acl.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_acl.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_acl.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_acl.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_acl.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_adcs2.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_adcs2.cpp.o: ../src/view/cmdgen/uelysys/forms_adcs2.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_adcs2.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_180) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_adcs2.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_adcs2.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_adcs2.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_adcs2.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_adcs2.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_adcs2.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_adcs2.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_adcs2.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_adcs2.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_adcs2.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_adcs2.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_adcs2.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_adcs2.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_eo.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_eo.cpp.o: ../src/view/cmdgen/uelysys/forms_eo.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_eo.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_181) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_eo.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_eo.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_eo.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_eo.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_eo.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_eo.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_eo.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_eo.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_eo.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_eo.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_eo.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_eo.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_eo.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_gpio.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_gpio.cpp.o: ../src/view/cmdgen/uelysys/forms_gpio.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_gpio.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_182) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_gpio.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_gpio.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_gpio.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_gpio.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_gpio.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_gpio.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_gpio.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_gpio.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_gpio.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_gpio.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_gpio.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_gpio.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_gpio.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_meow.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_meow.cpp.o: ../src/view/cmdgen/uelysys/forms_meow.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_meow.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_183) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_meow.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_meow.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_meow.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_meow.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_meow.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_meow.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_meow.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_meow.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_meow.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_meow.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_meow.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_meow.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_meow.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_aos.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_aos.cpp.o: ../src/view/cmdgen/uelysys/forms_payuel_aos.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_aos.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_184) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_aos.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_aos.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_aos.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_aos.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_payuel_aos.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_aos.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_aos.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_payuel_aos.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_aos.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_aos.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_aos.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_payuel_aos.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_aos.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_cam.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_cam.cpp.o: ../src/view/cmdgen/uelysys/forms_payuel_cam.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_cam.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_185) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_cam.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_cam.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_cam.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_cam.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_payuel_cam.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_cam.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_cam.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_payuel_cam.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_cam.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_cam.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_cam.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_payuel_cam.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_cam.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgbat.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgbat.cpp.o: ../src/view/cmdgen/uelysys/forms_payuel_lgbat.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgbat.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_186) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgbat.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgbat.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgbat.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgbat.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_payuel_lgbat.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgbat.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgbat.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_payuel_lgbat.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgbat.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgbat.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgbat.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_payuel_lgbat.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgbat.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgpm.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgpm.cpp.o: ../src/view/cmdgen/uelysys/forms_payuel_lgpm.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgpm.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_187) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgpm.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgpm.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgpm.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgpm.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_payuel_lgpm.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgpm.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgpm.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_payuel_lgpm.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgpm.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgpm.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgpm.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_payuel_lgpm.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgpm.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_obc.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_obc.cpp.o: ../src/view/cmdgen/uelysys/forms_payuel_obc.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_obc.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_188) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_obc.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_obc.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_obc.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_obc.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_payuel_obc.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_obc.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_obc.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_payuel_obc.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_obc.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_obc.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_obc.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_payuel_obc.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_obc.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_roma.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_roma.cpp.o: ../src/view/cmdgen/uelysys/forms_payuel_roma.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_roma.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_189) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_roma.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_roma.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_roma.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_roma.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_payuel_roma.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_roma.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_roma.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_payuel_roma.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_roma.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_roma.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_roma.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_payuel_roma.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_roma.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_yonsei.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_yonsei.cpp.o: ../src/view/cmdgen/uelysys/forms_payuel_yonsei.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_yonsei.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_190) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_yonsei.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_yonsei.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_yonsei.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_yonsei.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_payuel_yonsei.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_yonsei.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_yonsei.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_payuel_yonsei.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_yonsei.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_yonsei.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_yonsei.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_payuel_yonsei.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_yonsei.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sch_lab.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sch_lab.cpp.o: ../src/view/cmdgen/uelysys/forms_sch_lab.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sch_lab.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_191) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sch_lab.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sch_lab.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sch_lab.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sch_lab.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_sch_lab.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sch_lab.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sch_lab.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_sch_lab.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sch_lab.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sch_lab.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sch_lab.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_sch_lab.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sch_lab.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sp.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sp.cpp.o: ../src/view/cmdgen/uelysys/forms_sp.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sp.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_192) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sp.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sp.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sp.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sp.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_sp.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sp.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sp.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_sp.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sp.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sp.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sp.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_sp.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sp.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_stx.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_stx.cpp.o: ../src/view/cmdgen/uelysys/forms_stx.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_stx.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_193) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_stx.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_stx.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_stx.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_stx.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_stx.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_stx.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_stx.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_stx.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_stx.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_stx.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_stx.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_stx.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_stx.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_ttc.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_ttc.cpp.o: ../src/view/cmdgen/uelysys/forms_ttc.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_ttc.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_194) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_ttc.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_ttc.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_ttc.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_ttc.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_ttc.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_ttc.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_ttc.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_ttc.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_ttc.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_ttc.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_ttc.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_ttc.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_ttc.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_uant.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_uant.cpp.o: ../src/view/cmdgen/uelysys/forms_uant.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_uant.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_195) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_uant.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_uant.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_uant.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_uant.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_uant.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_uant.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_uant.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_uant.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_uant.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_uant.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_uant.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/uelysys/forms_uant.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_uant.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/missions/bee1012/bee1012_commands.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/missions/bee1012/bee1012_commands.cpp.o: ../src/model/missions/bee1012/bee1012_commands.cpp
+CMakeFiles/BEE-1000.dir/src/model/missions/bee1012/bee1012_commands.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_196) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/missions/bee1012/bee1012_commands.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/missions/bee1012/bee1012_commands.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/missions/bee1012/bee1012_commands.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/missions/bee1012/bee1012_commands.cpp.o -c /home/jsj/GS/YonseiGS/src/model/missions/bee1012/bee1012_commands.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/missions/bee1012/bee1012_commands.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/missions/bee1012/bee1012_commands.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/missions/bee1012/bee1012_commands.cpp > CMakeFiles/BEE-1000.dir/src/model/missions/bee1012/bee1012_commands.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/missions/bee1012/bee1012_commands.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/missions/bee1012/bee1012_commands.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/missions/bee1012/bee1012_commands.cpp -o CMakeFiles/BEE-1000.dir/src/model/missions/bee1012/bee1012_commands.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/missions/uelysys/uelysys_commands.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/missions/uelysys/uelysys_commands.cpp.o: ../src/model/missions/uelysys/uelysys_commands.cpp
+CMakeFiles/BEE-1000.dir/src/model/missions/uelysys/uelysys_commands.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_197) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/missions/uelysys/uelysys_commands.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/missions/uelysys/uelysys_commands.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/missions/uelysys/uelysys_commands.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/missions/uelysys/uelysys_commands.cpp.o -c /home/jsj/GS/YonseiGS/src/model/missions/uelysys/uelysys_commands.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/missions/uelysys/uelysys_commands.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/missions/uelysys/uelysys_commands.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/missions/uelysys/uelysys_commands.cpp > CMakeFiles/BEE-1000.dir/src/model/missions/uelysys/uelysys_commands.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/missions/uelysys/uelysys_commands.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/missions/uelysys/uelysys_commands.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/missions/uelysys/uelysys_commands.cpp -o CMakeFiles/BEE-1000.dir/src/model/missions/uelysys/uelysys_commands.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/model/missions/sd1sat/sd1sat_commands.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/model/missions/sd1sat/sd1sat_commands.cpp.o: ../src/model/missions/sd1sat/sd1sat_commands.cpp
+CMakeFiles/BEE-1000.dir/src/model/missions/sd1sat/sd1sat_commands.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_198) "Building CXX object CMakeFiles/BEE-1000.dir/src/model/missions/sd1sat/sd1sat_commands.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/model/missions/sd1sat/sd1sat_commands.cpp.o -MF CMakeFiles/BEE-1000.dir/src/model/missions/sd1sat/sd1sat_commands.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/model/missions/sd1sat/sd1sat_commands.cpp.o -c /home/jsj/GS/YonseiGS/src/model/missions/sd1sat/sd1sat_commands.cpp
+
+CMakeFiles/BEE-1000.dir/src/model/missions/sd1sat/sd1sat_commands.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/model/missions/sd1sat/sd1sat_commands.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/model/missions/sd1sat/sd1sat_commands.cpp > CMakeFiles/BEE-1000.dir/src/model/missions/sd1sat/sd1sat_commands.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/model/missions/sd1sat/sd1sat_commands.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/model/missions/sd1sat/sd1sat_commands.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/model/missions/sd1sat/sd1sat_commands.cpp -o CMakeFiles/BEE-1000.dir/src/model/missions/sd1sat/sd1sat_commands.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_generic5.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_generic5.cpp.o: ../src/view/cmdgen/raw/forms_generic5.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_generic5.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_199) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_generic5.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_generic5.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_generic5.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_generic5.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/raw/forms_generic5.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_generic5.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_generic5.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/raw/forms_generic5.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_generic5.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_generic5.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_generic5.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/raw/forms_generic5.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_generic5.cpp.s
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen5_common.cpp.o: CMakeFiles/BEE-1000.dir/flags.make
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen5_common.cpp.o: ../src/view/cmdgen/cmdgen5_common.cpp
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen5_common.cpp.o: CMakeFiles/BEE-1000.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_200) "Building CXX object CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen5_common.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen5_common.cpp.o -MF CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen5_common.cpp.o.d -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen5_common.cpp.o -c /home/jsj/GS/YonseiGS/src/view/cmdgen/cmdgen5_common.cpp
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen5_common.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen5_common.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jsj/GS/YonseiGS/src/view/cmdgen/cmdgen5_common.cpp > CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen5_common.cpp.i
+
+CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen5_common.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen5_common.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jsj/GS/YonseiGS/src/view/cmdgen/cmdgen5_common.cpp -o CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen5_common.cpp.s
 
 # Object files for target BEE-1000
 BEE__1000_OBJECTS = \
-"CMakeFiles/BEE-1000.dir/src/miman_config.cpp.o" \
-"CMakeFiles/BEE-1000.dir/src/miman_coms.cpp.o" \
-"CMakeFiles/BEE-1000.dir/src/miman_csp.cpp.o" \
-"CMakeFiles/BEE-1000.dir/src/miman_ftprdp.cpp.o" \
-"CMakeFiles/BEE-1000.dir/src/miman_imgui.cpp.o" \
-"CMakeFiles/BEE-1000.dir/src/miman_orbital.cpp.o" \
-"CMakeFiles/BEE-1000.dir/src/miman_radial.cpp.o" \
-"CMakeFiles/BEE-1000.dir/src/miman_model.cpp.o" \
-"CMakeFiles/BEE-1000.dir/src/miman_s_control.cpp.o" \
-"CMakeFiles/BEE-1000.dir/src/miman_autopilot.cpp.o" \
-"CMakeFiles/BEE-1000.dir/src/main.cpp.o" \
-"CMakeFiles/BEE-1000.dir/src/miman_theme.cpp.o" \
-"CMakeFiles/BEE-1000.dir/src/miman_satcontext.cpp.o"
+"CMakeFiles/BEE-1000.dir/src/common/YonseiGS_config.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_coms.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_csp.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_ftprdp.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/YonseiGS_imgui.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/orbit/YonseiGS_orbital.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_radial.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/YonseiGS_model.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_s_control.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_autopilot.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/app/main.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/app/YonseiGS_theme.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/app/main_menu.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/app/workspace.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/app/YonseiGS_satcontext.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/service/svc_thread.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/service/svc_tx.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/service/svc_tracking.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/service/svc_radio.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/service/svc_ftp.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/service/svc_station.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/service/pass_script.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/telecommand/command_catalog.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/telecommand/raw_commands.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/missions/sat_mode.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/service/tc_log.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/missions/bee1000/bee1000_commands.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_commands.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/frequency_view.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/rotator_view.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/track_view.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/beacon_view.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/control_view.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/ftp_view.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/ui_kit.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/file_dialog.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/popups/setup_popup.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/popups/param_table0_popup.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/popups/param_table1_popup.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/popups/param_table5_popup.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/popups/load_popup.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/popups/tle_popup.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/popups/fds_popup.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/popups/satinfo_popup.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/popups/s_band_popup.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen_view.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/noarg_form.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_raw.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_eps.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_adcs.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sc.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_to_lab.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_uant.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sp.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_payuzuc.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_fm.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_ftp.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_unknown.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_utrx.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_to_lab.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_eps.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_sp.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_uel_pi.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_es.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/control/ping_node_popup.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/control/switch_satellite_popup.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/control/custom_rparam_popup.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tabs.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tab.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/beacon/mission_beacon_tab.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/beacon/report_tab.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/beacon/event_tab.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/beacon/response_tab.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/beacon/ax100_rparam_tab.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/viewmodel/frequency_vm.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/viewmodel/rotator_vm.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/viewmodel/track_vm.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/viewmodel/beacon_vm.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/viewmodel/ax100_vm.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/viewmodel/shell_vm.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/viewmodel/control_vm.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/viewmodel/ftp_vm.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/viewmodel/cmdgen_vm.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/device/gs100_radio.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/device/switch_box.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/device/gs_link.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/device/rotator.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/orbit/track_target.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/device/ax100_radio.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_store.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/telecommand/direct_shell.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/telecommand/obc_ping.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/telecommand/command_queue.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/telecommand/ftp_client.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/telecommand/downlink_request.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/telecommand/ccsds_cmd.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/telecommand/telecommand_sender.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_procedures.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/telecommand/scheduled_command.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/viewmodel/setup_vm.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/viewmodel/gs100_param_vm.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/viewmodel/tle_vm.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/viewmodel/fds_vm.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/viewmodel/satinfo_vm.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/viewmodel/s_band_vm.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/service/console_log.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/console_view.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/autopilot_view.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/viewmodel/autopilot_vm.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/telemetry/report_parser.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_logger.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_files.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_beacon.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_decoder.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_assembler.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_logger.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/telecommand/cmd_generator_gs.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/telecommand/packet_codec.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uant.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_app.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uelysys.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_bee1012.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_sd1sat.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps_p80.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs_get.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_roma_lgpm.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_acl.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_bee1012.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_uelysys.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_sd1sat.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/orbit/satellite_object.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/orbit/tle_loader.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/orbit/doppler.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/device/rotator_io.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/device/gs100_param_tables.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/device/remote_param.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/device/csp_diagnostics.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/app/ui_state.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/service/ftp_state.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/service/autopilot_state.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/device/rotator_state.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/device/link_state.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/orbit/orbit_state.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_adcs.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_aiobc.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_cfe_table.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ci_lab.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ds.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_eps.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_fm.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gpio.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gps.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_hk.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ltrx.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_meow.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_mission.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_pay_slt.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_paybee_kisscam.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_rpt.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_sch_lab.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_stx.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_to_lab.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ttc.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_utrx.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ci.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_cr.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_eps.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_fm.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_gps.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ops.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_lothan.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_roma.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_snbp.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_to.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_uant.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_utrx.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_acl.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_adcs2.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_eo.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_gpio.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_meow.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_aos.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_cam.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgbat.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgpm.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_obc.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_roma.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_yonsei.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sch_lab.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sp.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_stx.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_ttc.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_uant.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/missions/bee1012/bee1012_commands.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/missions/uelysys/uelysys_commands.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/model/missions/sd1sat/sd1sat_commands.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_generic5.cpp.o" \
+"CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen5_common.cpp.o"
 
 # External object files for target BEE-1000
 BEE__1000_EXTERNAL_OBJECTS =
 
-BEE-1000: CMakeFiles/BEE-1000.dir/src/miman_config.cpp.o
-BEE-1000: CMakeFiles/BEE-1000.dir/src/miman_coms.cpp.o
-BEE-1000: CMakeFiles/BEE-1000.dir/src/miman_csp.cpp.o
-BEE-1000: CMakeFiles/BEE-1000.dir/src/miman_ftprdp.cpp.o
-BEE-1000: CMakeFiles/BEE-1000.dir/src/miman_imgui.cpp.o
-BEE-1000: CMakeFiles/BEE-1000.dir/src/miman_orbital.cpp.o
-BEE-1000: CMakeFiles/BEE-1000.dir/src/miman_radial.cpp.o
-BEE-1000: CMakeFiles/BEE-1000.dir/src/miman_model.cpp.o
-BEE-1000: CMakeFiles/BEE-1000.dir/src/miman_s_control.cpp.o
-BEE-1000: CMakeFiles/BEE-1000.dir/src/miman_autopilot.cpp.o
-BEE-1000: CMakeFiles/BEE-1000.dir/src/main.cpp.o
-BEE-1000: CMakeFiles/BEE-1000.dir/src/miman_theme.cpp.o
-BEE-1000: CMakeFiles/BEE-1000.dir/src/miman_satcontext.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/common/YonseiGS_config.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_coms.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_csp.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_ftprdp.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/YonseiGS_imgui.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/orbit/YonseiGS_orbital.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_radial.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/YonseiGS_model.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/device/YonseiGS_s_control.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/service/YonseiGS_autopilot.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/app/main.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/app/YonseiGS_theme.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/app/main_menu.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/app/workspace.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/app/YonseiGS_satcontext.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/service/svc_thread.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/service/svc_tx.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/service/svc_tracking.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/service/svc_radio.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/service/svc_ftp.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/service/svc_station.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/service/pass_script.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/telecommand/command_catalog.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/telecommand/raw_commands.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/missions/sat_mode.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/service/tc_log.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/missions/bee1000/bee1000_commands.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_commands.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/frequency_view.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/rotator_view.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/track_view.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/beacon_view.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/control_view.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/ftp_view.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/ui_kit.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/file_dialog.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/popups/setup_popup.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/popups/param_table0_popup.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/popups/param_table1_popup.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/popups/param_table5_popup.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/popups/load_popup.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/popups/tle_popup.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/popups/fds_popup.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/popups/satinfo_popup.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/popups/s_band_popup.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen_view.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/noarg_form.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_raw.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_eps.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_adcs.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sc.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_to_lab.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_uant.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_sp.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_payuzuc.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_fm.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_ftp.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_unknown.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_utrx.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_to_lab.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_eps.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_sp.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/cosmic/forms_uel_pi.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1000/forms_es.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/control/ping_node_popup.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/control/switch_satellite_popup.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/control/custom_rparam_popup.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tabs.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_tab.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/beacon/mission_beacon_tab.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/beacon/report_tab.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/beacon/event_tab.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/beacon/response_tab.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/beacon/ax100_rparam_tab.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/viewmodel/frequency_vm.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/viewmodel/rotator_vm.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/viewmodel/track_vm.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/viewmodel/beacon_vm.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/viewmodel/ax100_vm.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/viewmodel/shell_vm.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/viewmodel/control_vm.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/viewmodel/ftp_vm.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/viewmodel/cmdgen_vm.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/device/gs100_radio.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/device/switch_box.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/device/gs_link.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/device/rotator.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/orbit/track_target.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/device/ax100_radio.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_store.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/telecommand/direct_shell.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/telecommand/obc_ping.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/telecommand/command_queue.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/telecommand/ftp_client.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/telecommand/downlink_request.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/telecommand/ccsds_cmd.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/telecommand/telecommand_sender.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/missions/cosmic/cosmic_procedures.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/telecommand/scheduled_command.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/viewmodel/setup_vm.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/viewmodel/gs100_param_vm.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/viewmodel/tle_vm.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/viewmodel/fds_vm.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/viewmodel/satinfo_vm.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/viewmodel/s_band_vm.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/service/console_log.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/console_view.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/autopilot_view.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/viewmodel/autopilot_vm.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/telemetry/report_parser.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_logger.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/telemetry/telemetry_files.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_beacon.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_decoder.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_assembler.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/telemetry/n5_report_logger.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/telecommand/cmd_generator_gs.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/telecommand/packet_codec.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uant.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_app.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_uelysys.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_bee1012.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_sd1sat.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_eps_p80.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_adcs_get.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_roma_lgpm.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/beacon/report/report_acl.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_bee1012.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_uelysys.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/beacon/beacon_sd1sat.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/orbit/satellite_object.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/orbit/tle_loader.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/orbit/doppler.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/device/rotator_io.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/device/gs100_param_tables.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/device/remote_param.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/device/csp_diagnostics.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/app/ui_state.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/service/ftp_state.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/service/autopilot_state.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/device/rotator_state.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/device/link_state.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/orbit/orbit_state.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_adcs.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_aiobc.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_cfe_table.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ci_lab.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ds.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_eps.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_fm.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gpio.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_gps.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_hk.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ltrx.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_meow.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_mission.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_pay_slt.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_paybee_kisscam.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_rpt.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_sch_lab.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_stx.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_to_lab.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_ttc.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/bee1012/forms_utrx.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ci.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_cr.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_eps.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_fm.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_gps.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_ops.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_lothan.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_paysd1_roma.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_snbp.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_to.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_uant.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/sd1sat/forms_utrx.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_acl.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_adcs2.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_eo.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_gpio.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_meow.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_aos.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_cam.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgbat.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_lgpm.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_obc.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_roma.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_payuel_yonsei.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sch_lab.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_sp.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_stx.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_ttc.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/uelysys/forms_uant.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/missions/bee1012/bee1012_commands.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/missions/uelysys/uelysys_commands.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/model/missions/sd1sat/sd1sat_commands.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/raw/forms_generic5.cpp.o
+BEE-1000: CMakeFiles/BEE-1000.dir/src/view/cmdgen/cmdgen5_common.cpp.o
 BEE-1000: CMakeFiles/BEE-1000.dir/build.make
+BEE-1000: /usr/lib/x86_64-linux-gnu/libcurl.so
+BEE-1000: /usr/lib/x86_64-linux-gnu/libGLEW.so
+BEE-1000: /usr/lib/x86_64-linux-gnu/libglut.so
+BEE-1000: libsgp4_src.a
+BEE-1000: ../lib/imgui/libimgui.a
+BEE-1000: ../lib/gscsp/build/libmimancsp.a
+BEE-1000: lib/libftp_client_ryu/libftp_client_ryu.a
 BEE-1000: /usr/lib/x86_64-linux-gnu/libcurl.so
 BEE-1000: /usr/lib/x86_64-linux-gnu/libglfw.so.3.3
 BEE-1000: /usr/lib/x86_64-linux-gnu/libGLEW.so
 BEE-1000: /usr/lib/x86_64-linux-gnu/libglut.so
-BEE-1000: ../lib/libsgp4/libsgp4.a
-BEE-1000: ../lib/imgui/libimgui.a
-BEE-1000: ../lib/gscsp/build/libilovemozart.a
+BEE-1000: ../lib/libftp_client_ryu/../gscsp/build/libmimancsp.a
 BEE-1000: CMakeFiles/BEE-1000.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/hyyang/GS_refactoring/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Linking CXX executable BEE-1000"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/jsj/GS/YonseiGS/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_201) "Linking CXX executable BEE-1000"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/BEE-1000.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -307,6 +3304,6 @@ CMakeFiles/BEE-1000.dir/clean:
 .PHONY : CMakeFiles/BEE-1000.dir/clean
 
 CMakeFiles/BEE-1000.dir/depend:
-	cd /home/hyyang/GS_refactoring/YonseiGS/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/hyyang/GS_refactoring/YonseiGS /home/hyyang/GS_refactoring/YonseiGS /home/hyyang/GS_refactoring/YonseiGS/build /home/hyyang/GS_refactoring/YonseiGS/build /home/hyyang/GS_refactoring/YonseiGS/build/CMakeFiles/BEE-1000.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/jsj/GS/YonseiGS/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/jsj/GS/YonseiGS /home/jsj/GS/YonseiGS /home/jsj/GS/YonseiGS/build /home/jsj/GS/YonseiGS/build /home/jsj/GS/YonseiGS/build/CMakeFiles/BEE-1000.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/BEE-1000.dir/depend
 
