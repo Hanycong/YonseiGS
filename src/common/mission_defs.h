@@ -740,6 +740,7 @@ typedef GPIO_NoArgCmd_t GPIO_SpInRead5sCmd_t;
 /*******************************************/
 
 #define UELYSYS_TTC_CMD_ID              0x1880
+#define UELYSYS_TTC_BEACON_BURST        0x1884
 #define UTRX_CMD_ID                     0x1850
 #define UTRX_RESET_COUNTERS_CC          1
 #define UTRX_RESET_APP_CMD_COUNTERS_CC  2
@@ -1637,6 +1638,162 @@ typedef struct __attribute__((packed)) PAYUEL_OBC_MotorMode_Report_Payload
     uint16 CurrentMilliamp[6];
 } PAYUEL_OBC_MotorMode_Report_Payload_t;
 
+typedef struct __attribute__((packed)) PAYUEL_OBC_ObcBcn_Payload
+{
+    uint8_t  InitError;       /**< 초기화 에러 코드, 0=정상 */
+    uint16_t BootCount_a;       /**< 부팅 횟수, 0~65535 */
+    uint32_t BootTime_a;        /**< 부팅 시간 (초), 0~4294967295 */
+    uint16_t BootCount_b;
+    uint32_t BootTime_b;
+    uint16_t ShutterCount_a;    /**< 카메라 촬영 횟수, 0~65535 */
+    uint16_t ShutterCount_b;
+    int8_t   AlphaTemp;       /**< Alpha 온도, -128~127 */
+    int8_t   BetaTemp;        /**< Beta 온도, -128~127 */
+    int8_t   ImuTemp;         /**< IMU 온도, -128~127 */
+    int8_t   TC1;             /**< 열전대 1 온도, -128~127 */
+    uint8_t  SdMountState;    /**< SD 마운트 상태 (0: unmounted, 1: mounted) */
+} PAYUEL_OBC_ObcBcn_Report_Payload_t;
+
+#define ACL_MISSION_TLM_MAX_LEN  277
+#define ACL_MISSION_TLM_EST_LITE 255
+#define ACL_MISSION_MAX_ROUTINE_TLM_IDS 3
+#define ACL_MISSION_NUM_ROUTED   2
+#define ACL_MISSION_MAX_SESSIONS 8
+
+#define ACL_CMD_ID 0x1868
+
+#define ACL_NOOP_CC                   0
+#define ACL_RESET_COUNTERS_CC         1
+#define ACL_GET_STATUS_CC             2
+#define ACL_START_SESSION_CC          3
+#define ACL_DELETE_SESSION_CC         4
+#define ACL_DELETE_ALL_SESSIONS_CC    5
+#define ACL_SET_ROUTINE_HK_ENTRIES_CC 6
+#define ACL_SWITCH_INTERFACE_CC       7
+#define ACL_READ_TLM_CC               8
+#define ACL_SET_DS_ROUTED_TLM_ID_CC   9
+
+typedef struct __attribute__((packed)) {
+    uint8  SessionId;     /**< 0 = allocate */
+    uint8  TlmId;
+    uint8  Output;        /**< ACL_MISSION_OUTPUT_* */
+    uint8  Spare;
+    uint16 IntervalTicks;
+    uint16 Count;         /**< Requests before the session ends, 0 = no limit */
+    uint32 DurationTicks; /**< Ticks before the session ends, 0 = no limit */
+} ACL_StartSession_Payload_t;
+
+typedef struct __attribute__((packed)) {
+    uint8 SessionId;
+} ACL_DeleteSession_Payload_t;
+
+/** The first 0 ends the list; it may not be the first entry. */
+typedef struct __attribute__((packed)) {
+    uint8 TlmIds[ACL_MISSION_MAX_ROUTINE_TLM_IDS];
+} ACL_SetRoutineHkEntries_Payload_t;
+
+typedef struct __attribute__((packed)) {
+    uint8 Interface; /**< ACL_MISSION_IF_* */
+} ACL_SwitchInterface_Payload_t;
+
+typedef struct __attribute__((packed)) {
+    uint8 TlmId;
+} ACL_ReadTlm_Payload_t;
+
+typedef struct __attribute__((packed)) {
+    uint8 Index; /**< 0 to ACL_MISSION_NUM_ROUTED - 1 */
+    uint8 TlmId; /**< 0 = unassigned */
+} ACL_SetDsRoutedTlmId_Payload_t;
+
+typedef struct __attribute__((packed)) {
+    uint8  SessionId;     /**< 0 = free slot */
+    uint8  TlmId;
+    uint8  Output;
+    uint8  Spare;
+    uint16 IntervalTicks;
+    uint16 Count;
+    uint32 DurationTicks;
+    uint32 Requests;
+    uint32 Fails;
+    int32  LastStatus;
+    uint32 TicksLeft;     /**< Unused when DurationTicks is 0 */
+} ACL_SessionStatus_t;
+
+typedef struct __attribute__((packed)) {
+    uint8               CmdCounter;
+    uint8               ErrCounter;
+    uint8               Interface;
+    uint8               RoutineTlmIds[ACL_MISSION_MAX_ROUTINE_TLM_IDS];
+    uint8               RoutedTlmIds[ACL_MISSION_NUM_ROUTED];
+    uint32              RoutineCycles;
+    uint32              RoutineFails;
+    ACL_SessionStatus_t Session[ACL_MISSION_MAX_SESSIONS];
+} ACL_StatusTlm_Payload_t;
+
+typedef struct __attribute__((packed)) {
+    uint8  SessionId; /**< 0 = routine or READ_TLM */
+    uint8  TlmId;
+    uint16 Length;    /**< TLM bytes that follow */
+    uint32 Seq;       /**< Request number in the session, routine cycle, or 0 */
+} ACL_SampleHead_t;
+
+/** Sent with only Head.Length bytes of Data. */
+typedef struct __attribute__((packed)) {
+    ACL_SampleHead_t Head;
+    uint8            Data[ACL_MISSION_TLM_MAX_LEN];
+} ACL_SampleTlm_Payload_t;
+
+
+typedef struct __attribute__((packed)) {
+    uint32 TimeSeconds;     /**< Unix time [s] */
+    uint32 TimeNanoseconds; /**< [ns] */
+    int16  Rpy[3];          /**< Roll, pitch, yaw [0.01 deg] */
+    int16  Quaternion[4];   /**< ORC quaternion Q0-Q3 [0.0001] */
+    int16  OrcRate[3];      /**< Body rate in ORC, X-Z [0.01 deg/s] */
+} ACL_EstLite_t;
+
+/*
+ * Session file format
+ */
+
+/** Written once when the file is opened. */
+typedef struct __attribute__((packed)) {
+    uint32 Magic;         /**< ACL_MISSION_FILE_MAGIC */
+    uint32 Seconds;       /**< Creation time */
+    uint32 Subseconds;
+    uint8  SessionId;
+    uint8  TlmId;
+    uint8  Output;
+    uint8  Spare;
+    uint16 IntervalTicks;
+    uint16 Count;
+    uint32 DurationTicks;
+} ACL_FileHead_t;
+
+/** One per sample; Sample.Length bytes of TLM follow. */
+typedef struct __attribute__((packed)) {
+    uint32           Seconds;
+    uint32           Subseconds;
+    ACL_SampleHead_t Sample;
+} ACL_RecordHead_t;
+
+/* RPT_Report_t is defined later in this header; unused here, so disabled like ADCS_ReportTlm_t. */
+// typedef struct {
+//     RPT_Report_t              Payload;
+// } ACL_ReportTlm_t;
+
+/** Returned through the report of ACL_GET_STATUS_CC; only the payload is sent. */
+typedef struct {
+    ACL_StatusTlm_Payload_t   Payload;
+} ACL_StatusTlm_t;
+
+/** Sent on ACL_LUMP_TLM_MID or ACL_ROUTED0..1_TLM_MID. */
+typedef struct {
+    ACL_SampleTlm_Payload_t   Payload;
+} ACL_SampleTlm_t;
+
+
+
 #define UELYSYS_PAYUEL_CAM_NOOP_CC              0
 #define UELYSYS_PAYUEL_CAM_RESET_COUNTERS_CC    1
 #define UELYSYS_PAYUEL_CAM_SHOT_CC              2
@@ -1648,6 +1805,82 @@ typedef struct __attribute__((packed)) PAYUEL_OBC_MotorMode_Report_Payload
 #define UELYSYS_PAYUEL_CAM_DOWNLOAD_IMAGE_CC    8
 #define UELYSYS_PAYUEL_CAM_DOWNLOAD_RANGE_CC    9
 #define UELYSYS_PAYUEL_CAM_REPORT_BCN_CC        10
+
+#define PAYUEL_CAM_REPORT_PATH_LEN 96
+
+typedef struct __attribute__((packed)) PAYUEL_CAM_Bcn_Payload
+{
+    uint8_t  PI_Boot_State;
+    uint16_t PI_Boot_Count;
+    uint8_t  CAM_Detect_State;
+    uint16_t CAM_Shutter_Count;
+    int16_t  CPU_Temp_x100;
+    uint32_t Free_Disk_MB;
+} PAYUEL_CAM_Bcn_Report_Payload_t;
+
+typedef struct __attribute__((packed)) PAYUEL_CAM_Shot_Report_Payload
+{
+    uint8 ImageSlot;
+    uint8 CameraNumber;
+    uint8 Status;
+} PAYUEL_CAM_Shot_Report_Payload_t;
+
+typedef struct __attribute__((packed)) PAYUEL_CAM_ProcessBinning_Report_Payload
+{
+    uint8 ImageSlot;
+    uint8 ImageNumber;
+    uint8 Status;
+} PAYUEL_CAM_ProcessBinning_Report_Payload_t;
+
+typedef struct __attribute__((packed)) PAYUEL_CAM_ImageMeta_Report_Payload
+{
+    uint8 ImageSlot;
+    uint8 ImageNumber;
+    uint8 ResponseValid;
+    uint8 ErrorDetail[4];
+    uint8 TotalChunksBE[2];
+    uint8 LastChunkSize;
+    uint8 FileCRC32BE[4];
+} PAYUEL_CAM_ImageMeta_Report_Payload_t;
+
+typedef struct __attribute__((packed)) PAYUEL_CAM_ImageChunk_Report_Header
+{
+    uint8 ImageSlot;
+    uint8 ImageNumber;
+    uint8 ChunkNumberBE[2];
+    uint8 FileCommitted;
+    uint8 ErrorDetail[4];
+    uint8 SavedSizeBE[2];
+    char  SavedPath[PAYUEL_CAM_REPORT_PATH_LEN];
+} PAYUEL_CAM_ImageChunk_Report_Header_t;
+
+typedef struct __attribute__((packed)) PAYUEL_CAM_DownloadImage_Report_Payload
+{
+    uint8  ImageSlot;
+    uint8  ImageNumber;
+    uint8  FileCommitted;
+    uint8  Reserved0;
+    uint16 TotalChunks;
+    uint8  LastChunkSize;
+    uint8  Reserved1;
+    uint32 SavedSize;
+    uint32 ExpectedCRC32;
+    uint32 ActualCRC32;
+    char   SavedPath[PAYUEL_CAM_REPORT_PATH_LEN];
+} PAYUEL_CAM_DownloadImage_Report_Payload_t;
+
+typedef struct __attribute__((packed)) PAYUEL_CAM_DownloadRange_Report_Payload
+{
+    uint8  ImageSlot;
+    uint8  ImageNumber;
+    uint8  FileCommitted;
+    uint8  Reserved;
+    uint16 StartChunk;
+    uint16 EndChunk;
+    uint32 ExpectedSize;
+    uint32 SavedSize;
+    char   SavedPath[PAYUEL_CAM_REPORT_PATH_LEN];
+} PAYUEL_CAM_DownloadRange_Report_Payload_t;
 
 #define UELYSYS_LGBAT_NOOP_CC                   0
 #define UELYSYS_LGBAT_RESET_COUNTERS_CC         1
@@ -1754,6 +1987,26 @@ typedef struct __attribute__((packed)) PAYUEL_OBC_MotorMode_Report_Payload
 #define UELYSYS_PAYUEL_YONSEI_NOOP_CC            0
 #define UELYSYS_PAYUEL_YONSEI_RESET_COUNTERS_CC  1
 #define UELYSYS_PAYUEL_YONSEI_FORWARD_SB_CC      7
+
+#define ADCS2_CMD_ID                            0x1868
+#define ADCS2_NOOP_CC                           0
+#define ADCS2_GET_ATTITUDE_CC                   10
+#define ADCS2_GET_ATTITUDE_HIRES_CC             11
+#define ADCS2_GET_CONTROLLER_CC                 15
+#define ADCS2_GET_RAW_CALIBRATED_MAG_SENSOR_CC  20
+#define ADCS2_GET_RAW_CALIBRATED_HSS_SENSOR_CC  28
+#define ADCS2_LOG_CC                            40
+#define ADCS2_FILENAME_LEN                      64u
+
+typedef struct __attribute__((packed)) {
+    uint32_t FrameMask;
+    uint32_t PeriodSeconds;
+    uint32_t DurationSeconds;
+    uint8_t FileName[ADCS2_FILENAME_LEN];
+} ADCS2_LogCmd_Payload_t;
+
+
+
 
 /*****************************************************************************************/
 /*              SD1-SAT (FSW_SD1SAT/apps, excluding gps and temp)          */
@@ -3164,6 +3417,41 @@ typedef struct UELYSYS_PACK {
     uint8_t TimeTagType;
     uint8_t ExecutionType;
 } UELYSYS_TTC_PlumbEntryFinalizeCmd_t;
+
+//TTC for BEE1012
+#define BEE1012_TTC_PLATFORM_MAX_COMMAND_SIZE 157
+#define BEE1012_TTC_PLATFORM_MAX_CHUNK_SIZE 162
+
+typedef struct UELYSYS_PACK {
+    uint8_t CmdHeader[CFE_SB_CMD_HDR_SIZE];
+    uint32_t ExecutionTimeAbsolute;
+    uint16_t StalenessThreshold;
+    uint16_t EntryId;
+    uint16_t GroupId;
+    uint8_t ExecutionType;
+    uint16_t CommandSize;
+    uint8_t Command[BEE1012_TTC_PLATFORM_MAX_COMMAND_SIZE];
+} BEE1012_TTC_InsertAbsCmdEntryCmd_t;
+
+typedef struct UELYSYS_PACK {
+    uint8_t CmdHeader[CFE_SB_CMD_HDR_SIZE];
+    uint16_t ExecutionTimeRelative;
+    uint16_t StalenessThreshold;
+    uint16_t EntryId;
+    uint16_t GroupId;
+    uint8_t ExecutionType;
+    uint16_t CommandSize;
+    uint8_t Command[BEE1012_TTC_PLATFORM_MAX_COMMAND_SIZE];
+} BEE1012_TTC_InsertRelCmdEntryCmd_t;
+
+typedef struct UELYSYS_PACK {
+    uint8_t CmdHeader[CFE_SB_CMD_HDR_SIZE];
+    uint16_t EntryId;
+    uint16_t GroupId;
+    uint16_t Offset;
+    uint16_t ChunkSize;
+    uint8_t Data[UELYSYS_TTC_PLATFORM_MAX_CHUNK_SIZE];
+} BEE1012_TTC_PlumbEntryWriteCmd_t;
 
 typedef struct UELYSYS_PACK {
     uint8_t CmdHeader[CFE_SB_CMD_HDR_SIZE];

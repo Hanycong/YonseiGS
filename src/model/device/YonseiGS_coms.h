@@ -895,6 +895,17 @@ typedef enum
     REPORT_KIND_SD1SAT_TTC,
     REPORT_KIND_SD1SAT_UTRX,
 
+    REPORT_KIND_ACL_NOOP,
+    REPORT_KIND_ACL_RESETCOUNTERS,
+    REPORT_KIND_ACL_GETSTATUS,
+    REPORT_KIND_ACL_STARTSESSION,
+    REPORT_KIND_ACL_DELETESESSION,
+    REPORT_KIND_ACL_DELETEALLSESSION,
+    REPORT_KIND_ACL_SETROUTINEHKENTRIES,
+    REPORT_KIND_ACL_SWITCHINTERFACE,
+    REPORT_KIND_ACL_READTLM,
+    REPORT_KIND_ACL_SETDSROUTEDTLMID,
+
     REPORT_KIND_SC_GENERIC,
 
     // BEE-1000 (5차 GS 에서 빠짐)
@@ -1296,6 +1307,8 @@ typedef struct {
     uint32_t drop;
 } UELYSYS_MEOW_CspIfStats_Report_t;
 
+typedef uint16_t module_id_t;
+
 typedef struct {
     uint16_t CmdCounter;
     uint16_t ErrCounter;
@@ -1324,7 +1337,7 @@ typedef struct {
     uint32_t length;
  } stx_dir_entry_t;
 
-typedef struct __attribute__((packed)){
+typedef struct {
     esup_ret_t ret;
     stx_dir_entry_t entries[32];
 } STX_DIR_Report_t, STX_DIRNext_Report_t;
@@ -2467,7 +2480,7 @@ typedef struct
 
         PAYUEL_LGPM_Noop_tlm_payload_t                     lgpm_noop;
         PAYUEL_LGPM_ResetCounters_tlm_payload_t            lgpm_resetcounters;
-        PAYUEL_LGPM_MCU_ALIVE_CHECK_Tlm_Payload            lgpm_mcualivecheck;
+        PAYUEL_LGPM_McuAliveCheck_tlm_payload_t            lgpm_mcualivecheck;
         PAYUEL_LGPM_3V3PwrOn_tlm_payload_t                 lgpm_3v3pwron;
         PAYUEL_LGPM_3V3PwrOff_tlm_payload_t                lgpm_3v3pwroff;
         PAYUEL_LGPM_MainBoostSwOn_tlm_payload_t            lgpm_mainboostswon;
