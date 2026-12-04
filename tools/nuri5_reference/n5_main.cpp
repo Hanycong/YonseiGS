@@ -1,4 +1,4 @@
-// 누리호 5차 GS (GS_nuri5) 명령 생성기 기준값 하네스
+// 누리호 5차 GS (GS_nuri5) 명령 생성기 기준값 하네스 (콤보 이름 목록은 GS_nuri5 8a5a802 "1204" 기준)
 // - 위성 모드(BEE1012/UELYSYS/SD1SAT)별 서브시스템 콤보 항목과 명령 콤보 목록을 덤프
 // - 모든 명령 번호에 대해 "Generate CMD..." 버튼을 눌러 업링크로 들어가는 packetsign 바이트를 덤프
 #define STB_IMAGE_IMPLEMENTATION
@@ -27,7 +27,8 @@ static bool g_press = false;
 namespace ImGui {
 bool Button(const char* label, const ImVec2&)
 {
-    return g_press && strncmp(label, "Generate CMD", 12) == 0;
+    // GS_nuri5 1204 의 ADCS2 / ACL 폼은 "Generate Cmd" (소문자) 버튼을 쓴다
+    return g_press && strncasecmp(label, "Generate CMD", 12) == 0;
 }
 }
 
@@ -84,19 +85,19 @@ int main(int argc, char ** argv)
     };
     static const char* uelysys_index_names[] = {
         "All",
-        "MEOW", "adcs", "ci_lab", "ds", "eo", "eps", "fm",
+        "MEOW", "adcs", "adcs2", "ci_lab", "ds", "eo", "eps", "fm",
         "gpio", "gps", "hk", "payuel_aos",
         "payuel_cam", "payuel_lgbat", "payuel_lgpm", "payuel_obc",
         "payuel_roma", "payuel_yonsei", "rpt", "sch_lab", "sp", "stx",
         "to_lab", "ttc", "uant", "utrx",
         "cfe_es", "cfe_evs", "cfe_sb", "cfe_tbl", "cfe_time", "cfe_srl",
-        "PAYYONSEI_OBC", "SDR_CONTROLLER",
+        "PAYYONSEI_OBC", "SDR_CONTROLLER", "ACL",
         "Generic / Manual"
     };
     static const char* sd1sat_index_names[] = {
         "All",
         "ci", "cr", "ds", "eps", "hk", "ops", "paysd1_roma", "paysd1_lothan", "sch_lab",
-        "to", "uant", "utrx", "SNBP", "MEOW", "TTC", "FM", "GPS",
+        "to", "uant", "utrx", "SNBP", "MEOW", "TTC", "FM", "GPS", "CFE_TIME",
         "Generic / Manual"
     };
     for (int sat = 1; sat < 4; sat++)
