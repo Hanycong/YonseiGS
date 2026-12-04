@@ -872,6 +872,7 @@ void * task_uplink_onorbit(void * sign_)
     {
         memcpy(&tc_node, sign->Data, sizeof(tc_node));
         memmove(sign->Data, sign->Data + 2, (size_t)Plen);
+        console.AddLog("Packet send to node %u", tc_node);
     }
 
     // 위성으로 나가는 명령은 하나씩 위성 폴더에 기록한다 (../data/<위성>/tc_log/packet)

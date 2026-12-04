@@ -451,6 +451,21 @@ void AssembleN5ReportChunk(const char *sat_tag, int dport, const csp_packet_t *p
     if (chunk_len % 16 != 0) printf("\n");
     printf("===========================================\n");
 
+    // GS_nuri5 1204: 리포트 포트로 받은 chunk 를 받을 때마다 원본 그대로 저장
+    // <raw_save_dir>/report_chunk/reportchunk-YYYY-MM-DD-hh-mm-ss-mmm--.bin
+    {
+        const std::string rptchunkdir = std::string(raw_save_dir) + "/report_chunk";
+        std::string rptchunkfilename;
+        FILE *chunk_fp = OpenTelemetryFile(rptchunkdir.c_str(), "reportchunk-", "--.bin", NULL, "wb", &rptchunkfilename);
+        if (chunk_fp) {
+            fwrite(packet->data, 1, chunk_len, chunk_fp);
+            fclose(chunk_fp);
+            console.AddLog("Saved %zu-byte report chunk: %s", chunk_len, rptchunkfilename.c_str());
+        } else {
+            console.AddLog("[ERROR] Failed to save report chunk: %s", rptchunkfilename.c_str());
+        }
+    }
+
     if (g_report_collecting && g_report_have_last_time) {
         double dt = difftime(now, g_report_last_chunk_time);
         if (dt > 5.0) {

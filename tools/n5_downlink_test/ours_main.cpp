@@ -61,10 +61,14 @@ static void RunOursOnly()
 
     // 0x0825 리포트 3개 묶음 (UELYSYS) -> 해석 파일 3개 (GS_nuri5 는 초 단위 이름이라 1개)
     {
-        Feed("case10", 10, ReportWire(0x0825, PAYUEL_ROMA_CMD_MID, 0, 2, 3, 524), 200,
-             "../data/UELYSYS/report/report_raw", "report_raw_", UELYSYSReportSaver);
+        const std::vector<uint8_t> w = ReportWire(0x0825, PAYUEL_ROMA_CMD_MID, 0, 2, 3, 524);
+        Feed("case10", 10, w, 200, "../data/UELYSYS/report/report_raw", "report_raw_", UELYSYSReportSaver);
         Check(CountFiles("../data/UELYSYS/report/report_parsed") == 3, "multi-entry UELYSYS report saves 3 files");
-        Check(CountFiles("../data/UELYSYS/report/report_raw") == 1, "multi-entry raw wire saved once");
+        // report_raw/report_chunk/ 에는 받은 조각마다 .bin (GS_nuri5 1204). 그 폴더를 빼면 조립된 wire 1개
+        const size_t chunks = CountFiles("../data/UELYSYS/report/report_raw/report_chunk");
+        Check(CountFiles("../data/UELYSYS/report/report_raw") - chunks == 1, "multi-entry raw wire saved once");
+        // GS_nuri5 는 ms 단위 이름을 "wb" 로 열어 같은 ms 의 조각을 덮어쓴다. 여기는 조각마다 파일 1개
+        Check(chunks == (w.size() + 199) / 200, "every report chunk saved (same-ms chunks not overwritten)");
         system("rm -rf ../data");
     }
 
