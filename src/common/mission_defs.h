@@ -4661,7 +4661,7 @@ typedef struct __attribute__((packed)) {
 } PAYUEL_LGPM_ResetCounters_tlm_payload_t;
 
 // TM Packet Structure : Used CC 2
-typedef struct PAYUEL_LGPM_MCU_ALIVE_CHECK_Tlm_Payload
+typedef struct __attribute__((packed))
 {
     PWR_CommonHeader_t header;
     uint8 MCU_ALIVE_CHECK;
@@ -4671,7 +4671,7 @@ typedef struct PAYUEL_LGPM_MCU_ALIVE_CHECK_Tlm_Payload
 } PAYUEL_LGPM_McuAliveCheck_tlm_payload_t;
 
 // TM Packet Structure : Used CC 3
-typedef struct PAYUEL_LGPM_Payload2OBC_3V3_PWR_ON_Payload
+typedef struct __attribute__((packed))
 {
     PWR_CommonHeader_t header;
     uint8 PWR_ON_3V3;
@@ -4681,7 +4681,7 @@ typedef struct PAYUEL_LGPM_Payload2OBC_3V3_PWR_ON_Payload
 } PAYUEL_LGPM_3V3PwrOn_tlm_payload_t;
 
 // TM Packet Structure : Used CC 4
-typedef struct PAYUEL_LGPM_Payload2OBC_3V3_PWR_OFF_Payload
+typedef struct __attribute__((packed))
 {
     PWR_CommonHeader_t header;
     uint8 PWR_OFF_3V3;
@@ -4691,7 +4691,7 @@ typedef struct PAYUEL_LGPM_Payload2OBC_3V3_PWR_OFF_Payload
 } PAYUEL_LGPM_3V3PwrOff_tlm_payload_t;
 
 // TM Packet Structure : Used CC 5
-typedef struct PAYUEL_LGPM_Payload2OBC_MAIN_BOOST_SW_ON_Payload
+typedef struct __attribute__((packed))
 {
     PWR_CommonHeader_t header;
     uint8 MAIN_BOOST_SW_ON;
@@ -4701,7 +4701,7 @@ typedef struct PAYUEL_LGPM_Payload2OBC_MAIN_BOOST_SW_ON_Payload
 } PAYUEL_LGPM_MainBoostSwOn_tlm_payload_t;
 
 // TM Packet Structure : Used CC 6
-typedef struct PAYUEL_LGPM_Payload2OBC_MAIN_BOOST_SW_OFF_Payload
+typedef struct __attribute__((packed))
 {
     PWR_CommonHeader_t header;
     uint8 MAIN_BOOST_SW_OFF;
@@ -4711,7 +4711,7 @@ typedef struct PAYUEL_LGPM_Payload2OBC_MAIN_BOOST_SW_OFF_Payload
 } PAYUEL_LGPM_MainBoostSwOff_tlm_payload_t;
 
 // TM Packet Structure : Used CC 7
-typedef struct PAYUEL_LGPM_Payload2OBC_SUB_BOOST_SW_ON_Payload
+typedef struct __attribute__((packed))
 {
     PWR_CommonHeader_t header;
     uint8 SUB_BOOST_SW_ON;
@@ -4721,7 +4721,7 @@ typedef struct PAYUEL_LGPM_Payload2OBC_SUB_BOOST_SW_ON_Payload
 } PAYUEL_LGPM_SubBoostSwOn_tlm_payload_t;
 
 // TM Packet Structure : Used CC 8
-typedef struct PAYUEL_LGPM_Payload2OBC_SUB_BOOST_SW_OFF_Payload
+typedef struct __attribute__((packed))
 {
     PWR_CommonHeader_t header;
     uint8 SUB_BOOST_SW_OFF;
@@ -4731,7 +4731,7 @@ typedef struct PAYUEL_LGPM_Payload2OBC_SUB_BOOST_SW_OFF_Payload
 } PAYUEL_LGPM_SubBoostSwOff_tlm_payload_t;
 
 // TM Packet Structure : Used CC 9
-typedef struct PAYUEL_LGPM_Payload2OBC_V28_MAIN_ON_Payload
+typedef struct __attribute__((packed))
 {
     PWR_CommonHeader_t header;
     uint8 V28_MAIN_ON;
@@ -4741,7 +4741,7 @@ typedef struct PAYUEL_LGPM_Payload2OBC_V28_MAIN_ON_Payload
 } PAYUEL_LGPM_V28MainOn_tlm_payload_t;
 
 // TM Packet Structure : Used CC 10
-typedef struct PAYUEL_LGPM_Payload2OBC_V28_MAIN_OFF_Payload
+typedef struct __attribute__((packed))
 {
     PWR_CommonHeader_t header;
     uint8 V28_MAIN_OFF;
@@ -4751,7 +4751,7 @@ typedef struct PAYUEL_LGPM_Payload2OBC_V28_MAIN_OFF_Payload
 } PAYUEL_LGPM_V28MainOff_tlm_payload_t;
 
 // TM Packet Structure : Used CC 11
-typedef struct PAYUEL_LGPM_Payload2OBC_V28_SUB_ON_Payload
+typedef struct __attribute__((packed))
 {
     PWR_CommonHeader_t header;
     uint8 V28_SUB_ON;
@@ -4761,7 +4761,7 @@ typedef struct PAYUEL_LGPM_Payload2OBC_V28_SUB_ON_Payload
 } PAYUEL_LGPM_V28SubOn_tlm_payload_t;
 
 // TM Packet Structure : Used CC 12
-typedef struct PAYUEL_LGPM_Payload2OBC_V28_SUB_OFF_Payload
+typedef struct __attribute__((packed))
 {
     PWR_CommonHeader_t header;
     uint8 V28_SUB_OFF;
@@ -4771,7 +4771,7 @@ typedef struct PAYUEL_LGPM_Payload2OBC_V28_SUB_OFF_Payload
 } PAYUEL_LGPM_V28SubOff_tlm_payload_t;
 
 // TM Packet Structure : Used CC 13
-typedef struct PAYUEL_LGPM_Payload2OBC_V12_MAIN_ON_Payload
+typedef struct __attribute__((packed))
 {
     PWR_CommonHeader_t header;
     uint8 V12_MAIN_ON;
@@ -4781,7 +4781,7 @@ typedef struct PAYUEL_LGPM_Payload2OBC_V12_MAIN_ON_Payload
 } PAYUEL_LGPM_V12MainOn_tlm_payload_t;
 
 // TM Packet Structure : Used CC 14
-typedef struct PAYUEL_LGPM_Payload2OBC_V12_MAIN_OFF_Payload
+typedef struct __attribute__((packed))
 {
     PWR_CommonHeader_t header;
     uint8 V12_MAIN_OFF;
@@ -4791,7 +4791,7 @@ typedef struct PAYUEL_LGPM_Payload2OBC_V12_MAIN_OFF_Payload
 } PAYUEL_LGPM_V12MainOff_tlm_payload_t;
 
 // TM Packet Structure : Used CC 15
-typedef struct PAYUEL_LGPM_Payload2OBC_PWR_SENSE_INFO_Payload
+typedef struct __attribute__((packed))
 {
     PWR_CommonHeader_t header;
     uint8 PWR_SENSE_INFO;
@@ -4801,7 +4801,7 @@ typedef struct PAYUEL_LGPM_Payload2OBC_PWR_SENSE_INFO_Payload
 } PAYUEL_LGPM_PwrSenseInfo_tlm_payload_t;
 
 // TM Packet Structure : Used CC 16
-typedef struct PAYUEL_LGPM_Payload2OBC_PWR_SEQ_ON_Payload
+typedef struct __attribute__((packed))
 {
     PWR_CommonHeader_t header;
     uint8 PWR_SEQ_ON;
@@ -4811,7 +4811,7 @@ typedef struct PAYUEL_LGPM_Payload2OBC_PWR_SEQ_ON_Payload
 } PAYUEL_LGPM_PwrSeqOn_tlm_payload_t;
 
 // TM Packet Structure : Used CC 17
-typedef struct PAYUEL_LGPM_Payload2OBC_PWR_SEQ_OFF_Payload
+typedef struct __attribute__((packed))
 {
     PWR_CommonHeader_t header;
     uint8 PWR_SEQ_OFF;
@@ -4821,7 +4821,7 @@ typedef struct PAYUEL_LGPM_Payload2OBC_PWR_SEQ_OFF_Payload
 } PAYUEL_LGPM_PwrSeqOff_tlm_payload_t;
 
 // TM Packet Structure : Used CC 18
-typedef struct PAYUEL_LGPM_Payload2OBC_RWA_CONTROL_idx1_Payload
+typedef struct __attribute__((packed))
 {
     RWA_CommonHeader_t header;
     uint8 RWA_CONTROL;
@@ -4831,7 +4831,7 @@ typedef struct PAYUEL_LGPM_Payload2OBC_RWA_CONTROL_idx1_Payload
 } PAYUEL_LGPM_RwaControlIdx1_tlm_payload_t;
 
 // TM Packet Structure : Used CC 19
-typedef struct PAYUEL_LGPM_Payload2OBC_RWA_CONTROL_idx2_Payload
+typedef struct __attribute__((packed))
 {
     RWA_CommonHeader_t header;
     uint8 RWA_CONTROL;
@@ -4841,7 +4841,7 @@ typedef struct PAYUEL_LGPM_Payload2OBC_RWA_CONTROL_idx2_Payload
 } PAYUEL_LGPM_RwaControlIdx2_tlm_payload_t;
 
 // TM Packet Structure : Used CC 20
-typedef struct PAYUEL_LGPM_Payload2OBC_RWA_CONTROL_idx3_Payload
+typedef struct __attribute__((packed))
 {
     RWA_CommonHeader_t header;
     uint8 RWA_CONTROL;
@@ -4851,7 +4851,7 @@ typedef struct PAYUEL_LGPM_Payload2OBC_RWA_CONTROL_idx3_Payload
 } PAYUEL_LGPM_RwaControlIdx3_tlm_payload_t;
 
 // TM Packet Structure : Used CC 21
-typedef struct PAYUEL_LGPM_Payload2OBC_RWA_PWR_ON_Payload
+typedef struct __attribute__((packed))
 {
     RWA_CommonHeader_t header;
     uint8 RWA_PWR_ON;
@@ -4861,7 +4861,7 @@ typedef struct PAYUEL_LGPM_Payload2OBC_RWA_PWR_ON_Payload
 } PAYUEL_LGPM_RwaPwrOn_tlm_payload_t;
 
 // TM Packet Structure : Used CC 22
-typedef struct PAYUEL_LGPM_Payload2OBC_RWA_PWR_OFF_Payload
+typedef struct __attribute__((packed))
 {
     RWA_CommonHeader_t header;
     uint8 RWA_PWR_OFF;
@@ -4871,7 +4871,7 @@ typedef struct PAYUEL_LGPM_Payload2OBC_RWA_PWR_OFF_Payload
 } PAYUEL_LGPM_RwaPwrOff_tlm_payload_t;
 
 // TM Packet Structure : Used CC 23
-typedef struct PAYUEL_LGPM_Payload2OBC_RWA_SENSE_INFO_Payload
+typedef struct __attribute__((packed))
 {
     RWA_CommonHeader_t header;
     uint8 RWA_SENSE_INFO;

@@ -965,6 +965,17 @@ static ReportKind_t DetermineReportKind(uint16_t reflected_mid, uint8_t reflecte
     if (reflected_mid == UELYSYS_TO_LAB_CMD_ID || reflected_mid == 0x2318) return REPORT_KIND_UELYSYS_TO_LAB;
     if (reflected_mid == UANT_APP_CMD_ID && reflected_cc == UANT_APP_GET_STATUS_CC) return REPORT_KIND_UANT_GET_STATUS_TLM;
     if ((reflected_mid == ADCS_CMD_ID || reflected_mid == 0x6518)  && reflected_cc == ADCS_GET_TLM_LOG_INCLMASK_CC) return REPORT_KIND_ADCS_LOG_MASK;
+
+    if ((reflected_mid == ACL_CMD_ID || reflected_mid == 0x6818)  && reflected_cc == ACL_NOOP_CC) return REPORT_KIND_ACL_NOOP;
+    if ((reflected_mid == ACL_CMD_ID || reflected_mid == 0x6818)  && reflected_cc == ACL_RESET_COUNTERS_CC) return REPORT_KIND_ACL_RESETCOUNTERS;
+    if ((reflected_mid == ACL_CMD_ID || reflected_mid == 0x6818)  && reflected_cc == ACL_GET_STATUS_CC) return REPORT_KIND_ACL_GETSTATUS;
+    if ((reflected_mid == ACL_CMD_ID || reflected_mid == 0x6818)  && reflected_cc == ACL_START_SESSION_CC) return REPORT_KIND_ACL_STARTSESSION;
+    if ((reflected_mid == ACL_CMD_ID || reflected_mid == 0x6818)  && reflected_cc == ACL_DELETE_SESSION_CC) return REPORT_KIND_ACL_DELETESESSION;
+    if ((reflected_mid == ACL_CMD_ID || reflected_mid == 0x6818)  && reflected_cc == ACL_DELETE_ALL_SESSIONS_CC) return REPORT_KIND_ACL_DELETEALLSESSION;
+    if ((reflected_mid == ACL_CMD_ID || reflected_mid == 0x6818)  && reflected_cc == ACL_SET_ROUTINE_HK_ENTRIES_CC) return REPORT_KIND_ACL_SETROUTINEHKENTRIES;
+    if ((reflected_mid == ACL_CMD_ID || reflected_mid == 0x6818)  && reflected_cc == ACL_SWITCH_INTERFACE_CC) return REPORT_KIND_ACL_SWITCHINTERFACE;
+    if ((reflected_mid == ACL_CMD_ID || reflected_mid == 0x6818)  && reflected_cc == ACL_READ_TLM_CC) return REPORT_KIND_ACL_READTLM;
+    if ((reflected_mid == ACL_CMD_ID || reflected_mid == 0x6818)  && reflected_cc == ACL_SET_DS_ROUTED_TLM_ID_CC) return REPORT_KIND_ACL_SETDSROUTEDTLMID;
     
 /**************************************************************************************************************************************************************************************** */
     if ((reflected_mid == ADCS_CMD_ID || reflected_mid == 0x6518) && reflected_cc == ADCS_GET_ERROR_LOG_SETTING_CC) return REPORT_KIND_ADCS_GET_ERROR_LOG_SETTING;

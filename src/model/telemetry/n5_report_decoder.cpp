@@ -650,85 +650,85 @@ bool DecodeN5PayloadToView(ReportView_t &v, const uint8_t *payload, uint16_t pay
             case UELYSYS_STX_SET_MODULE_ID_CC:
                 return payload_len == sizeof(STX_SetModuleID_Report_t);
             case UELYSYS_STX_PARAM_INIT_CC:
-                return payload_len == sizeof(STX_ParamInit_Report_t);
+                return payload_len == sizeof(STX_ParamInit_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_GET_FILEHANDLE_CC:
-                return payload_len == sizeof(STX_GetFileHandle_Report_t);
+                return payload_len == sizeof(STX_GetFileHandle_Report_t) + sizeof(module_id_t);
 
             case UELYSYS_STX_SET_SYMBOL_RATE_CC:
-                return payload_len == sizeof(STX_SetSymbolRate_Report_t);
+                return payload_len == sizeof(STX_SetSymbolRate_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_SET_TX_POWER_CC:
-                return payload_len == sizeof(STX_SetTxPower_Report_t);
+                return payload_len == sizeof(STX_SetTxPower_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_SET_CENTER_FREQ_CC:
-                return payload_len == sizeof(STX_SetCenterFreq_Report_t);
+                return payload_len == sizeof(STX_SetCenterFreq_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_SET_MODCOD_CC:
-                return payload_len == sizeof(STX_SetModCode_Report_t);
+                return payload_len == sizeof(STX_SetModCode_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_SET_ROLL_OFF_CC:
-                return payload_len == sizeof(STX_SetRollOff_Report_t);
+                return payload_len == sizeof(STX_SetRollOff_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_SET_PILOT_SIGNAL_CC:
-                return payload_len == sizeof(STX_SetPilotSig_Report_t);
+                return payload_len == sizeof(STX_SetPilotSig_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_SET_FEC_FRAME_SIZE_CC:
-                return payload_len == sizeof(STX_SetFECFrame_Report_t);
+                return payload_len == sizeof(STX_SetFECFrame_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_SET_PRETX_DELAY_CC:
-                return payload_len == sizeof(STX_SetPreTxDelay_Report_t);
+                return payload_len == sizeof(STX_SetPreTxDelay_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_SET_ALL_PARAMETERS_CC:
-                return payload_len == sizeof(STX_SetAllParam_Report_t);
+                return payload_len == sizeof(STX_SetAllParam_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_SET_RS485_BAUD_CC:
-                return payload_len == sizeof(STX_SetRS485_Report_t);
+                return payload_len == sizeof(STX_SetRS485_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_SET_MOD_DATA_IFACE_CC:
-                return payload_len == sizeof(STX_SetModInterface_Report_t);
+                return payload_len == sizeof(STX_SetModInterface_Report_t) + sizeof(module_id_t);
 
             case UELYSYS_STX_GET_SYMBOL_RATE_CC:
-                return payload_len == sizeof(STX_GetSymbolRate_Report_t);
+                return payload_len == sizeof(STX_GetSymbolRate_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_GET_TX_POWER_CC:
-                return payload_len == sizeof(STX_GetTxPower_Report_t);
+                return payload_len == sizeof(STX_GetTxPower_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_GET_CENTER_FREQ_CC:
-                return payload_len == sizeof(STX_GetCenterFreq_Report_t);
+                return payload_len == sizeof(STX_GetCenterFreq_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_GET_MODCOD_CC:
-                return payload_len == sizeof(STX_GetModCode_Report_t);
+                return payload_len == sizeof(STX_GetModCode_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_GET_ROLL_OFF_CC:
-                return payload_len == sizeof(STX_GetRollOff_Report_t);
+                return payload_len == sizeof(STX_GetRollOff_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_GET_PILOT_SIGNAL_CC:
-                return payload_len == sizeof(STX_GetPilot_Report_t);
+                return payload_len == sizeof(STX_GetPilot_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_GET_FEC_FRAME_SIZE_CC:
-                return payload_len == sizeof(STX_GetFECFrame_Report_t);
+                return payload_len == sizeof(STX_GetFECFrame_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_GET_PRETX_DELAY_CC:
-                return payload_len == sizeof(STX_GetPreTxDelay_Report_t);
+                return payload_len == sizeof(STX_GetPreTxDelay_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_GET_ALL_PRAMETERS_CC:
-                return payload_len == sizeof(STX_GetAllParams_Report_t);
+                return payload_len == sizeof(STX_GetAllParams_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_GET_REPORT_CC:
-                return payload_len == sizeof(STX_GetReport_Report_t);
+                return payload_len == sizeof(STX_GetReport_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_GET_MOD_DATA_IFACE_CC:
-                return payload_len == sizeof(STX_GetDataIface_Report_t);
+                return payload_len == sizeof(STX_GetDataIface_Report_t) + sizeof(module_id_t);
 
             case UELYSYS_STX_FILESYS_CC_DIR:
-                return (payload_len >= sizeof(esup_ret_t) && payload_len <= sizeof(STX_DIR_Report_t));
+                return (payload_len >= sizeof(esup_ret_t) && payload_len <= sizeof(STX_DIR_Report_t)) + sizeof(module_id_t);
             case UELYSYS_STX_FILESYS_CC_DIRNEXT:
-                return (payload_len >= sizeof(esup_ret_t) && payload_len <= sizeof(STX_DIRNext_Report_t));
+                return (payload_len >= sizeof(esup_ret_t) && payload_len <= sizeof(STX_DIRNext_Report_t)) + sizeof(module_id_t);
             case UELYSYS_STX_FILESYS_CC_DELFILE:
-                return payload_len == sizeof(STX_DelFile_Report_t);
+                return payload_len == sizeof(STX_DelFile_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_FILESYS_CC_DELALLFILE:
-                return payload_len == sizeof(STX_DelAllFile_Report_t);
+                return payload_len == sizeof(STX_DelAllFile_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_FILESYS_CC_CREATEFILE:
-                return payload_len == sizeof(STX_CreateFile_Report_t);
+                return payload_len == sizeof(STX_CreateFile_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_FILESYS_CC_WRITEFILE:
-                return payload_len == sizeof(STX_WriteFile_Report_t);
+                return payload_len == sizeof(STX_WriteFile_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_FILESYS_CC_OPENFILE:
-                return payload_len == sizeof(STX_OpenFile_Report_t);
+                return payload_len == sizeof(STX_OpenFile_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_FILESYS_CC_READFILE:
-                return (payload_len >= 14 && payload_len <= sizeof(STX_ReadFile_Report_t));
+                return (payload_len >= 14 && payload_len <= sizeof(STX_ReadFile_Report_t)) + sizeof(module_id_t);
             case UELYSYS_STX_FILESYS_CC_SENDFILE:
-                return payload_len == sizeof(STX_SendFile_Report_t);
+                return payload_len == sizeof(STX_SendFile_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_FILESYS_CC_SENDFILERTI:
-                return payload_len == sizeof(STX_SendFileWithError_Report_t);
+                return payload_len == sizeof(STX_SendFileWithError_Report_t) + sizeof(module_id_t);
                 
             case UELYSYS_STX_SYSCONF_CC_TRANSMITMODE:
-                return payload_len == sizeof(STX_TxMode_Report_t);
+                return payload_len == sizeof(STX_TxMode_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_SYSCONF_CC_IDLEMODE:
-                return payload_len == sizeof(STX_IdleMode_Report_t);
+                return payload_len == sizeof(STX_IdleMode_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_SYSCONF_CC_UPDATEFW:
-                return payload_len == sizeof(STX_UpdateFW_Report_t);
+                return payload_len == sizeof(STX_UpdateFW_Report_t) + sizeof(module_id_t);
             case UELYSYS_STX_SYSCONF_CC_SAFESHUTDOWN:
-                return payload_len == sizeof(STX_ShutDown_Report_t);
+                return payload_len == sizeof(STX_ShutDown_Report_t) + sizeof(module_id_t);
             
             default:
                 return false;
@@ -800,107 +800,7 @@ bool DecodeN5PayloadToView(ReportView_t &v, const uint8_t *payload, uint16_t pay
         return true;
     }
 
-    if (v.kind == REPORT_KIND_UELYSYS_PAYUEL_OBC ||
-        v.kind == REPORT_KIND_UELYSYS_PAYUEL_CAM) {
-        const bool is_obc = v.kind == REPORT_KIND_UELYSYS_PAYUEL_OBC;
-        bool valid = false;
-        if (is_obc) {
-            switch (v.reflected_cc) {
-                case UELYSYS_PAYUEL_OBC_NOOP_CC:
-                case UELYSYS_PAYUEL_OBC_RESET_COUNTERS_CC:
-                case UELYSYS_PAYUEL_OBC_SEND_OBC_BCN_CC:
-                    valid = payload_len == 0;
-                    break;
-                case UELYSYS_PAYUEL_OBC_MOTOR_MODE_CC:
-                    valid = payload_len == 0 || payload_len == 4 || payload_len == 12 || payload_len == sizeof(PAYUEL_OBC_MotorMode_Report_Payload_t);
-                    break;
-                case UELYSYS_PAYUEL_OBC_CAM_SHOT_CC:
-                    valid = payload_len == sizeof(v.u.payload_status);
-                    break;
-                case UELYSYS_PAYUEL_OBC_DOWNLOAD_META_CC:
-                case UELYSYS_PAYUEL_OBC_SENSOR_META_CC:
-                    valid = payload_len == 0 || payload_len == sizeof(v.u.payload_error) ||
-                            payload_len == sizeof(v.u.image_meta);
-                    break;
-                case UELYSYS_PAYUEL_OBC_CHUNK_DOWNLOAD_CC:
-                case UELYSYS_PAYUEL_OBC_SENSOR_CHUNK_CC:
-                    valid = payload_len == 0 || payload_len == sizeof(v.u.payload_error) ||
-                            (payload_len >= 5 && payload_len <= 251);
-                    break;
-                case UELYSYS_PAYUEL_OBC_DOWNLOAD_IMAGE_CC:
-                case UELYSYS_PAYUEL_OBC_DOWNLOAD_SENSOR_CC:
-                    valid = payload_len == sizeof(v.u.download_request) ||
-                            payload_len == sizeof(v.u.image_meta);
-                    break;
-                case UELYSYS_PAYUEL_OBC_REPORT_BCN_CC:
-                    valid = payload_len == 0 || payload_len == sizeof(v.u.payload_error) || payload_len == 22;
-                    break;
-                case UELYSYS_PAYUEL_OBC_DOWNLOAD_RANGE_CC:
-                    valid = payload_len == 6;
-                    break;
-                default:
-                    break;
-            }
-        } else {
-            switch (v.reflected_cc) {
-                case UELYSYS_PAYUEL_CAM_NOOP_CC:
-                case UELYSYS_PAYUEL_CAM_RESET_COUNTERS_CC:
-                case UELYSYS_PAYUEL_CAM_SEND_BCN_CC:
-                    valid = payload_len == 0;
-                    break;
-                case UELYSYS_PAYUEL_CAM_SHOT_CC:
-                case UELYSYS_PAYUEL_CAM_HEALTH_CHECK_CC:
-                case UELYSYS_PAYUEL_CAM_PROCESS_BINNING_CC:
-                    valid = payload_len == sizeof(v.u.payload_status);
-                    break;
-                case UELYSYS_PAYUEL_CAM_DOWNLOAD_META_CC:
-                    valid = payload_len == 0 || payload_len == sizeof(v.u.payload_error) ||
-                            payload_len == sizeof(v.u.image_meta);
-                    break;
-                case UELYSYS_PAYUEL_CAM_CHUNK_DOWNLOAD_CC:
-                    valid = payload_len == 0 || payload_len == sizeof(v.u.payload_error) ||
-                            (payload_len >= 5 && payload_len <= 251);
-                    break;
-                case UELYSYS_PAYUEL_CAM_DOWNLOAD_IMAGE_CC:
-                    valid = payload_len == sizeof(v.u.download_request) ||
-                            payload_len == sizeof(v.u.image_meta);
-                    break;
-                case UELYSYS_PAYUEL_CAM_DOWNLOAD_RANGE_CC:
-                    valid = payload_len == 6;
-                    break;
-                case UELYSYS_PAYUEL_CAM_REPORT_BCN_CC:
-                    valid = payload_len == 0 || payload_len == sizeof(v.u.payload_error) || payload_len == 12;
-                    break;
-                default:
-                    break;
-            }
-        }
-        if (!valid && v.ret_type != 0 && (payload_len == 1 || payload_len == 8)) valid = true;
-        if (!valid) return false;
 
-        if (payload_len == sizeof(v.u.image_meta) &&
-            ((is_obc && (v.reflected_cc == UELYSYS_PAYUEL_OBC_DOWNLOAD_META_CC ||
-                         v.reflected_cc == UELYSYS_PAYUEL_OBC_SENSOR_META_CC ||
-                         v.reflected_cc == UELYSYS_PAYUEL_OBC_DOWNLOAD_IMAGE_CC ||
-                         v.reflected_cc == UELYSYS_PAYUEL_OBC_DOWNLOAD_SENSOR_CC)) ||
-             (!is_obc && (v.reflected_cc == UELYSYS_PAYUEL_CAM_DOWNLOAD_META_CC ||
-                          v.reflected_cc == UELYSYS_PAYUEL_CAM_DOWNLOAD_IMAGE_CC))))
-            memcpy(&v.u.image_meta, payload, sizeof(v.u.image_meta));
-        else if (payload_len == sizeof(v.u.download_request) &&
-                 ((is_obc && (v.reflected_cc == UELYSYS_PAYUEL_OBC_DOWNLOAD_IMAGE_CC ||
-                              v.reflected_cc == UELYSYS_PAYUEL_OBC_DOWNLOAD_SENSOR_CC)) ||
-                  (!is_obc && v.reflected_cc == UELYSYS_PAYUEL_CAM_DOWNLOAD_IMAGE_CC)))
-            memcpy(&v.u.download_request, payload, sizeof(v.u.download_request));
-        else if (payload_len == sizeof(v.u.payload_status) &&
-                 ((is_obc && v.reflected_cc == UELYSYS_PAYUEL_OBC_CAM_SHOT_CC) ||
-                  (!is_obc && (v.reflected_cc == UELYSYS_PAYUEL_CAM_SHOT_CC ||
-                               v.reflected_cc == UELYSYS_PAYUEL_CAM_HEALTH_CHECK_CC ||
-                               v.reflected_cc == UELYSYS_PAYUEL_CAM_PROCESS_BINNING_CC))))
-            memcpy(&v.u.payload_status, payload, sizeof(v.u.payload_status));
-        else if (payload_len == sizeof(v.u.payload_error))
-            memcpy(&v.u.payload_error, payload, sizeof(v.u.payload_error));
-        return true;
-    }
 
     if (v.kind == REPORT_KIND_UELYSYS_LGBAT) {
         if (v.reflected_cc == UELYSYS_LGBAT_REQUEST_DATA_CC) {
@@ -983,6 +883,24 @@ bool DecodeN5PayloadToView(ReportView_t &v, const uint8_t *payload, uint16_t pay
                 return payload_len == 0;
             default:
                 return false;
+        }
+    }
+
+    if (v.kind == REPORT_KIND_UELYSYS_PAYUEL_CAM) {
+        switch (v.reflected_cc) {
+            case UELYSYS_PAYUEL_CAM_NOOP_CC : 
+            case UELYSYS_PAYUEL_CAM_RESET_COUNTERS_CC :
+                return payload_len == 0;
+            case UELYSYS_PAYUEL_CAM_SHOT_CC :
+                return payload_len == sizeof(PAYUEL_CAM_Shot_Report_Payload_t);
+            case UELYSYS_PAYUEL_CAM_HEALTH_CHECK_CC :
+                return payload_len >= sizeof(uint8_t);
+            case UELYSYS_PAYUEL_CAM_PROCESS_BINNING_CC :
+                return payload_len == sizeof(PAYUEL_CAM_ProcessBinning_Report_Payload_t);
+            case  UELYSYS_PAYUEL_CAM_DOWNLOAD_META_CC :
+                return payload_len == sizeof(PAYUEL_CAM_ImageMeta_Report_Payload_t);
+            case UELYSYS_PAYUEL_CAM_CHUNK_DOWNLOAD_CC :
+                return payload_len >= sizeof(PAYUEL_CAM_ImageChunk_Report_Header_t);
         }
     }
 
@@ -1380,7 +1298,6 @@ bool DecodeN5PayloadToView(ReportView_t &v, const uint8_t *payload, uint16_t pay
 
     if (v.kind == REPORT_KIND_UELYSYS_TTC ||
         v.kind == REPORT_KIND_UELYSYS_MEOW ||
-        v.kind == REPORT_KIND_UELYSYS_STX ||
         v.kind == REPORT_KIND_UELYSYS_UANT ||
         v.kind == REPORT_KIND_UELYSYS_GPIO ||
         v.kind == REPORT_KIND_UELYSYS_PAYUEL_OBC ||
@@ -1911,6 +1828,63 @@ bool DecodeN5PayloadToView(ReportView_t &v, const uint8_t *payload, uint16_t pay
         if (!CopyExact(v.u.adcs_rawrwlsensor, payload, payload_len)) return false;
         return true;
     }
+
+    if (v.kind == REPORT_KIND_ACL_NOOP)
+    {
+        return true;
+    }
+
+    if (v.kind == REPORT_KIND_ACL_RESETCOUNTERS)
+    {
+        return true;
+    }
+
+    if (v.kind == REPORT_KIND_ACL_GETSTATUS)
+    {
+       if (payload_len == sizeof(ACL_StatusTlm_Payload_t)) return true; 
+    }
+
+    if (v.kind == REPORT_KIND_ACL_STARTSESSION)
+    {
+        if (payload_len == sizeof(uint8_t)) return true;
+    }
+
+    if (v.kind == REPORT_KIND_ACL_DELETESESSION)
+    {
+        return true;
+    }
+
+    if (v.kind == REPORT_KIND_ACL_DELETEALLSESSION)
+    {
+        if (payload_len == sizeof(uint8_t)) return true;
+    }
+
+    if (v.kind == REPORT_KIND_ACL_SETROUTINEHKENTRIES)
+    {
+        return true;
+    }
+
+    if (v.kind == REPORT_KIND_ACL_SWITCHINTERFACE)
+    {
+        return true;
+    }
+
+    if (v.kind == REPORT_KIND_ACL_READTLM)
+    {
+        if (payload_len >= sizeof(ACL_SampleHead_t))
+        {
+            ACL_SampleHead_t h;
+            memcpy(&h, payload, sizeof(h));
+            if (h.Length <= ACL_MISSION_TLM_MAX_LEN &&
+                payload_len == sizeof(ACL_SampleHead_t) + h.Length)
+                return true;
+        }
+    }
+
+    if (v.kind == REPORT_KIND_ACL_SETDSROUTEDTLMID)
+    {
+        return true;
+    }
 /**************************************************************************************************************************************************** */
     
 /******************************************************5차 추가**************************************************************/
@@ -2212,266 +2186,354 @@ bool DecodeN5PayloadToView(ReportView_t &v, const uint8_t *payload, uint16_t pay
 
     if (v.kind == REPORT_KIND_PAYUEL_LGPM_MCU_ALIVE)
     {
-        if (payload_len != sizeof(PAYUEL_LGPM_MCU_ALIVE_CHECK_Tlm_Payload))
-        {
-            v.kind = REPORT_KIND_SC_GENERIC;
+        if (payload_len >= 3){
+            memcpy(&v.u.lgpm_mcualivecheck, payload, payload_len);
+            uint16_t size = (uint16_t)sizeof(PWR_CommonHeader_t) + (uint16_t)v.u.lgpm_mcualivecheck.header.length + (uint16_t)sizeof(uint16_t);
+            if (payload_len != size)
+            {
+                v.kind = REPORT_KIND_SC_GENERIC;
+            }
+            else{
+                return true;
+            }
         }
-        else{
-            memcpy(&v.u.lgpm_mcualivecheck, payload, sizeof(PAYUEL_LGPM_MCU_ALIVE_CHECK_Tlm_Payload));
-            return true;
-        }
+        else false;
     }
 
     if (v.kind == REPORT_KIND_PAYUEL_LGPM_3V3_PWR_ON)
     {
-        if (payload_len != sizeof(PAYUEL_LGPM_3V3PwrOn_tlm_payload_t))
-        {
-            v.kind = REPORT_KIND_SC_GENERIC;
+        if (payload_len >= 3){
+            memcpy(&v.u.lgpm_3v3pwron, payload, payload_len);
+            uint16_t size = (uint16_t)sizeof(PWR_CommonHeader_t) + (uint16_t)v.u.lgpm_3v3pwron.header.length + (uint16_t)sizeof(uint16_t);
+            if (payload_len != size)
+            {
+                v.kind = REPORT_KIND_SC_GENERIC;
+            }
+            else{
+                return true;
+            }
         }
-        else{
-            memcpy(&v.u.lgpm_3v3pwron, payload, sizeof(PAYUEL_LGPM_3V3PwrOn_tlm_payload_t));
-            return true;
-        }
+        else false;
     }
 
     if (v.kind == REPORT_KIND_PAYUEL_LGPM_3V3_PWR_OFF)
     {
-        if (payload_len != sizeof(PAYUEL_LGPM_3V3PwrOff_tlm_payload_t))
-        {
-            v.kind = REPORT_KIND_SC_GENERIC;
+        if (payload_len >= 3){
+            memcpy(&v.u.lgpm_3v3pwroff, payload, payload_len);
+            uint16_t size = (uint16_t)sizeof(PWR_CommonHeader_t) + (uint16_t)v.u.lgpm_3v3pwroff.header.length + (uint16_t)sizeof(uint16_t);
+            if (payload_len != size)
+            {
+                v.kind = REPORT_KIND_SC_GENERIC;
+            }
+            else{
+                return true;
+            }
         }
-        else{
-            memcpy(&v.u.lgpm_3v3pwroff, payload, sizeof(PAYUEL_LGPM_3V3PwrOff_tlm_payload_t));
-            return true;
-        }
+        else false;
     }
 
     if (v.kind == REPORT_KIND_PAYUEL_LGPM_MAIN_BOOST_SW_ON)
     {
-        if (payload_len != sizeof(PAYUEL_LGPM_MainBoostSwOn_tlm_payload_t))
-        {
-            v.kind = REPORT_KIND_SC_GENERIC;
+        if (payload_len >= 3){
+            memcpy(&v.u.lgpm_mainboostswon, payload, payload_len);
+            uint16_t size = (uint16_t)sizeof(PWR_CommonHeader_t) + (uint16_t)v.u.lgpm_mainboostswon.header.length + (uint16_t)sizeof(uint16_t);
+            if (payload_len != size)
+            {
+                v.kind = REPORT_KIND_SC_GENERIC;
+            }
+            else{
+                return true;
+            }
         }
-        else{
-            memcpy(&v.u.lgpm_mainboostswon, payload, sizeof(PAYUEL_LGPM_MainBoostSwOn_tlm_payload_t));
-            return true;
-        }
+        else false;
     }
 
     if (v.kind == REPORT_KIND_PAYUEL_LGPM_MAIN_BOOST_SW_OFF)
     {
-        if (payload_len != sizeof(PAYUEL_LGPM_MainBoostSwOff_tlm_payload_t))
-        {
-            v.kind = REPORT_KIND_SC_GENERIC;
+        if (payload_len >= 3){
+            memcpy(&v.u.lgpm_mainboostswoff, payload, payload_len);
+            uint16_t size = (uint16_t)sizeof(PWR_CommonHeader_t) + (uint16_t)v.u.lgpm_mainboostswoff.header.length + (uint16_t)sizeof(uint16_t);
+            if (payload_len != size)
+            {
+                v.kind = REPORT_KIND_SC_GENERIC;
+            }
+            else{
+                return true;
+            }
         }
-        else{
-            memcpy(&v.u.lgpm_mainboostswoff, payload, sizeof(PAYUEL_LGPM_MainBoostSwOff_tlm_payload_t));
-            return true;
-        }
+        else false;
     }
 
     if (v.kind == REPORT_KIND_PAYUEL_LGPM_SUB_BOOST_SW_ON)
     {
-        if (payload_len != sizeof(PAYUEL_LGPM_SubBoostSwOn_tlm_payload_t))
-        {
-            v.kind = REPORT_KIND_SC_GENERIC;
+        if (payload_len >= 3){
+            memcpy(&v.u.lgpm_subboostswon, payload, payload_len);
+            uint16_t size = (uint16_t)sizeof(PWR_CommonHeader_t) + (uint16_t)v.u.lgpm_subboostswon.header.length + (uint16_t)sizeof(uint16_t);
+            if (payload_len != size)
+            {
+                v.kind = REPORT_KIND_SC_GENERIC;
+            }
+            else{
+                return true;
+            }
         }
-        else{
-            memcpy(&v.u.lgpm_subboostswon, payload, sizeof(PAYUEL_LGPM_SubBoostSwOn_tlm_payload_t));
-            return true;
-        }
+        else false;
     }
 
     if (v.kind == REPORT_KIND_PAYUEL_LGPM_SUB_BOOST_SW_OFF)
     {
-        if (payload_len != sizeof(PAYUEL_LGPM_SubBoostSwOff_tlm_payload_t))
-        {
-            v.kind = REPORT_KIND_SC_GENERIC;
+        if (payload_len >= 3){
+            memcpy(&v.u.lgpm_subboostswoff, payload, payload_len);
+            uint16_t size = (uint16_t)sizeof(PWR_CommonHeader_t) + (uint16_t)v.u.lgpm_subboostswoff.header.length + (uint16_t)sizeof(uint16_t);
+            if (payload_len != size)
+            {
+                v.kind = REPORT_KIND_SC_GENERIC;
+            }
+            else{
+                return true;
+            }
         }
-        else{
-            memcpy(&v.u.lgpm_subboostswoff, payload, sizeof(PAYUEL_LGPM_SubBoostSwOff_tlm_payload_t));
-            return true;
-        }
+        else false;
     }
 
     if (v.kind == REPORT_KIND_PAYUEL_LGPM_V28_MAIN_ON)
     {
-        if (payload_len != sizeof(PAYUEL_LGPM_V28MainOn_tlm_payload_t))
-        {
-            v.kind = REPORT_KIND_SC_GENERIC;
+        if (payload_len >= 3){
+            memcpy(&v.u.lgpm_v28mainon, payload, payload_len);
+            uint16_t size = (uint16_t)sizeof(PWR_CommonHeader_t) + (uint16_t)v.u.lgpm_v28mainon.header.length + (uint16_t)sizeof(uint16_t);
+            if (payload_len != size)
+            {
+                v.kind = REPORT_KIND_SC_GENERIC;
+            }
+            else{
+                return true;
+            }
         }
-        else{
-            memcpy(&v.u.lgpm_v28mainon, payload, sizeof(PAYUEL_LGPM_V28MainOn_tlm_payload_t));
-            return true;
-        }
+        else false;
     }
 
     if (v.kind == REPORT_KIND_PAYUEL_LGPM_V28_MAIN_OFF)
     {
-        if (payload_len != sizeof(PAYUEL_LGPM_V28MainOff_tlm_payload_t))
-        {
-            v.kind = REPORT_KIND_SC_GENERIC;
+        if (payload_len >= 3){
+            memcpy(&v.u.lgpm_v28mainoff, payload, payload_len);
+            uint16_t size = (uint16_t)sizeof(PWR_CommonHeader_t) + (uint16_t)v.u.lgpm_v28mainoff.header.length + (uint16_t)sizeof(uint16_t);
+            if (payload_len != size)
+            {
+                v.kind = REPORT_KIND_SC_GENERIC;
+            }
+            else{
+                return true;
+            }
         }
-        else{
-            memcpy(&v.u.lgpm_v28mainoff, payload, sizeof(PAYUEL_LGPM_V28MainOff_tlm_payload_t));
-            return true;
-        }
+        else false;
     }
 
     if (v.kind == REPORT_KIND_PAYUEL_LGPM_V28_SUB_ON)
     {
-        if (payload_len != sizeof(PAYUEL_LGPM_V28SubOn_tlm_payload_t))
-        {
-            v.kind = REPORT_KIND_SC_GENERIC;
+        if (payload_len >= 3){
+            memcpy(&v.u.lgpm_v28subon, payload, payload_len);
+            uint16_t size = (uint16_t)sizeof(PWR_CommonHeader_t) + (uint16_t)v.u.lgpm_v28subon.header.length + (uint16_t)sizeof(uint16_t);
+            if (payload_len != size)
+            {
+                v.kind = REPORT_KIND_SC_GENERIC;
+            }
+            else{
+                return true;
+            }
         }
-        else{
-            memcpy(&v.u.lgpm_v28subon, payload, sizeof(PAYUEL_LGPM_V28SubOn_tlm_payload_t));
-            return true;
-        }
+        else false;
     }
 
     if (v.kind == REPORT_KIND_PAYUEL_LGPM_V28_SUB_OFF)
     {
-        if (payload_len != sizeof(PAYUEL_LGPM_V28SubOff_tlm_payload_t))
-        {
-            v.kind = REPORT_KIND_SC_GENERIC;
+        if (payload_len >= 3){
+            memcpy(&v.u.lgpm_v28suboff, payload, payload_len);
+            uint16_t size = (uint16_t)sizeof(PWR_CommonHeader_t) + (uint16_t)v.u.lgpm_v28suboff.header.length + (uint16_t)sizeof(uint16_t);
+            if (payload_len != size)
+            {
+                v.kind = REPORT_KIND_SC_GENERIC;
+            }
+            else{
+                return true;
+            }
         }
-        else{
-            memcpy(&v.u.lgpm_v28suboff, payload, sizeof(PAYUEL_LGPM_V28SubOff_tlm_payload_t));
-            return true;
-        }
+        else false;
     }
 
     if (v.kind == REPORT_KIND_PAYUEL_LGPM_V12_MAIN_ON)
     {
-        if (payload_len != sizeof(PAYUEL_LGPM_V12MainOn_tlm_payload_t))
-        {
-            v.kind = REPORT_KIND_SC_GENERIC;
+        if (payload_len >= 3){
+            memcpy(&v.u.lgpm_v12mainon, payload, payload_len);
+            uint16_t size = (uint16_t)sizeof(PWR_CommonHeader_t) + (uint16_t)v.u.lgpm_v12mainon.header.length + (uint16_t)sizeof(uint16_t);
+            if (payload_len != size)
+            {
+                v.kind = REPORT_KIND_SC_GENERIC;
+            }
+            else{
+                return true;
+            }
         }
-        else{
-            memcpy(&v.u.lgpm_v12mainon, payload, sizeof(PAYUEL_LGPM_V12MainOn_tlm_payload_t));
-            return true;
-        }
+        else false;
     }
 
     if (v.kind == REPORT_KIND_PAYUEL_LGPM_V12_MAIN_OFF)
     {
-        if (payload_len != sizeof(PAYUEL_LGPM_V12MainOff_tlm_payload_t))
-        {
-            v.kind = REPORT_KIND_SC_GENERIC;
+        if (payload_len >= 3){
+            memcpy(&v.u.lgpm_v12mainoff, payload, payload_len);
+            uint16_t size = (uint16_t)sizeof(PWR_CommonHeader_t) + (uint16_t)v.u.lgpm_v12mainoff.header.length + (uint16_t)sizeof(uint16_t);
+            if (payload_len != size)
+            {
+                v.kind = REPORT_KIND_SC_GENERIC;
+            }
+            else{
+                return true;
+            }
         }
-        else{
-            memcpy(&v.u.lgpm_v12mainoff, payload, sizeof(PAYUEL_LGPM_V12MainOff_tlm_payload_t));
-            return true;
-        }
+        else false;
     }
 
     if (v.kind == REPORT_KIND_PAYUEL_LGPM_PWR_SENSE_INFO)
     {
-        if (payload_len != sizeof(PAYUEL_LGPM_PwrSenseInfo_tlm_payload_t))
-        {
-            v.kind = REPORT_KIND_SC_GENERIC;
+        if (payload_len >= 3){
+            memcpy(&v.u.lgpm_pwrsenseinfo, payload, payload_len);
+            uint16_t size = (uint16_t)sizeof(PWR_CommonHeader_t) + (uint16_t)v.u.lgpm_pwrsenseinfo.header.length + (uint16_t)sizeof(uint16_t);
+            if (payload_len != size)
+            {
+                v.kind = REPORT_KIND_SC_GENERIC;
+            }
+            else{
+                return true;
+            }
         }
-        else{
-            memcpy(&v.u.lgpm_pwrsenseinfo, payload, sizeof(PAYUEL_LGPM_PwrSenseInfo_tlm_payload_t));
-            return true;
-        }
+        else false;
     }
 
     if (v.kind == REPORT_KIND_PAYUEL_LGPM_PWR_SEQ_ON)
     {
-        if (payload_len != sizeof(PAYUEL_LGPM_PwrSeqOn_tlm_payload_t))
-        {
-            v.kind = REPORT_KIND_SC_GENERIC;
+        if (payload_len >= 3){
+            memcpy(&v.u.lgpm_pwrseqon, payload, payload_len);
+            uint16_t size = (uint16_t)sizeof(PWR_CommonHeader_t) + (uint16_t)v.u.lgpm_pwrseqon.header.length + (uint16_t)sizeof(uint16_t);
+            if (payload_len != size)
+            {
+                v.kind = REPORT_KIND_SC_GENERIC;
+            }
+            else{
+                return true;
+            }
         }
-        else{
-            memcpy(&v.u.lgpm_pwrseqon, payload, sizeof(PAYUEL_LGPM_PwrSeqOn_tlm_payload_t));
-            return true;
-        }
+        else false;
     }
 
     if (v.kind == REPORT_KIND_PAYUEL_LGPM_PWR_SEQ_OFF)
     {
-        if (payload_len != sizeof(PAYUEL_LGPM_PwrSeqOff_tlm_payload_t))
-        {
-            v.kind = REPORT_KIND_SC_GENERIC;
+        if (payload_len >= 3){
+            memcpy(&v.u.lgpm_pwrseqoff, payload, payload_len);
+            uint16_t size = (uint16_t)sizeof(PWR_CommonHeader_t) + (uint16_t)v.u.lgpm_pwrseqoff.header.length + (uint16_t)sizeof(uint16_t);
+            if (payload_len != size)
+            {
+                v.kind = REPORT_KIND_SC_GENERIC;
+            }
+            else{
+                return true;
+            }
         }
-        else{
-            memcpy(&v.u.lgpm_pwrseqoff, payload, sizeof(PAYUEL_LGPM_PwrSeqOff_tlm_payload_t));
-            return true;
-        }
+        else false;
     }
 
     if (v.kind == REPORT_KIND_PAYUEL_LGPM_RWA_CONTROL_IDX1)
     {
-        if (payload_len != sizeof(PAYUEL_LGPM_RwaControlIdx1_tlm_payload_t))
-        {
-            v.kind = REPORT_KIND_SC_GENERIC;
+        if (payload_len >= 3){
+            memcpy(&v.u.lgpm_rwacontrol_idx1, payload, payload_len);
+            uint16_t size = (uint16_t)sizeof(PWR_CommonHeader_t) + (uint16_t)v.u.lgpm_rwacontrol_idx1.header.length + (uint16_t)sizeof(uint16_t);
+            if (payload_len != size)
+            {
+                v.kind = REPORT_KIND_SC_GENERIC;
+            }
+            else{
+                return true;
+            }
         }
-        else{
-            memcpy(&v.u.lgpm_rwacontrol_idx1, payload, sizeof(PAYUEL_LGPM_RwaControlIdx1_tlm_payload_t));
-            return true;
-        }
+        else false;
     }
 
     if (v.kind == REPORT_KIND_PAYUEL_LGPM_RWA_CONTROL_IDX2)
     {
-        if (payload_len != sizeof(PAYUEL_LGPM_RwaControlIdx2_tlm_payload_t))
-        {
-            v.kind = REPORT_KIND_SC_GENERIC;
+        if (payload_len >= 3){
+            memcpy(&v.u.lgpm_rwacontrol_idx2, payload, payload_len);
+            uint16_t size = (uint16_t)sizeof(PWR_CommonHeader_t) + (uint16_t)v.u.lgpm_rwacontrol_idx2.header.length + (uint16_t)sizeof(uint16_t);
+            if (payload_len != size)
+            {
+                v.kind = REPORT_KIND_SC_GENERIC;
+            }
+            else{
+                return true;
+            }
         }
-        else{
-            memcpy(&v.u.lgpm_rwacontrol_idx2, payload, sizeof(PAYUEL_LGPM_RwaControlIdx2_tlm_payload_t));
-            return true;
-        }
+        else false;
     }
 
     if (v.kind == REPORT_KIND_PAYUEL_LGPM_RWA_CONTROL_IDX3)
     {
-        if (payload_len != sizeof(PAYUEL_LGPM_RwaControlIdx3_tlm_payload_t))
-        {
-            v.kind = REPORT_KIND_SC_GENERIC;
+        if (payload_len >= 3){
+            memcpy(&v.u.lgpm_rwacontrol_idx3, payload, payload_len);
+            uint16_t size = (uint16_t)sizeof(PWR_CommonHeader_t) + (uint16_t)v.u.lgpm_rwacontrol_idx3.header.length + (uint16_t)sizeof(uint16_t);
+            if (payload_len != size)
+            {
+                v.kind = REPORT_KIND_SC_GENERIC;
+            }
+            else{
+                return true;
+            }
         }
-        else{
-            memcpy(&v.u.lgpm_rwacontrol_idx3, payload, sizeof(PAYUEL_LGPM_RwaControlIdx3_tlm_payload_t));
-            return true;
-        }
+        else false;
     }
 
     if (v.kind == REPORT_KIND_PAYUEL_LGPM_RWA_PWR_ON)
     {
-        if (payload_len != sizeof(PAYUEL_LGPM_RwaPwrOn_tlm_payload_t))
-        {
-            v.kind = REPORT_KIND_SC_GENERIC;
+        if (payload_len >= 3){
+            memcpy(&v.u.lgpm_rwapwron, payload, payload_len);
+            uint16_t size = (uint16_t)sizeof(PWR_CommonHeader_t) + (uint16_t)v.u.lgpm_rwapwron.header.length + (uint16_t)sizeof(uint16_t);
+            if (payload_len != size)
+            {
+                v.kind = REPORT_KIND_SC_GENERIC;
+            }
+            else{
+                return true;
+            }
         }
-        else{
-            memcpy(&v.u.lgpm_rwapwron, payload, sizeof(PAYUEL_LGPM_RwaPwrOn_tlm_payload_t));
-            return true;
-        }
+        else false;
     }
 
     if (v.kind == REPORT_KIND_PAYUEL_LGPM_RWA_PWR_OFF)
     {
-        if (payload_len != sizeof(PAYUEL_LGPM_RwaPwrOff_tlm_payload_t))
-        {
-            v.kind = REPORT_KIND_SC_GENERIC;
+        if (payload_len >= 3){
+            memcpy(&v.u.lgpm_rwapwroff, payload, payload_len);
+            uint16_t size = (uint16_t)sizeof(PWR_CommonHeader_t) + (uint16_t)v.u.lgpm_rwapwroff.header.length + (uint16_t)sizeof(uint16_t);
+            if (payload_len != size)
+            {
+                v.kind = REPORT_KIND_SC_GENERIC;
+            }
+            else{
+                return true;
+            }
         }
-        else{
-            memcpy(&v.u.lgpm_rwapwroff, payload, sizeof(PAYUEL_LGPM_RwaPwrOff_tlm_payload_t));
-            return true;
-        }
+        else false;
     }
 
     if (v.kind == REPORT_KIND_PAYUEL_LGPM_RWA_SENSE_INFO)
     {
-        if (payload_len != sizeof(PAYUEL_LGPM_RwaSenseInfo_tlm_payload_t))
-        {
-            v.kind = REPORT_KIND_SC_GENERIC;
+        if (payload_len >= 3){
+            memcpy(&v.u.lgpm_rwasenseinfo, payload, payload_len);
+            uint16_t size = (uint16_t)sizeof(PWR_CommonHeader_t) + (uint16_t)v.u.lgpm_rwasenseinfo.header.length + (uint16_t)sizeof(uint16_t);
+            if (payload_len != size)
+            {
+                v.kind = REPORT_KIND_SC_GENERIC;
+            }
+            else{
+                return true;
+            }
         }
-        else{
-            memcpy(&v.u.lgpm_rwasenseinfo, payload, sizeof(PAYUEL_LGPM_RwaSenseInfo_tlm_payload_t));
-            return true;
-        }
+        else false;
     }
     /********************************************************************************************************************************* */
 
